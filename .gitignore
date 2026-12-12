@@ -1,0 +1,17 @@
+# Large model files
+models/
+*.bin
+*.safetensors
+*.pt
+
+# Restricted: identifier key and ID mappings (evaluation only)
+data/restricted/
+
+# Jupyter / Python clutter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,52 @@
+table,field,description,role / de-identification action
+patients,patient_id,Study ID P0001–P0500 (not an identifier),Key
+patients,art_number,"Clinic ART/OI number, e.g. SMY-14-00240",Identifier – remove
+patients,national_id,"Zimbabwe national ID, e.g. 23-7777777-T30; format varies",Identifier – remove
+patients,first_name / surname,Patient name,Identifier – remove
+patients,sex,F/M with inconsistent variants,Demographic
+patients,date_of_birth,Exact DOB; some defaulted to 1 Jan,Identifier – convert to age band
+patients,phone,"Phone, e.g. 091780234; format varies",Identifier – remove
+patients,address,House/stand and suburb in Chitungwiza,Identifier – generalise
+patients,facility,"St Mary's, Seke North, Zengeza, Seke South",Site
+patients,art_start_date,Date ART started,Date – shift
+patients,treatment_supporter,Name (relationship),Identifier – keep relationship only
+patients,supporter_phone,Supporter phone,Identifier – remove
+patients,care_stage,initiation / stable follow-up / regimen switch / treatment failure,Stratifier
+patients,outcome,Active / Lost to follow-up / Transferred out / Died at extract,Outcome
+visits,visit_id,V000001…,Key
+visits,visit_date,Date of visit (some dd/mm/yyyy),Date – shift
+visits,visit_type,"Initiation, ANC booking, Follow-up, Pharmacy refill, EAC session, Unscheduled",
+visits,scheduled_date,Date the visit was booked for,
+visits,appointment_status,"New, On time, Late, Returned after IIT (>=28 days late), Unscheduled",Adherence/retention
+visits,days_late,Days after the scheduled date,
+visits,months_dispensed,Months of ART dispensed (MMD),
+visits,dsd_model,"Differentiated service delivery: CARG, Fast track, Clinic club, Out-of-facility refill, Standard care",
+visits,next_appointment_date,Next booked date (a few entry errors),
+visits,entered_by,Clinician who entered the record,Identifier – remove
+regimens,regimen,"ART regimen, naming varies (TLD = TDF/3TC/DTG; pALD = paediatric ABC/3TC/DTG)",Treatment history
+regimens,line,1st/2nd/3rd line (some blank),
+regimens,start_date / end_date,Period on that regimen (blank end = current),
+regimens,reason_for_change,Why the previous regimen was changed,
+labs,test,"Viral load, CD4, CrAg, Creatinine, Haemoglobin, GeneXpert MTB/RIF, HIV drug resistance test",
+labs,sample_date / result_date,Sample taken / result returned (blank = not returned),
+labs,result,"Result as recorded, formats vary (<50, LDL, TND, 1,240 …)",
+labs,unit / comment,"Unit; comments e.g. sample rejected, pending",
+clinical,weight_kg / height_cm / bp,Vitals (height mainly for children),
+clinical,who_stage,WHO clinical stage 1–4,
+clinical,tb_screen / tpt_status / cotrimoxazole,"TB screening, TB preventive therapy, CTX prophylaxis",Co-infection
+clinical,pregnancy_status / gestational_age_weeks / edd,"Pregnant, Breastfeeding, Not pregnant (women 15–49)",Pregnancy/PMTCT
+clinical,family_planning,Method used,
+clinical,other_conditions,"Hypertension, Diabetes, Depression (recorded inconsistently)",Comorbidity
+clinical,allergies,"Drug allergy, NKDA or blank (inconsistently recorded)",
+notes,note_id / visit_id,Links note to visit,Key
+notes,author_role,"clinician, counsellor, doctor",
+notes,note_text,"Free text with abbreviations, typos, Shona phrases and embedded identifiers",Main model input
+identifier_key,note_id / identifier_type / value / char_start / char_end,Ground truth for identifiers planted in note_text,Evaluation only – never model input
+summaries,summary_id / patient_id / index_visit_id,Links the summary to the patient and the visit it describes,Key
+summaries,index_visit_date,Date of the index (last) visit,Date – shift
+summaries,care_stage,Care stage (copied from patients),Stratifier
+summaries,split,train / validation / test (stratified 70/15/15 by care stage),Data split
+summaries,summary_text,De-identified reference summary (target for the model),Model target
+summaries,writer_style,"A, B or C (writing style)",
+summaries,word_count,Words in summary_text,
+summaries,key_facts,Facts the summary must contain (for the factual audit),Evaluation

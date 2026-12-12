@@ -1,0 +1,501 @@
+patient_id,art_number,national_id,first_name,surname,sex,date_of_birth,phone,address,facility,art_start_date,treatment_supporter,supporter_phone,care_stage,outcome
+P0001,SKS-14-00240,86-0460239-Z95,Tinotenda,Sibanda,F,1990-01-01,097451507,"No. 1496 Unit D, Seke",Seke South,2014-05-08,Shamiso Chinembiri (aunt),026 529 506,treatment failure,Lost to follow-up
+P0002,SKS-20-00241,34-3183474-N44,Grace,Kanengoni,F,1984-01-01,+263 93242685,2787 Zengeza 1,Seke South,2020-08-28,Trust Kanengoni (husband),,treatment failure,Active
+P0003,ZGZ-24-00323,49 145197 N71,Simbarashe,Mhlanga,M,1985-09-05,023744862,8228 Zengeza 5,Zengeza,2024-04-10,Nyasha Ndlovu (aunt),096902498,initiation,Active
+P0004,SMY-12-00413,52-032575-Q61,Tonderai,Mutasa,m,1993-03-10,,"No. 5266 Unit C, Seke",St Mary's,2012-01-27,Malcom Chari (brother),,regimen switch,Active
+P0005,SMY-13-00414,57-6068414-L34,Gift,Mpofu,M,2007-06-13,098785151,Stand 6882 Nyatsime,St Mary's,2013-05-22,Matipa Mpofu (wife),024065480,treatment failure,Active
+P0006,SKS-21-00245,43 155410 F11,Blessing,Shumba,M,1980-12-19,020794003,"Lodger at No. 4590 Unit A, Seke",Seke South,2021-05-24,Blessing Shumba (son),,regimen switch,Active
+P0007,SMY-24-00417,,Rutendo,Rusike,F,1986-02-08,093161972,"House 8891, Makoni, Chitungwiza",St Mary's,2024-02-02,Blessing Mudzingwa (son),098659954,initiation,Active
+P0008,SKS-25-00248,60-886998-M15,Takunda,Masuku,M,2001-05-27,094213962,"No. 8783 Unit D, Seke",Seke South,2025-01-13,,094405139,initiation,Active
+P0009,ZGZ-04-00324,318994547G86,Loveness,Kativhu,F,2001-08-26,021396459,1058 Zengeza 3,Zengeza,2004-07-26,Nokuthula Kamba (sister),023307327,stable follow-up,Active
+P0010,SKN-19-00850,22-7032339-D46,Tatenda,Matanda,F,1958-09-25,,5391 Unit H Seke,Seke North,2019-12-01,,,treatment failure,Active
+P0011,SMY-06-00418,46-2694680-L59,Ruth,Kanengoni,F,1978-04-12,025375363,"House 4977, St Mary's, Chitungwiza",St Mary's,2006-06-13,,024122893,regimen switch,Active
+P0012,SKN-12-00854,766561625W54,Shingai,Mutambara,F,1993-05-01,025333266,"No. 3691 Unit M, Seke",Seke North,12/06/2012,Givemore Mutambara (husband),094955728,stable follow-up,Active
+P0013,SMY-08-00422,03-7238593-Q71,Primrose,Tembo,F,1982-01-01,098396923,4136 Makoni,St Mary's,2008-07-19,Ropafadzo Kamba (daughter),095487795,stable follow-up,Active
+P0014,ZGZ-24-00327,74-7210210-C92,Edmore,Nyakudya,M,1974-08-11,,5622 Zengeza 3,Zengeza,2024-01-16,Blessing Nyakudya (wife),093966541,initiation,Active
+P0015,SKS-19-00251,70-7684654-X99,Matipa,Nyakudya,F,1992-03-05,026650280,"No. 1448 Unit B, Seke",Seke South,2019-05-06,Vimbai Dube (mother),095575087,stable follow-up,Active
+P0016,ZGZ-24-00328,,Tendai,Mushonga,F,1979-07-07,096111571,,Zengeza,2024-06-04,Panashe Zhou (brother),098492838,initiation,Active
+P0017,SMY-20-00424,24-919202-R53,Tendai,Gwaze,F,1999-05-01,098679169,"House 1664, Zengeza 2, Chitungwiza",St Mary's,2020-10-27,,097100963,treatment failure,Active
+P0018,ZGZ-23-00331,81-144241-P70,Matipa,Nyathi,F,2022-11-03,093950099,398 Zengeza 3,Zengeza,2023-06-12,,026553883,treatment failure,Active
+P0019,ZGZ-14-00333,75-6360044-J61,Malcom,Mangena,M,1978-05-12,024044562,998 Zengeza 5,Zengeza,2014-10-05,,,treatment failure,Active
+P0020,SKS-16-00253,45-9404745-A33,Takunda,Mudzingwa,M,1973-08-30,098104901,7167 Zengeza 2,Seke South,2016-04-07,Panashe Mudzingwa (son),022390823,regimen switch,Active
+P0021,SKS-24-00254,62-209744-K73,Mercy,Bhebhe,F,1994-08-23,026143292,Lodger at Stand 7284 Manyame Park,Seke South,2024-10-08,Loveness Chabata (mother),022479187,initiation,Active
+P0022,ZGZ-18-00336,,Nokuthula,Sithole,F,2013-06-18,099630627,"No. 994 Unit L, Seke",Zengeza,2018-02-02,Ruth Mpofu (gogo),098709034,stable follow-up,Lost to follow-up
+P0023,SKS-24-00257,05-8547413-Y26,Themba,Machingura,M,2000-01-19,027 168 789,7708 Unit O Seke,Seke South,2024-12-19,,096243710,initiation,Active
+P0024,SKS-13-00258,11-3193445-W37,Takunda,Sithole,M,1985-11-22,028235528,3974 Unit D Seke,Seke South,2013-06-04,,025695335,stable follow-up,Lost to follow-up
+P0025,SKN-16-00856,65-360740-B81,Gift,Banda,M,1980-01-01,,"No. 8458 Unit J, Seke",Seke North,2016-07-21,,091117544,regimen switch,Active
+P0026,SMY-24-00427,74-0500766-Z77,Admire,Ndlovu,M,1968-02-17,,2729 St Mary's,St Mary's,2024-12-11,Loveness Dube (friend),,initiation,Active
+P0027,SKN-19-00860,31-951610-T85,Takunda,Mutasa,M,1959-11-17,025743931,8122 Unit F Seke,Seke North,2019-04-16,,094777905,treatment failure,Lost to follow-up
+P0028,SKS-11-00260,80-4501059-Q44,Shamiso,Ndlovu,F,2008-02-23,096955760,"No. 2128 Unit O, Seke",Seke South,2011-06-28,,094562740,treatment failure,Lost to follow-up
+P0029,SKN-07-00863,84-8993318-S69,Sithembiso,Mukwena,F,1976-01-01,029809867,"No. 1205 Unit K, Seke",Seke North,2007-03-28,Sithembiso Tembo (aunt),,treatment failure,Active
+P0030,SKN-17-00865,86-553537-P50,Precious,Gondo,F,1951-09-06,091792412,"No. 1612 Unit J, Seke",Seke North,2017-07-27,Farirai Chirwa (sister),090982205,treatment failure,Active
+P0031,ZGZ-09-00340,,Ropafadzo,Tembo,F,1965-08-13,097 146 053,225 Zengeza 4,Zengeza,2009-08-09,Godfrey Gumbo (brother),094409444,stable follow-up,Active
+P0032,SKN-06-00868,83-8797318-E19,Blessing,Chikwanha,M,1988-06-01,+263 24856386,"No. 5259 Unit E, Seke",Seke North,2006-05-09,Tsitsi Chikwanha (daughter),029638723,treatment failure,Active
+P0033,SKS-19-00264,57-3173377-W79,Fadzai,Shumba,f,1993-07-02,023888371,"No. 9228 Unit P, Seke",Seke South,2019-05-05,Tonderai Chiweshe (brother),099788891,treatment failure,Active
+P0034,SKS-15-00267,75-187393-D90,Chipo,Matanda,F,1994-06-28,029788437,"Lodger at No. 316 Unit N, Seke",Seke South,2015-05-27,Fadzai Chakanetsa (sister),097549460,regimen switch,Active
+P0035,ZGZ-14-00342,63-9753688-H73,Sithembiso,Chimombe,F,1979-12-09,094773083,4911 Zengeza 3,Zengeza,2014-05-19,,,stable follow-up,Active
+P0036,SKN-15-00870,12-019050-S77,Tonderai,Mapfumo,M,1958-12-14,093653220,"No. 6148 Unit K, Seke",Seke North,2015-03-20,Sipho Hove (friend),+263 24369177,regimen switch,Active
+P0037,SMY-07-00431,69-092071-N38,Tsitsi,Makanda,F,1979-01-01,,9084 St Mary's,St Mary's,2007-08-12,Shepherd Ndlovu (brother),097034712,treatment failure,Active
+P0038,SKN-17-00873,021413819L54,Vimbai,Chigumba,F,2014-06-11,090337268,4399 Unit G Seke,Seke North,2017-03-22,,,treatment failure,Active
+P0039,SKN-20-00877,86-539357-G28,Rutendo,Gwaze,F,1952-10-16,024163699,"No. 8365 Unit L, Seke",Seke North,2020-08-17,Rudo Chari (sister),,stable follow-up,Active
+P0040,SKN-24-00880,09-5310465-R91,Itai,Sithole,M,1992-02-20,099522534,467 Unit F Seke,Seke North,2024-11-12,Matipa Sibanda (mother),028 660 601,initiation,Active
+P0041,ZGZ-19-00344,46-3931225-F84,Edmore,Gondo,M,1997-01-01,092275558,"House 3765, Zengeza 2, Chitungwiza",Zengeza,2019-09-08,,097970855,regimen switch,Active
+P0042,ZGZ-11-00345,65-1323834-F98,Chiedza,Mushonga,F,1984-05-29,094 209 832,1895 Zengeza 5,Zengeza,2011-09-30,Netsai Zhou (aunt),090160456,stable follow-up,Active
+P0043,ZGZ-10-00346,24-7506772-M60,Collen,Chakanetsa,M,1954-03-20,026 433 298,7475 Zengeza 3,Zengeza,2010-05-25,,98079166,regimen switch,Active
+P0044,SKN-12-00884,,Chiedza,Tembo,F,1978-02-03,096354846,"No. 1563 Unit F, Seke",Seke North,2012-07-06,Beauty Tembo (mother),020793408,regimen switch,Active
+P0045,SKS-24-00268,,Tendai,Chikwanha,M,2010-12-18,023373771,"No. 5029 Unit C, Seke",Seke South,2024-06-26,Shingai Mukwena (mother),,initiation,Active
+P0046,ZGZ-11-00347,44-8506876-P81,Nigel,Musona,M,1986-06-17,,"House 1664, Zengeza 4, Chitungwiza",Zengeza,2011-08-28,,094262123,regimen switch,Active
+P0047,ZGZ-25-00348,23-7172395-S63,Chenai,Mapfumo,F,1996-05-26,24527944,"House 9122, Zengeza 2, Chitungwiza",Zengeza,2025-11-23,,,initiation,Active
+P0048,SMY-22-00433,64-0040183-F51,Admire,Machingura,M,31/01/1958,097564366,7431 St Mary's,St Mary's,2022-05-14,Blessing Mutambara (sister),,stable follow-up,Lost to follow-up
+P0049,SKS-24-00269,17 674750 Q13,Obert,Mapfumo,M,1991-08-01,094932821,Stand 7377 Manyame Park,Seke South,2024-04-28,Faith Chari (sister),094253850,initiation,Active
+P0050,SKN-13-00887,47-9073939-Q48,Ruth,Mandaza,F,1963-01-25,094972140,Lodger at 7030 Unit M Seke,Seke North,2013-08-12,,,stable follow-up,Active
+P0051,SKN-12-00888,78-653117-Y14,Grace,Dube,F,01/09/1991,093305534,"No. 2593 Unit J, Seke",Seke North,2012-07-18,Sharon Chakanetsa (sister),021834863,regimen switch,Active
+P0052,SMY-11-00437,,Fungai,Musona,M,1993-12-19,097218274,8476 Makoni,St Mary's,2011-02-20,Obert Musona (son),027352571,stable follow-up,Active
+P0053,SKS-22-00271,,Shepherd,Murambiwa,M,1955-09-05,097 830 899,5702 Unit P Seke,Seke South,2022-02-16,Nyasha Jera (mother),+263 29917513,stable follow-up,Active
+P0054,SKN-21-00892,,Takudzwa,Chari,M,2020-10-26,026395364,"No. 3374 Unit M, Seke",Seke North,2021-07-28,Beauty Kanengoni (aunt),021684222,regimen switch,Active
+P0055,ZGZ-12-00349,170372582R64,Prosper,Chigumba,M,1987-02-02,022177821,"House 9078, Zengeza 4, Chitungwiza",Zengeza,2012-08-02,,,treatment failure,Active
+P0056,SMY-19-00438,11-9817510-P26,Tatenda,Chakanetsa,F,1987-04-29,028025806,"No. 455 Unit P, Seke",St Mary's,2019-09-25,Blessing Chakanetsa (daughter),,treatment failure,Active
+P0057,SKN-10-00893,44-7158417-Y56,Admire,Chikwanha,M,1980-05-11,021807882,7415 Unit J Seke,Seke North,2010-09-30,Wellington Kamba (brother),026171486,treatment failure,Active
+P0058,SMY-24-00440,63-9709734-J39,Tinashe,Nyathi,M,2005-08-17,025483705,6533 Zengeza 1,St Mary's,2024-09-10,Obert Gwaze (friend),092505424,initiation,Active
+P0059,ZGZ-24-00351,72-6522172-F47,Fadzai,Gumbo,F,2010-01-06,029632711,918 Zengeza 3,Zengeza,2024-03-12,Mercy Mangena (mother),098100816,initiation,Active
+P0060,SMY-21-00441,73 5173888 W84,Lovemore,Tembo,M,1976-10-06,025041231,5779 Zengeza 3,St Mary's,2021-07-09,Sharon Mhlanga (aunt),,stable follow-up,Active
+P0061,SKN-16-00897,747253571T39,Sipho,Matanda,M,1991-09-14,098417443,"No. 9433 Unit F, Seke",Seke North,2016-03-01,Tatenda Musona (mother),,treatment failure,Active
+P0062,ZGZ-10-00354,653046534R52,Anesu,Sibanda,F,1990-01-01,027690528,"House 4191, Zengeza 3, Chitungwiza",Zengeza,2010-07-13,Fadzai Chiweshe (aunt),,stable follow-up,Active
+P0063,SMY-25-00445,63-7720019-Z90,Blessing,Marufu,F,1996-11-14,098049434,"House 5744, Zengeza 1, Chitungwiza",St Mary's,2025-07-23,,,initiation,Active
+P0064,SKS-17-00273,54-5990643-M57,Collen,Hove,M,1991-04-15,022145027,"No. 5883 Unit O, Seke",Seke South,2017-06-29,,099584942,stable follow-up,Active
+P0065,ZGZ-08-00358,66-7489546-K93,Thandiwe,Gumbo,F,2006-10-01,022529230,8475 Zengeza 2,Zengeza,2008-09-29,Loveness Gumbo (daughter),,treatment failure,Active
+P0066,SKN-17-00898,23-1156933-V93,Rutendo,Mutambara,F,1990-06-25,094999877,"No. 5049 Unit A, Seke",Seke North,2017-12-11,Malcom Jera (friend),020548871,stable follow-up,Active
+P0067,SKN-24-00899,43-7094208-A78,Tawanda,Hove,M,01/01/1980,029486810,"No. 526 Unit L, Seke",Seke North,2024-01-23,,,initiation,Lost to follow-up
+P0068,ZGZ-14-00362,19-7194068-M54,Eunice,Moyo,F,2009-01-15,097538076,5015 Zengeza 4,Zengeza,2014-06-22,Tinotenda Moyo (daughter),,treatment failure,Active
+P0069,SKN-24-00903,11-9895903-H61,Memory,Kativhu,F,1992-01-01,097059192,"No. 299 Unit N, Seke",Seke North,2024-01-01,Kuda Kativhu (husband),093131391,initiation,Lost to follow-up
+P0070,ZGZ-14-00366,51-2760336-Z61,Shepherd,Banda,M,1981-10-04,028551156,3097 Zengeza 5,Zengeza,2014-09-13,Thandiwe Mukwena (aunt),,treatment failure,Active
+P0071,SKN-13-00907,,Farirai,Mudzingwa,F,2008-04-21,023 521 278,5885 Unit J Seke,Seke North,2013-01-26,Beauty Mudzingwa (daughter),097225888,treatment failure,Active
+P0072,SMY-10-00449,33-7174623-n66,Givemore,Chiweshe,M,1986-07-03,93205090,Lodger at 5427 St Mary's,St Mary's,2010-04-25,Gladys Marufu (wife),021463816,regimen switch,Active
+P0073,SKN-18-00908,47-057169-N83,Fadzai,Mukwena,F,2001-09-05,098077000,"No. 6967 Unit L, Seke",Seke North,16/01/2018,Takudzwa Sibanda (brother),,regimen switch,Active
+P0074,SKS-13-00275,75-1199552-R26,Beauty,Nyamayaro,F,1989-12-13,,Stand 7729 Manyame Park,Seke South,2013-12-25,Simbarashe Matanda (brother),097600120,regimen switch,Active
+P0075,SMY-24-00450,48-503445-P21,Memory,Mpofu,F,1991-07-14,,2298 Unit E Seke,St Mary's,2024-05-25,,094181851,initiation,Lost to follow-up
+P0076,ZGZ-09-00369,56-0978587-R12,Godfrey,Shumba,M,1975-04-04,093787880,"Lodger at House 9457, Zengeza 4, Chitungwiza",Zengeza,2009-09-18,Faith Mwale (sister),,treatment failure,Active
+P0077,SKN-20-00911,86-6589267-F40,Spiwe,Chari,F,1985-07-21,095116983,,Seke North,2020-09-03,Gladys Chari (daughter),,treatment failure,Active
+P0078,SMY-08-00454,17-863875-T73,Vimbai,Mapfumo,F,1958-05-30,,94 Zengeza 1,St Mary's,2008-12-26,,092329168,stable follow-up,Active
+P0079,SKN-17-00913,11571850F85,Peter,Masuku,M,1983-07-23,026722129,"No. 5812 Unit L, Seke",Seke North,2017-06-06,Lovemore Mutasa (brother),,regimen switch,Active
+P0080,ZGZ-10-00371,57-2149165-Z52,Tsitsi,Nyamayaro,F,1979-05-12,028798051,"House 486, Zengeza 4, Chitungwiza",Zengeza,2010-03-08,Precious Marufu (mother),,stable follow-up,Active
+P0081,SMY-20-00455,03-6308540-K66,Trust,Matanda,M,1976-08-14,022047584,657 Makoni,St Mary's,2020-01-12,Grace Chinembiri (aunt),,regimen switch,Transferred out
+P0082,SKN-14-00917,63-4328094-B94,Ropafadzo,Ncube,F,1979-10-13,024446851,2449 Unit G Seke,Seke North,2014-02-11,Blessing Kativhu (friend),099553761,treatment failure,Active
+P0083,ZGZ-24-00374,80-0346823-J90,Nigel,Chigumba,M,1989-05-25,028462358,"House 7879, Zengeza 4, Chitungwiza",Zengeza,2024-09-30,Ruvimbo Kanengoni (daughter),021775293,initiation,Active
+P0084,SMY-21-00457,40-0217594-R54,Sithembiso,Chigumba,F,2001-07-01,026682252,8789 St Mary's,St Mary's,2021-11-28,Godfrey Ndlovu (brother),025756111,treatment failure,Active
+P0085,SKS-24-00279,12-1659612-R92,Learnmore,Jera,M,2010-05-18,099 212 326,"No. 7235 Unit D, Seke",Seke South,2024-02-04,Blessing Kativhu (gogo),097503848,initiation,Active
+P0086,ZGZ-09-00375,09-6936567-D80,Yeukai,Mazarura,f,1957-01-01,028760217,9747 Zengeza 2,Zengeza,2009-08-26,Lovemore Mazarura (husband),024916009,regimen switch,Active
+P0087,SKS-22-00283,74-7248389-t17,Peter,Mutasa,M,2003-01-15,022665988,"No. 5513 Unit B, Seke",Seke South,2022-06-13,Chipo Mutasa (daughter),,treatment failure,Active
+P0088,SMY-24-00460,52-5720702-N77,Tinashe,Dzvairo,M,1968-10-07,092656438,"House 394, Zengeza 1, Chitungwiza",St Mary's,2024-12-29,Ropafadzo Chakanetsa (aunt),025349621,initiation,Active
+P0089,SMY-19-00462,22-3654589-T42,Blessing,Matanda,F,1972-01-01,090740861,5950 Makoni,St Mary's,2019-01-10,Chipo Matanda (daughter),,regimen switch,Active
+P0090,ZGZ-21-00376,28-0437816-A94,Nigel,Mutambara,M,2001-08-02,,5670 St Mary's,Zengeza,2021-06-29,,094516242,regimen switch,Active
+P0091,SMY-25-00464,,Ruth,Mwale,F,1986-06-06,093892623,"House 4886, Zengeza 1, Chitungwiza",St Mary's,2025-02-14,Vimbai Chinembiri (friend),094545320,initiation,Active
+P0092,SKN-07-00920,01-8972058-B18,Faith,Banda,F,1977-05-13,096258156,Lodger at 261 Unit E Seke,Seke North,2007-12-09,Lovemore Masuku (friend),028382101,treatment failure,Active
+P0093,ZGZ-25-00379,12-1909516-L80,Godfrey,Mukwena,M,1985-01-01,095863661,"House 2168, Zengeza 3, Chitungwiza",Zengeza,2025-01-27,Anesu Dzvairo (mother),027786132,initiation,Active
+P0094,SMY-24-00465,61-312712-W33,Simbarashe,Musona,M,2012-07-02,,"House 6763, Zengeza 1, Chitungwiza",St Mary's,2024-10-25,Fungai Musona (father),28835886,initiation,Lost to follow-up
+P0095,SKN-17-00922,52-4219426-Q23,Anesu,Gondo,F,1989-10-06,,"Lodger at No. 462 Unit G, Seke",Seke North,2017-08-27,Sithembiso Ndlovu (friend),,regimen switch,Active
+P0096,SMY-25-00469,08-8152574-Q25,Simbarashe,Mukwena,M,2000-02-14,090966035,1385 Makoni,St Mary's,2025-04-15,,025 733 380,initiation,Active
+P0097,SKS-24-00287,53-499835-B27,Spiwe,Sithole,F,2003-06-25,094711312,"No. 6974 Unit O, Seke",Seke South,2024-07-27,Loveness Matanda (friend),097688131,initiation,Active
+P0098,SKS-20-00289,,Lameck,Chigumba,M,2000-05-14,092785347,1457 Unit D Seke,Seke South,2020-06-06,Clever Chigumba (son),099350086,stable follow-up,Active
+P0099,ZGZ-20-00380,83-121769-K57,Tsitsi,Chiweshe,F,1992-11-02,029348720,7381 Zengeza 4,Zengeza,24/03/2020,Mercy Gumbo (aunt),021077447,regimen switch,Active
+P0100,SMY-25-00471,66-8490913-G67,Chiedza,Chabata,F,1985-03-24,026 534 679,8653 Zengeza 1,St Mary's,2025-01-11,Admire Sibanda (brother),023543263,initiation,Active
+P0101,SMY-20-00473,75-5977651-J34,Sharon,Gwaze,F,1997-09-09,098822402,1584 St Mary's,St Mary's,2020-10-21,Nigel Gwaze (son),096029281,treatment failure,Active
+P0102,SMY-09-00476,66-8522639-C28,Faith,Chabata,F,1992-04-26,029710980,7558 Zengeza 1,St Mary's,2009-07-04,Simbarashe Chabata (son),,regimen switch,Active
+P0103,ZGZ-18-00383,49-2361635-Y77,Blessing,Moyo,F,1998-04-27,+263 28150693,"House 7390, Zengeza 5, Chitungwiza",Zengeza,2018-07-18,Chiedza Machingura (mother),025125777,regimen switch,Active
+P0104,ZGZ-24-00387,74-0345205-Q78,Lovemore,Chimombe,M,2009-04-01,029095219,"House 3700, Zengeza 2, Chitungwiza",Zengeza,2024-12-13,Ruth Mpofu (sister),026720144,initiation,Active
+P0105,ZGZ-12-00389,12-8071810-L30,Godfrey,Mlambo,M,1992-06-02,022695855,7319 Zengeza 2,Zengeza,2012-02-15,Tonderai Mlambo (son),099020302,regimen switch,Active
+P0106,SMY-24-00477,01-4612752-V56,Learnmore,Dube,M,1972-08-01,027095889,9880 Zengeza 1,St Mary's,2024-11-09,Mercy Matanda (mother),028256161,initiation,Active
+P0107,ZGZ-15-00392,50-9321188-F57,Eunice,Shumba,F,1998-07-17,097925056,7949 Zengeza 3,Zengeza,2015-05-05,Shingai Shumba (daughter),093217461,stable follow-up,Active
+P0108,SKS-24-00292,18 1879544 B11,Anesu,Nyakudya,F,1977-01-01,098085944,"No. 4640 Unit D, Seke",Seke South,2024-03-03,Learnmore Kamba (husband),,initiation,Active
+P0109,SKS-18-00296,07-0588362-Q84,Yeukai,Jera,F,1991-01-01,,Stand 7864 Manyame Park,Seke South,2018-06-17,Netsai Mwale (mother),099 434 312,stable follow-up,Active
+P0110,SKS-24-00300,431588934S46,Fadzai,Nyakudya,F,1978-10-14,021 302 064,Lodger at 9631 Unit D Seke,Seke South,2024-02-10,Fadzai Nyakudya (daughter),095889124,initiation,Active
+P0111,SKS-21-00301,79-1276453-B43,Ruvimbo,Dube,F,1994-07-29,+263 96402063,Stand 5959 Manyame Park,Seke South,2021-02-21,Farirai Mukwena (aunt),,stable follow-up,Active
+P0112,SMY-10-00479,21-743378-N55,Tafadzwa,Chari,M,1985-10-29,023034568,"House 9518, St Mary's, Chitungwiza",St Mary's,31/03/2010,,,treatment failure,Active
+P0113,ZGZ-19-00393,29-7142612-D79,Spiwe,Mutasa,F,1988-12-09,028079117,3584 Zengeza 4,Zengeza,2019-07-01,Netsai Mutasa (daughter),028805360,stable follow-up,Active
+P0114,SMY-12-00481,33-3297361-W37,Farai,Hove,M,1984-01-01,023971234,3788 Zengeza 1,St Mary's,2012-02-14,Ruvimbo Chimombe (friend),099 876 181,treatment failure,Active
+P0115,ZGZ-24-00394,59-9287037-P55,Tariro,Kativhu,F,1996-04-09,,7433 Zengeza 3,Zengeza,2024-04-02,Ruvimbo Matanda (daughter),097748946,initiation,Active
+P0116,ZGZ-08-00395,40-7643138-E16,Matipa,Phiri,F,1981-06-19,,565 Zengeza 3,Zengeza,2008-05-14,Matipa Mutasa (mother),096400417,stable follow-up,Active
+P0117,SKS-17-00302,86-4057580-B78,Sekai,Ncube,F,2001-01-10,090535443,"Lodger at No. 4118 Unit C, Seke",Seke South,10/05/2017,Douglas Ncube (husband),025225499,regimen switch,Active
+P0118,SKN-14-00926,26-610685-T21,Collen,Gondo,M,1952-07-10,027597616,"No. 2334 Unit H, Seke",Seke North,2014-08-23,Shingai Rusike (aunt),027637304,stable follow-up,Active
+P0119,SKS-13-00303,86-2583154-W84,Tsitsi,Chimombe,F,1961-05-01,094167112,Stand 1754 Manyame Park,Seke South,2013-12-11,Admire Murambiwa (brother),096608222,regimen switch,Active
+P0120,SKS-21-00307,,Matipa,Mapfumo,F,2018-01-04,097788772,"No. 8800 Unit D, Seke",Seke South,2021-11-16,,,regimen switch,Died
+P0121,ZGZ-14-00398,15 642790 G99,Patience,Banda,F,1981-01-01,096728501,"House 724, Zengeza 3, Chitungwiza",Zengeza,2014-05-10,Farai Banda (husband),,regimen switch,Active
+P0122,ZGZ-23-00399,,Ruth,Banda,F,2022-07-09,027289187,"House 4589, Zengeza 5, Chitungwiza",Zengeza,2023-01-25,Tinotenda Tembo (mother),,regimen switch,Active
+P0123,SMY-24-00483,60-8964171-L97,Shamiso,Ncube,F,1986-04-23,098745087,1323 Makoni,St Mary's,2024-03-10,Collen Mudzingwa (brother),,initiation,Active
+P0124,ZGZ-11-00400,17-6414510-L80,Anesu,Machingura,F,2010-02-12,096938790,"House 5062, Zengeza 5, Chitungwiza",Zengeza,2011-11-08,Grace Mwale (mother),092419898,treatment failure,Lost to follow-up
+P0125,SKS-08-00311,71-229899-T47,Shamiso,Chabata,F,1977-05-07,091541384,Stand 9314 Manyame Park,Seke South,2008-05-09,Kudakwashe Chabata (husband),,stable follow-up,Lost to follow-up
+P0126,SMY-12-00486,27-6549167-C73,Admire,Mlambo,M,1996-01-01,025798408,8063 Unit M Seke,St Mary's,2012-04-16,Tinashe Hove (friend),098 662 653,stable follow-up,Active
+P0127,ZGZ-24-00401,85-5118929-Q21,Memory,Kanengoni,F,1980-10-20,098 230 852,5624 Zengeza 5,Zengeza,2024-01-19,Tatenda Kanengoni (daughter),,initiation,Active
+P0128,SKN-14-00928,47-4988532-Z67,Collen,Chikwanha,M,1976-09-24,092142763,3757 Unit M Seke,Seke North,2014-03-29,Spiwe Marufu (sister),092818040,stable follow-up,Transferred out
+P0129,SMY-24-00487,69-200865-P46,Yeukai,Murambiwa,F,1978-10-26,092389901,"House 1653, Zengeza 2, Chitungwiza",St Mary's,2024-01-01,Tinashe Murambiwa (husband),,initiation,Lost to follow-up
+P0130,SKS-16-00313,62-3781554-D93,Fadzai,Hove,F,1999-12-20,,"No. 5816 Unit D, Seke",Seke South,2016-02-12,Sharon Hove (daughter),096009337,treatment failure,Active
+P0131,SKN-12-00932,75-0131265-N25,Netsai,Hove,F,2008-08-21,091767312,"Lodger at No. 8434 Unit J, Seke",Seke North,2012-03-10,Malcom Bhebhe (brother),,regimen switch,Active
+P0132,SMY-24-00490,18-4672733-K65,Tinotenda,Phiri,F,1982-12-14,095815611,9085 Makoni,St Mary's,2024-08-08,,096868596,initiation,Active
+P0133,SMY-18-00493,11-828786-H44,Kudakwashe,Mudzingwa,M,1999-07-22,029514235,4998 Makoni,St Mary's,2018-04-12,Kuda Mwale (brother),022099260,treatment failure,Active
+P0134,SMY-14-00496,27-9946439-Y77,Fungai,Marufu,M,1980-07-18,022676447,4575 St Mary's,St Mary's,2014-12-13,Matipa Marufu (daughter),093359912,regimen switch,Died
+P0135,SKS-19-00317,69-2383267-Y80,Tapiwa,Musona,M,1990-01-01,094965195,"No. 405 Unit P, Seke",Seke South,2019-08-31,Tendai Mukwena (friend),023310962,stable follow-up,Active
+P0136,SKS-21-00319,66283065T80,Fadzai,Muchengeti,F,1980-07-16,099577383,1787 Unit O Seke,Seke South,2021-03-26,,099628005,stable follow-up,Active
+P0137,SKN-21-00934,33-999609-X49,Kuda,Kamba,M,1981-02-03,021778017,1696 Unit E Seke,Seke North,2021-11-20,Ruvimbo Kanengoni (aunt),099890449,regimen switch,Active
+P0138,ZGZ-19-00402,50370336A44,Tatenda,Kativhu,F,1994-05-01,025 180 415,"House 4560, Zengeza 5, Chitungwiza",Zengeza,2019-02-06,,099486438,treatment failure,Active
+P0139,SKN-24-00937,09-5714081-M68,Matipa,Moyo,F,1979-05-01,099191404,5331 Unit N Seke,Seke North,2024-06-11,,025738378,initiation,Active
+P0140,ZGZ-07-00406,09-7462238-D39,Sithembiso,Jera,F,1987-07-07,095617214,9429 Zengeza 5,Zengeza,2007-04-18,Takunda Jera (son),023756048,stable follow-up,Active
+P0141,SKS-14-00322,,Kudzai,Banda,F,1996-02-20,094522932,"No. 1296 Unit C, Seke",Seke South,2014-08-09,Lovemore Banda (husband),,stable follow-up,Active
+P0142,SMY-07-00499,31-5561588-M95,Shamiso,Mudzingwa,F,1963-02-12,026874125,6951 Makoni,St Mary's,2007-11-21,,,stable follow-up,Active
+P0143,SMY-21-00502,,Clever,Ncube,M,2020-11-10,028 893 929,3888 St Mary's,St Mary's,2021-05-25,Primrose Machingura (mother),023132523,regimen switch,Active
+P0144,ZGZ-24-00407,66-866261-L86,Themba,Makanda,M,2008-12-12,024648163,9605 Zengeza 5,Zengeza,2024-07-31,Netsai Makanda (daughter),025283517,initiation,Active
+P0145,SKN-07-00938,09-015091-T15,Tariro,Mutambara,F,1991-05-06,+263 21102015,"No. 3597 Unit E, Seke",Seke North,2007-10-25,,029920846,treatment failure,Active
+P0146,ZGZ-08-00409,07-1678229-K56,Chiedza,Banda,F,1972-01-01,092330339,576 Zengeza 4,Zengeza,2008-03-15,Admire Mukwena (friend),026096465,stable follow-up,Active
+P0147,SMY-24-00504,18-4678597-Z62,Sekai,Sithole,F,2002-11-19,097021151,"House 6174, Makoni, Chitungwiza",St Mary's,2024-02-15,Fungai Tembo (brother),092973322,initiation,Lost to follow-up
+P0148,SKS-08-00324,36-2594077-M54,Constance,Mlambo,F,1987-06-19,098310115,8724 Unit C Seke,Seke South,2008-08-08,Eunice Mpofu (daughter),025013413,regimen switch,Active
+P0149,ZGZ-15-00411,,Beauty,Chimombe,F,2012-02-15,097977699,"House 736, Zengeza 5, Chitungwiza",Zengeza,2015-09-26,Chipo Ncube (mother),024783099,regimen switch,Active
+P0150,ZGZ-12-00413,,Trust,Chiweshe,M,2012-05-27,029449473,2003 Zengeza 2,Zengeza,2012-12-06,Ruth Chirwa (gogo),023521734,treatment failure,Active
+P0151,SMY-19-00505,39-956201-K45,Tendai,Chiweshe,F,03/11/1959,+263 98588675,"House 8911, Zengeza 1, Chitungwiza",St Mary's,2019-01-11,,,stable follow-up,Active
+P0152,SMY-22-00506,,Clever,Banda,M,2016-11-04,029022268,"House 5071, St Mary's, Chitungwiza",St Mary's,2022-02-28,Farirai Rusike (mother),,regimen switch,Lost to follow-up
+P0153,SKN-24-00942,,Tapiwa,Banda,M,1966-06-24,020771547,"No. 7553 Unit L, Seke",Seke North,2024-06-15,,,initiation,Active
+P0154,SMY-06-00510,23-4907396-P60,Mercy,Mutasa,F,1983-05-21,,3791 Zengeza 1,St Mary's,2006-03-02,Trust Mutasa (son),,stable follow-up,Active
+P0155,SKN-13-00943,18-7165108-N81,Thandiwe,Ncube,F,1960-03-11,027905667,7616 Unit J Seke,Seke North,2013-10-23,Anesu Zulu (aunt),023891147,regimen switch,Active
+P0156,SKN-07-00945,17-6626646-z52,Nigel,Chakanetsa,M,1976-07-06,022876662,"No. 1347 Unit J, Seke",Seke North,2007-11-20,Takudzwa Zulu (son),025011355,treatment failure,Active
+P0157,ZGZ-20-00416,58-3240864-Z47,Faith,Hove,F,1982-02-18,,4241 Zengeza 4,Zengeza,2020-02-06,Vimbai Chikwanha (mother),096358552,stable follow-up,Active
+P0158,ZGZ-15-00417,61-669454-R51,Anesu,Matanda,F,1958-04-14,026661788,9762 Zengeza 4,Zengeza,2015-11-30,Netsai Gondo (mother),,treatment failure,Transferred out
+P0159,SKN-22-00948,61781712F79,Sekai,Chikwanha,F,2000-07-07,023832321,6257 Zengeza 2,Seke North,2022-04-02,Panashe Chikwanha (husband),090303547,stable follow-up,Transferred out
+P0160,SKS-12-00328,86-7912251-Z24,Patience,Mudzingwa,F,1996-08-31,025735019,"Lodger at No. 6503 Unit C, Seke",Seke South,2012-08-30,Kudakwashe Chiweshe (husband),021800756,regimen switch,Active
+P0161,ZGZ-09-00418,02-0714485-H98,Patience,Nyakudya,F,1984-08-18,021 039 676,"House 3970, Zengeza 5, Chitungwiza",Zengeza,2009-04-15,Tawanda Nyakudya (husband),095864639,stable follow-up,Active
+P0162,SKS-21-00332,63-927882-F61,Givemore,Sithole,M,1997-02-18,099194894,"No. 3125 Unit C, Seke",Seke South,2021-04-10,Eunice Rusike (aunt),092956523,stable follow-up,Active
+P0163,SKS-20-00335,05-211866-N86,Ruth,Mangena,F,1997-11-21,094 384 745,3619 Unit O Seke,Seke South,2020-08-03,Itai Mhlanga (husband),094330293,treatment failure,Active
+P0164,SMY-24-00513,24-503530-B39,Tinashe,Tembo,Male,1981-09-01,025510335,"No. 1005 Unit B, Seke",St Mary's,2024-02-01,Trust Gumbo (brother),,initiation,Active
+P0165,SKS-09-00336,62-6142439-M57,Tichaona,Murambiwa,M,1976-09-21,097202122,"No. 4744 Unit D, Seke",Seke South,2009-08-11,Themba Zhou (brother),024515974,regimen switch,Active
+P0166,SKN-13-00949,72-3512708-E76,Tinotenda,Chikwanha,F,1969-08-07,091 819 354,"Lodger at No. 3418 Unit K, Seke",Seke North,2013-05-05,,096300822,regimen switch,Lost to follow-up
+P0167,SKS-15-00340,63-2649737-M89,Blessing,Jera,F,1997-10-10,029 008 863,"No. 5455 Unit A, Seke",Seke South,2015-05-11,Sithembiso Dube (sister),029022174,stable follow-up,Active
+P0168,SMY-20-00517,71-5817217-H98,Nyasha,Mandaza,F,2000-10-06,096589069,7474 Makoni,St Mary's,2020-10-19,,096342878,treatment failure,Active
+P0169,SKN-14-00950,29-1692606-M75,Netsai,Chabata,F,1989-01-01,91370861,"Lodger at No. 9591 Unit L, Seke",Seke North,2014-03-24,Tsitsi Rusike (sister),029470824,treatment failure,Active
+P0170,SKS-14-00342,11-6126581-N78,Fungai,Banda,M,1995-05-27,092026561,Lodger at Stand 568 Nyatsime,Seke South,2014-04-02,Themba Hove (friend),022984244,stable follow-up,Active
+P0171,ZGZ-24-00421,56-7927163-C64,Nokuthula,Mapfumo,F,1979-09-09,095896543,9926 Zengeza 5,Zengeza,2024-06-12,Netsai Chikwanha (mother),094687858,initiation,Active
+P0172,SMY-22-00519,,Learnmore,Gumbo,M,2021-09-23,029671114,1424 Zengeza 1,St Mary's,2022-02-10,Rutendo Mukwena (mother),,stable follow-up,Active
+P0173,SMY-12-00523,16-280520-K88,Kudakwashe,Mazarura,M,1966-01-20,020732786,4248 Unit O Seke,St Mary's,2012-08-10,Tatenda Tembo (friend),024718636,stable follow-up,Active
+P0174,ZGZ-08-00425,14-4774020-T47,Givemore,Mutasa,M,1988-11-13,+263 95671176,4977 Unit B Seke,Zengeza,2008-04-02,Agnes Chabata (aunt),026548861,regimen switch,Active
+P0175,SMY-24-00526,84-285958-P26,Shamiso,Matanda,F,1992-02-22,093416812,2693 St Mary's,St Mary's,2024-09-14,Farai Chirwa (husband),095618375,initiation,Active
+P0176,ZGZ-21-00428,07-5049246-F45,Tinotenda,Kanengoni,F,2001-04-13,099 197 851,917 Zengeza 2,Zengeza,2021-04-28,Blessing Nyamayaro (friend),99930911,regimen switch,Active
+P0177,SMY-20-00529,31-472092-M42,Tendai,Zulu,M,2004-11-19,092115826,4103 Zengeza 1,St Mary's,2020-11-18,Tapiwa Bhebhe (brother),,stable follow-up,Active
+P0178,ZGZ-18-00430,43-5744513-A55,Constance,Mwale,F,1996-03-26,091240267,9517 Zengeza 4,Zengeza,2018-05-21,Rudo Gondo (friend),,stable follow-up,Active
+P0179,SKS-08-00343,39-4887923-Z38,Godfrey,Rusike,M,1957-03-19,093925220,Stand 2650 Nyatsime,Seke South,2008-10-27,,090750125,regimen switch,Active
+P0180,ZGZ-20-00432,23-761897-R71,Faith,Chigumba,F,2003-11-07,024907796,364 Zengeza 3,Zengeza,2020-04-07,Givemore Mushonga (friend),093093136,treatment failure,Active
+P0181,SMY-12-00533,57-5729602-V76,Precious,Gwaze,F,1988-05-10,29979820,9089 Zengeza 1,St Mary's,2012-10-19,Nokuthula Gwaze (daughter),,stable follow-up,Active
+P0182,SKS-19-00347,36-8019389-H78,Tendai,Mpofu,F,1951-10-08,024682093,8378 Unit O Seke,Seke South,2019-08-09,Farirai Mutambara (mother),020601912,stable follow-up,Active
+P0183,SKN-24-00953,231955566P50,Tapiwa,Bhebhe,M,1989-10-03,025650339,"No. 6807 Unit H, Seke",Seke North,2024-04-19,,,initiation,Lost to follow-up
+P0184,SMY-14-00537,11-916341-Y25,Brian,Makanda,M,1992-09-22,+263 21280487,"House 6664, Zengeza 1, Chitungwiza",St Mary's,2014-10-04,Blessing Nyathi (sister),095097320,regimen switch,Active
+P0185,ZGZ-07-00435,58-7257083-Q42,Kudzai,Mwale,F,1956-01-20,022161907,4013 Zengeza 3,Zengeza,2007-03-13,Spiwe Mukwena (sister),,stable follow-up,Lost to follow-up
+P0186,SMY-08-00540,77-7174780-X49,Blessing,Mlambo,F,1971-01-01,097650689,1062 Makoni,St Mary's,2008-10-30,Farai Mlambo (son),,regimen switch,Active
+P0187,SKN-24-00955,39-5952702-S55,Takudzwa,Gumbo,M,1978-02-20,021708225,"No. 164 Unit K, Seke",Seke North,2024-06-11,Chipo Nyathi (aunt),,initiation,Active
+P0188,ZGZ-24-00438,38-765287-Z22,Tonderai,Kativhu,M,1963-01-08,029472199,8979 Zengeza 5,Zengeza,2024-03-10,Tafadzwa Kativhu (son),+263 20492151,initiation,Active
+P0189,SKS-16-00348,28-8667761-R85,Sithembiso,Sithole,F,1970-06-30,021691947,,Seke South,2016-12-16,Wellington Chabata (friend),028222155,stable follow-up,Active
+P0190,ZGZ-24-00441,58-504500-k46,Nokuthula,Kanengoni,F,1994-09-13,026900435,2648 Zengeza 4,Zengeza,16/07/2024,Clever Kanengoni (husband),,initiation,Active
+P0191,SKS-25-00352,65-069179-X38,Farai,Mapfumo,M,2001-10-02,023896267,2640 Unit C Seke,Seke South,2025-08-17,Joseph Gwaze (brother),097775677,initiation,Active
+P0192,SMY-11-00544,61-1393983-K32,Chenai,Zhou,F,1986-08-29,095375731,8716 St Mary's,St Mary's,2011-10-03,Fadzai Tembo (friend),,stable follow-up,Active
+P0193,SKN-15-00959,83-6379620-E60,Admire,Mazarura,M,1969-07-26,091906408,"No. 2603 Unit F, Seke",Seke North,2015-03-22,Spiwe Shumba (friend),095218748,stable follow-up,Active
+P0194,SKN-11-00963,45-744270-W60,Gladys,Chikwanha,F,1995-02-01,028488986,2194 Unit M Seke,Seke North,2011-06-14,Kudzai Sithole (aunt),095794335,stable follow-up,Lost to follow-up
+P0195,SKN-24-00965,79-7681824-S47,Fadzai,Mandaza,F,1979-07-02,028563214,4837 Unit H Seke,Seke North,2024-08-01,Vimbai Musona (friend),029158024,initiation,Active
+P0196,ZGZ-17-00442,21-0080879-J21,Blessing,Kativhu,F,1982-09-07,021186525,3673 Zengeza 3,Zengeza,2017-02-07,Learnmore Nyamayaro (brother),094532879,stable follow-up,Active
+P0197,ZGZ-19-00445,36-539469-K58,Obert,Mlambo,M,1989-10-20,094475053,"House 1015, Zengeza 3, Chitungwiza",Zengeza,2019-04-26,Nigel Gondo (friend),,stable follow-up,Lost to follow-up
+P0198,SMY-19-00545,52-7090526-J92,Fungai,Mutambara,M,1977-02-11,024446839,9249 St Mary's,St Mary's,2019-03-24,Blessing Mutambara (wife),099472518,treatment failure,Transferred out
+P0199,SKS-25-00356,,Tendai,Jera,F,1969-04-25,097279337,6849 Unit C Seke,Seke South,2025-06-07,Nyasha Mapfumo (aunt),026275343,initiation,Active
+P0200,ZGZ-24-00449,80-8609497-G37,Vimbai,Gwaze,F,1992-12-21,025216448,3032 Zengeza 3,Zengeza,2024-09-22,Malcom Mukwena (friend),,initiation,Active
+P0201,SMY-07-00546,50-669464-K59,Sekai,Dube,F,1984-03-31,025076960,2216 Unit D Seke,St Mary's,2007-10-10,,026880669,treatment failure,Transferred out
+P0202,SKS-10-00357,,Faith,Mukwena,F,1992-11-17,090842011,"No. 2113 Unit C, Seke",Seke South,2010-10-01,Shepherd Gumbo (son),024036760,stable follow-up,Transferred out
+P0203,SMY-14-00548,16-887536-G78,Clever,Machingura,M,1995-04-16,098067437,4732 Makoni,St Mary's,2014-11-01,Tatenda Machingura (daughter),090722046,regimen switch,Active
+P0204,SKS-13-00360,21-9721634-L56,Themba,Murambiwa,M,1978-06-09,024374967,5428 Unit D Seke,Seke South,2013-03-23,,020349943,stable follow-up,Active
+P0205,ZGZ-20-00451,71-253626-E39,Beauty,Nyathi,F,2003-12-24,091110246,"Lodger at House 1279, Zengeza 2, Chitungwiza",Zengeza,2020-08-27,Shamiso Nyathi (daughter),090423258,regimen switch,Active
+P0206,ZGZ-16-00452,75140609G52,Blessing,Sibanda,m,1961-10-01,023217520,3770 Zengeza 3,Zengeza,2016-01-27,,,stable follow-up,Lost to follow-up
+P0207,SMY-12-00550,30 343863 E39,Itai,Chirwa,M,24/01/1980,093414011,4635 St Mary's,St Mary's,2012-08-29,,,stable follow-up,Active
+P0208,SKS-18-00362,13-7155322-S92,Precious,Dzvairo,F,1981-01-01,091653477,Stand 1323 Nyatsime,Seke South,2018-02-14,Givemore Dzvairo (husband),,stable follow-up,Active
+P0209,SKS-14-00365,78-0075071-A95,Douglas,Kativhu,M,2010-05-30,024988281,"No. 2568 Unit C, Seke",Seke South,2014-07-21,Gladys Mpofu (mother),029281922,regimen switch,Active
+P0210,ZGZ-13-00456,58-8602263-P83,Sipho,Chirwa,M,1969-07-04,090476417,693 Unit D Seke,Zengeza,2013-11-22,Tatenda Chirwa (wife),,stable follow-up,Active
+P0211,SKN-07-00969,30-9229110-Q64,Themba,Chigumba,M,1963-01-01,+263 96169850,2365 Unit N Seke,Seke North,2007-11-09,Fungai Masuku (brother),,regimen switch,Active
+P0212,ZGZ-20-00459,38-171593-Z15,Brian,Bhebhe,M,1999-10-14,024985386,5805 Zengeza 5,Zengeza,2020-11-16,Simbarashe Bhebhe (son),+263 91635724,stable follow-up,Active
+P0213,SKS-22-00366,,Brian,Mapfumo,M,2021-11-05,099061251,"No. 932 Unit P, Seke",Seke South,2022-05-04,Yeukai Murambiwa (mother),,treatment failure,Active
+P0214,SKN-13-00971,,Spiwe,Chigumba,F,2010-05-12,,2626 Unit L Seke,Seke North,2013-09-11,Agnes Chinembiri (daughter),028152715,treatment failure,Active
+P0215,SMY-24-00553,39-6592813-A65,Blessing,Nyakudya,M,1981-07-28,029980157,8028 Zengeza 1,St Mary's,2024-06-18,Shingai Ncube (mother),090797293,initiation,Active
+P0216,SMY-17-00554,75-1702577-Q82,Blessing,Dube,F,1981-01-01,090485079,"House 2519, Zengeza 1, Chitungwiza",St Mary's,2017-10-01,Memory Jera (mother),096669878,regimen switch,Active
+P0217,SMY-14-00555,43-3664955-R94,Trust,Gwaze,M,1992-03-30,029447364,4108 St Mary's,St Mary's,2014-12-02,Blessing Musona (brother),022190215,regimen switch,Active
+P0218,SMY-24-00557,51-6768378-F15,Mercy,Shumba,F,1990-01-15,096929670,"House 5767, St Mary's, Chitungwiza",St Mary's,2024-01-04,Rudo Bhebhe (aunt),+263 96072045,initiation,Active
+P0219,SKN-24-00975,15 3489578 H83,Shamiso,Mlambo,F,1980-11-01,022 826 614,"No. 8026 Unit L, Seke",Seke North,2024-05-01,,,initiation,Active
+P0220,SKN-25-00977,72 4527430 T60,Simbarashe,Nyakudya,M,1988-10-02,095 725 428,5138 Unit N Seke,Seke North,2025-07-28,Sekai Makanda (mother),099931159,initiation,Active
+P0221,SKS-19-00370,23-3499052-P31,Tatenda,Ncube,F,1972-07-04,025561096,Stand 4020 Nyatsime,Seke South,2019-03-05,,,treatment failure,Active
+P0222,SKS-24-00373,,Blessing,Mukwena,F,2024-06-27,097975079,"No. 9395 Unit P, Seke",Seke South,2024-09-10,Themba Mukwena (father),,regimen switch,Active
+P0223,ZGZ-15-00463,06-2074169-a89,Simbarashe,Gumbo,M,1978-10-18,029990407,6594 Zengeza 4,Zengeza,2015-05-26,Sekai Tembo (mother),,regimen switch,Active
+P0224,SKS-19-00374,49-6932587-A94,Farirai,Chakanetsa,F,1979-02-01,025375964,"No. 6680 Unit B, Seke",Seke South,2019-02-08,Collen Nyathi (brother),027349997,regimen switch,Active
+P0225,ZGZ-16-00466,43-675427-P42,Kuda,Mutasa,M,1955-07-27,,,Zengeza,2016-05-27,Shingai Mukwena (sister),025485704,stable follow-up,Active
+P0226,ZGZ-18-00470,39-0261858-N21,Patience,Gumbo,F,1963-06-15,092888343,1846 Zengeza 4,Zengeza,2018-11-29,Rudo Ncube (aunt),095500957,stable follow-up,Active
+P0227,SMY-24-00560,26-1986118-Y36,Peter,Nyakudya,M,1992-06-25,027890020,"House 46, Zengeza 1, Chitungwiza",St Mary's,2024-04-09,Grace Bhebhe (mother),093575785,initiation,Active
+P0228,SMY-06-00564,03-7147036-B38,Loveness,Phiri,F,1986-03-13,097450787,"House 4465, Makoni, Chitungwiza",St Mary's,2006-03-29,Blessing Kanengoni (daughter),,regimen switch,Active
+P0229,SKN-21-00978,01-4915303-R47,Loveness,Chinembiri,F,1981-12-14,091707401,6615 Unit N Seke,Seke North,2021-03-09,Sithembiso Phiri (aunt),,treatment failure,Died
+P0230,SKS-22-00378,,Thandiwe,Zulu,F,2021-07-07,,Lodger at Stand 9888 Nyatsime,Seke South,2022-06-01,Faith Kamba (mother),,treatment failure,Active
+P0231,SKN-10-00979,02-6195949-Y93,Shepherd,Muchengeti,M,1966-01-02,023067301,"Lodger at No. 8274 Unit G, Seke",Seke North,2010-09-29,Rudo Chabata (mother),029673349,treatment failure,Active
+P0232,SMY-10-00568,47 787701 W69,Sharon,Musona,F,1992-12-04,093901063,474 Zengeza 1,St Mary's,2010-07-28,,,stable follow-up,Active
+P0233,ZGZ-24-00473,01-7402357-s25,Lovemore,Nyamayaro,M,1966-05-13,+263 21839185,6490 Zengeza 2,Zengeza,2024-01-26,,027937456,initiation,Active
+P0234,ZGZ-15-00475,44-3065335-M15,Eunice,Mwale,F,1982-12-28,096231867,"House 677, Zengeza 3, Chitungwiza",Zengeza,2015-12-16,Blessing Mhlanga (friend),027138291,regimen switch,Active
+P0235,ZGZ-09-00476,77-275749-M65,Shingai,Chirwa,F,1962-06-21,092 494 994,"House 6768, Zengeza 5, Chitungwiza",Zengeza,30/09/2009,Chenai Shumba (friend),+263 97519617,regimen switch,Active
+P0236,SMY-17-00570,20-395907-T86,Chenai,Masuku,F,1993-01-09,027 935 499,"House 1483, Makoni, Chitungwiza",St Mary's,2017-10-14,Learnmore Masuku (son),,treatment failure,Active
+P0237,SKS-16-00379,,Faith,Nyamayaro,F,1984-07-30,027203870,"No. 2539 Unit D, Seke",Seke South,2016-11-18,Mercy Mudzingwa (mother),097636552,treatment failure,Active
+P0238,SMY-17-00573,58-9470038-H23,Takudzwa,Gwaze,M,1964-01-20,026186029,"House 2132, Zengeza 1, Chitungwiza",St Mary's,2017-12-20,,,treatment failure,Died
+P0239,SKN-21-00982,35-2719206-C86,Rutendo,Mushonga,F,2004-03-29,028413640,9240 Unit J Seke,Seke North,2021-10-28,Matipa Chikwanha (mother),020881918,treatment failure,Active
+P0240,SKS-24-00381,,Peter,Zhou,M,2014-03-26,94885496,876 Unit K Seke,Seke South,2024-08-02,Edmore Zhou (father),093182477,initiation,Active
+P0241,SMY-18-00574,66-7116738-L57,Tendai,Nyakudya,F,2013-07-04,22644318,8411 Makoni,St Mary's,2018-10-14,,025295220,treatment failure,Active
+P0242,SKN-19-00985,,Shamiso,Nyakudya,F,2018-07-12,097170153,,Seke North,2019-06-18,,022606953,treatment failure,Transferred out
+P0243,SKN-24-00989,,Simbarashe,Bhebhe,M,1977-10-22,098489280,"No. 5426 Unit F, Seke",Seke North,2024-08-12,,097434558,initiation,Active
+P0244,SKN-12-00992,69-2731646-L46,Chiedza,Zhou,female,1959-04-22,020552306,"No. 697 Unit L, Seke",Seke North,2012-06-24,Shamiso Zhou (daughter),095750790,regimen switch,Active
+P0245,ZGZ-14-00480,12-5936663-X92,Collen,Chigumba,M,1986-04-18,029765214,1069 Zengeza 3,Zengeza,2014-02-13,,,treatment failure,Lost to follow-up
+P0246,SKS-17-00385,65-6022107-T58,Tawanda,Chirwa,M,1957-03-24,021856071,Lodger at Stand 8832 Nyatsime,Seke South,2017-02-09,,023138426,treatment failure,Active
+P0247,SMY-25-00577,39-284146-P93,Tinotenda,Chakanetsa,F,1982-01-28,098952320,"House 8154, Makoni, Chitungwiza",St Mary's,2025-03-17,,,initiation,Active
+P0248,ZGZ-20-00481,23-772284-F32,Blessing,Mangena,M,1973-01-01,+263 25725177,9323 Zengeza 3,Zengeza,2020-08-17,Tendai Dube (aunt),024800585,stable follow-up,Active
+P0249,SMY-12-00581,37-127903-V78,Brian,Chakanetsa,M,1990-05-04,028465819,9065 Zengeza 1,St Mary's,2012-01-03,Nigel Bhebhe (brother),093067376,regimen switch,Active
+P0250,SMY-22-00583,13-1083403-P98,Prosper,Dzvairo,M,2005-09-12,094883740,7836 Makoni,St Mary's,2022-06-17,Faith Dzvairo (daughter),026106965,regimen switch,Active
+P0251,SMY-06-00586,80-7156748-E22,Loveness,Murambiwa,F,2005-05-06,096748430,5310 St Mary's,St Mary's,2006-04-04,Tawanda Murambiwa (son),,stable follow-up,Active
+P0252,SKS-07-00389,53-594008-E60,Rutendo,Kamba,F,1986-12-26,098259821,"No. 508 Unit C, Seke",Seke South,2007-01-07,,026324974,treatment failure,Active
+P0253,SKN-25-00993,16-7271238-H42,Vimbai,Mpofu,F,2005-08-29,097879995,4013 Zengeza 3,Seke North,2025-06-21,Memory Mpofu (sister),020 928 317,initiation,Active
+P0254,ZGZ-07-00484,05-754310-L29,Matipa,Jera,F,1976-11-29,025165584,3643 Zengeza 5,Zengeza,2007-04-10,,,stable follow-up,Active
+P0255,SMY-25-00588,47-1612091-F45,Nokuthula,Zhou,F,1987-02-28,027875145,9075 St Mary's,St Mary's,2025-07-04,Precious Mlambo (sister),,initiation,Active
+P0256,SMY-25-00592,25-2127156-J55,Netsai,Sithole,F,1996-03-04,,,St Mary's,2025-03-13,Learnmore Sithole (son),024344443,initiation,Active
+P0257,SKN-17-00994,47-117250-F81,Agnes,Ncube,F,1992-06-28,,5533 Unit L Seke,Seke North,2017-03-18,Spiwe Mandaza (sister),028096891,treatment failure,Lost to follow-up
+P0258,ZGZ-16-00487,22-556215-Y92,Brian,Mazarura,M,1995-11-14,021518165,7782 Zengeza 4,Zengeza,2016-04-26,Panashe Mangena (brother),,stable follow-up,Transferred out
+P0259,SMY-20-00594,78-273788-K71,Grace,Mutasa,F,1989-04-12,091186374,6367 Zengeza 1,St Mary's,2020-11-05,Chenai Gwaze (aunt),090327692,regimen switch,Active
+P0260,SMY-14-00598,28-4647818-H56,Kuda,Sibanda,M,1996-08-11,029777597,5844 St Mary's,St Mary's,2014-07-13,,025 999 423,stable follow-up,Active
+P0261,ZGZ-20-00491,,Clever,Nyakudya,M,2019-02-13,096184375,"House 3637, Zengeza 3, Chitungwiza",Zengeza,2020-10-29,Tendai Jera (gogo),097796624,treatment failure,Active
+P0262,SMY-22-00599,,Tinotenda,Machingura,F,2022-03-24,099279622,4595 Zengeza 1,St Mary's,2022-06-06,,021 045 754,treatment failure,Lost to follow-up
+P0263,SMY-21-00600,33-621301-T67,Loveness,Gondo,F,1985-11-19,094525731,1723 Zengeza 1,St Mary's,2021-02-19,Memory Gondo (daughter),025417624,stable follow-up,Active
+P0264,SMY-12-00603,,Trust,Muchengeti,M,1973-09-08,095171603,"House 7462, St Mary's, Chitungwiza",St Mary's,2012-11-07,,029476669,regimen switch,Active
+P0265,ZGZ-24-00492,25 0459493 W21,Lovemore,Zhou,M,1998-10-02,020778853,"House 1923, Zengeza 3, Chitungwiza",Zengeza,2024-10-18,Tatenda Sithole (brother),,initiation,Active
+P0266,SKN-12-00997,17-874038-W71,Shamiso,Kanengoni,f,1980-01-02,024945344,"No. 266 Unit M, Seke",Seke North,2012-04-04,Tatenda Gondo (brother),,stable follow-up,Active
+P0267,ZGZ-25-00495,69-8587186-F52,Memory,Chinembiri,F,1984-03-04,022500335,5213 Zengeza 4,Zengeza,2025-05-30,Farai Ndlovu (brother),097584001,initiation,Active
+P0268,ZGZ-11-00498,51-7028438-V37,Brian,Mpofu,M,2009-09-14,022 714 153,"House 9465, Zengeza 4, Chitungwiza",Zengeza,2011-05-05,Admire Mutasa (friend),,stable follow-up,Active
+P0269,SMY-24-00604,43-9881366-A99,Prosper,Dube,M,1993-07-10,020070425,7700 Makoni,St Mary's,2024-03-15,Gladys Sithole (mother),028723471,initiation,Active
+P0270,SKN-24-00999,736388809H59,Takudzwa,Gondo,M,1997-05-24,024027425,2974 Unit G Seke,Seke North,2024-05-16,,,initiation,Active
+P0271,ZGZ-14-00500,20-1495003-J41,Memory,Zhou,F,1980-04-20,024928909,5005 Zengeza 4,Zengeza,2014-12-17,Shamiso Musona (mother),026964727,regimen switch,Active
+P0272,SKN-16-01002,230239805V44,Tendai,Marufu,F,2000-01-01,,2393 Unit P Seke,Seke North,2016-10-18,Grace Moyo (mother),097338050,stable follow-up,Active
+P0273,SKS-12-00393,33-715117-J31,Peter,Chimombe,M,1993-10-05,098310069,"No. 3830 Unit D, Seke",Seke South,2012-03-11,Sithembiso Chimombe (daughter),029495206,regimen switch,Active
+P0274,SKN-16-01005,,Peter,Mutambara,M,2013-12-16,097655812,3715 Unit F Seke,Seke North,2016-05-30,Anesu Sibanda (mother),,stable follow-up,Active
+P0275,SKS-16-00395,,Tafadzwa,Mushonga,M,2015-10-30,,"No. 8641 Unit C, Seke",Seke South,2016-04-30,,,treatment failure,Active
+P0276,SMY-24-00607,21-2434943-B33,Patience,Zhou,F,1984-05-03,096694806,7014 Zengeza 3,St Mary's,2024-04-05,Tawanda Mhlanga (brother),097353717,initiation,Active
+P0277,SMY-19-00608,61-1037027-W87,Fadzai,Mhlanga,F,1985-11-02,028844810,9005 Makoni,St Mary's,2019-04-30,Yeukai Mandaza (mother),,regimen switch,Active
+P0278,ZGZ-24-00501,71 7299397 V22,Nokuthula,Nyathi,F,2002-01-08,021845004,"No. 5424 Unit H, Seke",Zengeza,2024-04-19,Farirai Kamba (mother),,initiation,Active
+P0279,SMY-25-00610,83-743484-S46,Ruth,Mpofu,F,1992-08-04,021094400,Lodger at 7505 St Mary's,St Mary's,2025-01-19,Loveness Phiri (daughter),092475869,initiation,Active
+P0280,ZGZ-21-00504,21-8911911-S30,Loveness,Mutasa,F,1980-04-28,098144063,,Zengeza,14/10/2021,,091708250,regimen switch,Active
+P0281,ZGZ-16-00505,,Itai,Nyathi,M,1953-10-16,098588610,8194 Zengeza 3,Zengeza,2016-12-21,Mercy Nyathi (wife),025064941,treatment failure,Active
+P0282,SKN-21-01008,48-089468-Y19,Givemore,Chigumba,M,2001-09-02,098461206,4606 Unit M Seke,Seke North,2021-03-21,Fungai Chigumba (son),+263 93366055,treatment failure,Lost to follow-up
+P0283,SKS-13-00399,49-7994154-R79,Panashe,Sithole,M,1995-11-20,093613197,1892 Unit D Seke,Seke South,2013-02-22,Spiwe Sithole (wife),021973962,treatment failure,Transferred out
+P0284,ZGZ-06-00507,64-4383717-F80,Themba,Shumba,M,1952-04-02,26327100,1935 Zengeza 2,Zengeza,2006-02-10,Tafadzwa Mpofu (brother),093715228,stable follow-up,Active
+P0285,SMY-10-00613,44-152601-L10,Gladys,Masuku,F,1992-04-14,028404832,,St Mary's,2010-02-05,Douglas Dzvairo (husband),,regimen switch,Active
+P0286,SKS-13-00400,62-4854838-Q51,Peter,Machingura,M,2009-04-21,022506524,Stand 5249 Nyatsime,Seke South,2013-07-22,Blessing Murambiwa (brother),,treatment failure,Active
+P0287,ZGZ-24-00508,23-4614296-T68,Memory,Chimombe,F,2008-07-13,029944189,2303 Zengeza 2,Zengeza,2024-06-14,Spiwe Mudzingwa (sister),097840542,initiation,Active
+P0288,SMY-24-00614,,Lovemore,Mapfumo,M,2023-12-12,090367122,"House 4994, St Mary's, Chitungwiza",St Mary's,2024-03-24,Tariro Zhou (aunt),,treatment failure,Lost to follow-up
+P0289,SKN-13-01009,60-169107-T82,Tatenda,Rusike,F,1954-08-31,,1676 Unit N Seke,Seke North,2013-05-11,Tsitsi Chigumba (friend),027305533,treatment failure,Active
+P0290,SKN-16-01011,37-234410-V30,Lovemore,Bhebhe,M,1984-12-13,021247637,"No. 5470 Unit E, Seke",Seke North,2016-09-11,,,regimen switch,Active
+P0291,SMY-24-00615,43-6414915-B81,Tatenda,Shumba,F,2007-06-23,098168840,"House 1595, St Mary's, Chitungwiza",St Mary's,2024-03-22,Joseph Ncube (husband),,initiation,Active
+P0292,SMY-24-00617,34-582854-H72,Wellington,Bhebhe,M,16/08/1992,097966049,"House 4173, Makoni, Chitungwiza",St Mary's,2024-09-21,Shingai Bhebhe (daughter),026359286,initiation,Active
+P0293,ZGZ-09-00511,65-0062928-X44,Yeukai,Makanda,F,1987-08-15,,764 Zengeza 2,Zengeza,2009-07-06,,+263 95176820,treatment failure,Active
+P0294,SMY-07-00621,08-066008-P41,Learnmore,Moyo,M,1967-05-19,024145891,,St Mary's,2007-10-30,Thandiwe Moyo (wife),024946326,stable follow-up,Active
+P0295,SKN-24-01012,09-6503428-Z35,Tsitsi,Moyo,F,1993-08-22,029 799 964,"No. 8410 Unit M, Seke",Seke North,2024-06-07,Tatenda Chiweshe (sister),020 759 099,initiation,Active
+P0296,SKS-18-00403,05-745828-J64,Joseph,Mpofu,M,1951-11-12,027949123,Stand 4297 Nyatsime,Seke South,2018-10-11,Loveness Hove (mother),092064633,stable follow-up,Active
+P0297,SMY-17-00625,18-7758262-E49,Ruvimbo,Murambiwa,f,1993-06-02,020377318,4166 St Mary's,St Mary's,2017-06-02,Gladys Murambiwa (daughter),021160106,treatment failure,Died
+P0298,ZGZ-21-00515,440383130K56,Memory,Shumba,F,2004-02-01,028 502 113,8070 Zengeza 4,Zengeza,2021-08-17,,+263 21385806,treatment failure,Died
+P0299,ZGZ-18-00519,05-781225-B91,Chipo,Phiri,F,1990-09-07,099638267,"House 6563, Zengeza 5, Chitungwiza",Zengeza,2018-10-16,Blessing Shumba (brother),020623169,treatment failure,Active
+P0300,SKS-11-00407,47-8667361-E40,Ruth,Chirwa,F,1994-07-10,097401218,"No. 2956 Unit B, Seke",Seke South,2011-12-07,Kudakwashe Chirwa (son),028930621,stable follow-up,Active
+P0301,SKN-10-01013,66-5256951-P65,Fadzai,Rusike,F,1980-07-30,096339144,"No. 8124 Unit J, Seke",Seke North,2010-03-06,Memory Masuku (mother),,stable follow-up,Active
+P0302,ZGZ-11-00520,37-427496-G99,Tendai,Bhebhe,M,1971-09-12,027572186,37 Zengeza 4,Zengeza,2011-03-15,Ruvimbo Bhebhe (wife),,stable follow-up,Active
+P0303,SMY-12-00626,84-7089701-T56,Beauty,Murambiwa,F,1977-11-15,,2490 Makoni,St Mary's,2012-11-24,Lovemore Rusike (husband),+263 22232259,stable follow-up,Transferred out
+P0304,ZGZ-10-00523,63-5798478-E24,Edmore,Dzvairo,M,1990-06-23,099097246,2982 Zengeza 3,Zengeza,2010-07-01,Eunice Dzvairo (daughter),91145161,regimen switch,Transferred out
+P0305,SMY-11-00629,66-9575160-R14,Farai,Mutambara,M,1989-05-31,098 300 690,"Lodger at House 1809, St Mary's, Chitungwiza",St Mary's,2011-09-02,Loveness Dzvairo (mother),094550103,stable follow-up,Active
+P0306,SMY-22-00631,55-321514-B23,Chipo,Bhebhe,F,1975-02-24,096026046,"House 4933, St Mary's, Chitungwiza",St Mary's,2022-03-26,Kudzai Chirwa (aunt),025081960,stable follow-up,Active
+P0307,SKS-15-00409,15-7790701-R18,Faith,Mudzingwa,F,1988-03-06,099495776,Stand 9875 Nyatsime,Seke South,2015-09-05,Anesu Phiri (friend),093757894,treatment failure,Active
+P0308,SMY-13-00633,51-0495199-C78,Rutendo,Chabata,F,1990-02-26,092934336,6762 Unit C Seke,St Mary's,2013-03-23,,,treatment failure,Active
+P0309,ZGZ-19-00526,76-7566217-M64,Shamiso,Chirwa,F,01/01/2001,029378463,5351 Zengeza 5,Zengeza,2019-10-11,,,regimen switch,Active
+P0310,ZGZ-22-00527,03-2409384-S97,Chenai,Chari,f,2000-03-25,090938462,5540 Zengeza 2,Zengeza,2022-02-23,Sekai Kanengoni (sister),,regimen switch,Active
+P0311,SKS-07-00410,05-1206295-R45,Obert,Banda,M,1978-09-06,,Stand 2493 Nyatsime,Seke South,2007-04-04,Tariro Phiri (aunt),020 717 810,stable follow-up,Active
+P0312,SKS-22-00412,48-9122881-M20,Tafadzwa,Mlambo,M,2005-05-26,021352910,5541 Unit A Seke,Seke South,2022-04-16,Agnes Mangena (friend),098253932,stable follow-up,Active
+P0313,SMY-14-00636,71-3682777-M55,Eunice,Mandaza,F,1988-10-16,027956744,"House 6174, St Mary's, Chitungwiza",St Mary's,2014-10-21,,029473108,regimen switch,Active
+P0314,SKS-21-00414,,Gladys,Chirwa,F,2021-07-07,091750940,"No. 4960 Unit O, Seke",Seke South,2021-10-04,Faith Chimombe (mother),098306564,treatment failure,Active
+P0315,SMY-07-00639,35-6382429-D32,Douglas,Gwaze,M,1963-10-02,095642016,1641 Zengeza 1,St Mary's,2007-01-03,Tawanda Zulu (brother),,stable follow-up,Active
+P0316,ZGZ-19-00531,,Primrose,Nyakudya,F,1956-01-02,028978482,,Zengeza,2019-10-27,Anesu Banda (sister),,regimen switch,Active
+P0317,SKS-15-00417,81-6854623-S73,Netsai,Mandaza,F,1997-06-05,024553798,"No. 9319 Unit D, Seke",Seke South,2015-07-03,Loveness Kamba (aunt),096635663,regimen switch,Active
+P0318,ZGZ-13-00532,52-4201400-N62,Nokuthula,Muchengeti,F,1984-01-29,027979054,3823 Zengeza 5,Zengeza,2013-04-09,Munyaradzi Muchengeti (son),,stable follow-up,Active
+P0319,SKS-21-00418,,Tendai,Mukwena,F,1982-01-23,099409833,"No. 7609 Unit P, Seke",Seke South,2021-07-19,,,regimen switch,Active
+P0320,SKS-20-00419,28-9090874-F97,Beauty,Gumbo,F,1988-01-17,091163526,"No. 6722 Unit A, Seke",Seke South,2020-01-25,Learnmore Gumbo (son),097484530,treatment failure,Active
+P0321,ZGZ-12-00535,84-798116-L61,Ruth,Bhebhe,F,1967-06-15,023011531,"House 7805, Zengeza 4, Chitungwiza",Zengeza,2012-07-18,,,stable follow-up,Active
+P0322,SKN-09-01015,23-792355-Y53,Tapiwa,Mudzingwa,M,1982-06-23,026204424,"No. 5217 Unit N, Seke",Seke North,2009-12-17,Primrose Kanengoni (daughter),026033201,stable follow-up,Lost to follow-up
+P0323,SMY-19-00643,57-1039848-G79,Chiedza,Sithole,F,1977-02-19,099339789,Lodger at 1446 St Mary's,St Mary's,2019-12-05,Malcom Sithole (husband),095157351,stable follow-up,Active
+P0324,SMY-08-00647,52-0471870-L57,Chipo,Machingura,F,1965-12-30,098070413,4889 Makoni,St Mary's,2008-12-16,Malcom Shumba (friend),27129808,stable follow-up,Active
+P0325,SMY-13-00650,,Itai,Chigumba,M,2012-10-29,091536357,6710 St Mary's,St Mary's,2013-05-27,Fadzai Musona (aunt),,treatment failure,Active
+P0326,ZGZ-07-00538,74-6659902-C42,Mercy,Matanda,F,1977-01-01,091 361 770,7870 St Mary's,Zengeza,2007-02-05,Shamiso Makanda (sister),,regimen switch,Active
+P0327,SMY-19-00652,66 1722300 C21,Rutendo,Mudzingwa,F,1952-11-07,090411702,5910 Zengeza 1,St Mary's,2019-06-15,Kudzai Chinembiri (sister),090065147,regimen switch,Active
+P0328,ZGZ-20-00541,63-8439840-H14,Netsai,Shumba,F,1992-11-29,096158982,8429 Zengeza 4,Zengeza,2020-04-21,,,treatment failure,Active
+P0329,SKN-06-01019,69106225A84,Malcom,Nyathi,M,1976-09-17,027 821 451,"No. 1729 Unit M, Seke",Seke North,2006-08-16,Fungai Musona (brother),020716687,regimen switch,Active
+P0330,SMY-24-00653,61-9121959-J26,Chenai,Mangena,F,1979-01-26,023909385,3165 Makoni,St Mary's,2024-08-09,Givemore Mangena (son),,initiation,Active
+P0331,ZGZ-24-00545,67-0382768-T91,Shingai,Muchengeti,F,1992-06-12,,7735 Zengeza 4,Zengeza,2024-11-26,Chiedza Matanda (mother),,initiation,Active
+P0332,SKN-09-01022,22-3158346-F91,Kudzai,Kanengoni,F,09/01/2007,025104336,9362 Unit J Seke,Seke North,2009-02-28,Ruth Kanengoni (daughter),+263 99555203,regimen switch,Active
+P0333,SMY-07-00656,64 2789259 Y14,Anesu,Chirwa,F,1962-06-06,021399698,7762 Makoni,St Mary's,2007-01-19,,026843214,regimen switch,Active
+P0334,SMY-09-00658,66-0552553-H33,Givemore,Marufu,M,1987-01-05,098803730,Lodger at 5581 St Mary's,St Mary's,2009-01-17,Rutendo Ndlovu (friend),,treatment failure,Active
+P0335,SMY-07-00662,79-972376-P30,Nyasha,Gwaze,F,1989-12-14,029650404,"No. 1261 Unit G, Seke",St Mary's,2007-10-24,Anesu Nyamayaro (sister),093870853,regimen switch,Active
+P0336,SKS-16-00421,,Nokuthula,Chikwanha,F,2011-09-17,099332224,"No. 1523 Unit O, Seke",Seke South,2016-12-19,,028809736,regimen switch,Active
+P0337,SKS-20-00422,,Tsitsi,Machingura,F,2014-08-16,094981605,"No. 4953 Unit G, Seke",Seke South,2020-01-13,Mercy Mukwena (mother),023023478,regimen switch,Active
+P0338,ZGZ-18-00549,52-8040000-Q76,Constance,Phiri,F,1971-05-09,029698189,2303 Zengeza 5,Zengeza,2018-06-25,Chiedza Gumbo (mother),028670659,stable follow-up,Active
+P0339,SKN-09-01025,59-3345675-E27,Nigel,Machingura,M,1985-12-24,094193998,4997 Unit P Seke,Seke North,2009-04-21,Chenai Ndlovu (mother),,stable follow-up,Active
+P0340,SMY-24-00663,51 3929027 N80,Joseph,Matanda,M,1961-08-21,093944917,2796 Unit H Seke,St Mary's,2024-06-20,Godfrey Matanda (son),028905608,initiation,Active
+P0341,ZGZ-12-00552,40-7603733-R80,Givemore,Sibanda,M,2007-12-19,027951262,"No. 2109 Unit B, Seke",Zengeza,2012-08-31,Constance Sibanda (wife),095054339,treatment failure,Active
+P0342,ZGZ-24-00556,,Godfrey,Dube,M,2023-12-05,092959214,1390 Zengeza 3,Zengeza,2024-02-07,,+263 96578753,regimen switch,Active
+P0343,SMY-19-00665,65-3020292-Q83,Shepherd,Chinembiri,M,1988-01-01,023691250,"No. 2262 Unit E, Seke",St Mary's,2019-02-05,,,regimen switch,Active
+P0344,SKN-14-01027,562802518W36,Sipho,Mukwena,M,1991-07-22,,4732 Unit F Seke,Seke North,2014-05-06,Netsai Jera (friend),096229356,stable follow-up,Active
+P0345,SMY-21-00669,60-8874835-Q62,Obert,Chigumba,M,1980-12-01,,406 Makoni,St Mary's,2021-10-14,Netsai Chigumba (wife),,regimen switch,Active
+P0346,ZGZ-09-00558,,Sekai,Banda,F,1993-05-09,,9243 Zengeza 2,Zengeza,2009-11-03,Takudzwa Shumba (brother),,stable follow-up,Active
+P0347,SKS-18-00423,42-7623001-F10,Patience,Chimombe,F,1983-01-21,090459783,Stand 6110 Manyame Park,Seke South,2018-01-14,,,stable follow-up,Transferred out
+P0348,SKN-19-01029,048519729A64,Takudzwa,Murambiwa,M,1953-05-26,+263 99848262,"No. 763 Unit L, Seke",Seke North,2019-01-27,Tatenda Machingura (sister),026366182,stable follow-up,Active
+P0349,ZGZ-14-00560,63-455150-A30,Nokuthula,Chimombe,F,1969-03-29,099255036,Lodger at 4276 Zengeza 5,Zengeza,2014-05-18,,,stable follow-up,Active
+P0350,SKN-24-01030,01-216332-M92,Anesu,Zulu,F,1988-05-05,023995856,,Seke North,2024-09-04,,025662067,initiation,Active
+P0351,SMY-12-00670,52 1135144 C46,Kudakwashe,Bhebhe,M,1994-10-28,023129030,672 Zengeza 1,St Mary's,2012-10-05,Gift Gondo (brother),,stable follow-up,Active
+P0352,SMY-11-00674,80-6853817-W51,Edmore,Masuku,M,2010-05-18,,"No. 3566 Unit F, Seke",St Mary's,2011-07-09,Mercy Jera (mother),092322937,treatment failure,Lost to follow-up
+P0353,SMY-08-00678,53-175523-D22,Shingai,Nyamayaro,F,1959-04-11,094447735,2107 Zengeza 1,St Mary's,2008-01-27,Tinotenda Masuku (sister),97254634,treatment failure,Active
+P0354,ZGZ-08-00562,25-1336281-N99,Munyaradzi,Moyo,M,1987-03-25,091673152,1262 Zengeza 5,Zengeza,2008-07-31,Tsitsi Shumba (sister),+263 29291193,regimen switch,Active
+P0355,ZGZ-17-00564,07-2847989-B91,Blessing,Chiweshe,F,1951-10-20,095689033,"House 9846, Zengeza 2, Chitungwiza",Zengeza,2017-11-30,Shepherd Nyakudya (son),,regimen switch,Active
+P0356,SMY-19-00679,70-6835201-L74,Beauty,Kanengoni,F,1999-12-10,022475565,"House 4711, St Mary's, Chitungwiza",St Mary's,2019-11-25,Kuda Murambiwa (friend),094143384,stable follow-up,Active
+P0357,ZGZ-22-00566,70-3936032-M75,Nokuthula,Musona,F,24/07/1993,097872419,773 Zengeza 3,Zengeza,2022-01-27,Farai Musona (husband),027210068,treatment failure,Active
+P0358,ZGZ-12-00568,74-7703257-L34,Faith,Gwaze,F,1984-08-21,092570984,1552 Zengeza 5,Zengeza,2012-11-03,Lovemore Gwaze (son),,regimen switch,Active
+P0359,ZGZ-08-00570,73-4298244-M16,Tonderai,Shumba,M,1952-01-01,090595525,8634 Zengeza 4,Zengeza,2008-01-18,Shingai Mutasa (mother),024558831,stable follow-up,Active
+P0360,SMY-07-00683,11-7545320-E98,Farai,Tembo,M,1952-12-23,094905319,2622 Makoni,St Mary's,2007-07-21,Munyaradzi Tembo (son),098118747,regimen switch,Active
+P0361,SKS-14-00427,72-8642872-S71,Primrose,Zulu,F,1985-08-11,+263 22435858,"No. 5568 Unit A, Seke",Seke South,2014-01-09,,,stable follow-up,Active
+P0362,SKS-15-00429,51-2846696-G25,Chiedza,Mangena,F,2013-12-20,096752582,1181 Unit C Seke,Seke South,2015-11-16,Precious Marufu (mother),023100549,treatment failure,Active
+P0363,ZGZ-19-00573,43-2185233-N21,Tonderai,Chakanetsa,M,1997-03-15,099878144,3572 Zengeza 3,Zengeza,2019-05-11,Matipa Kanengoni (sister),020526023,treatment failure,Active
+P0364,SKS-17-00433,46-0461934-E83,Rudo,Rusike,F,1960-08-04,096076260,"No. 2822 Unit E, Seke",Seke South,2017-04-02,Tendai Tembo (brother),026565353,regimen switch,Active
+P0365,SMY-13-00685,75-5584574-G77,Memory,Chakanetsa,F,1994-02-26,091545884,4661 Zengeza 1,St Mary's,2013-10-07,Ropafadzo Chakanetsa (sister),021008536,stable follow-up,Active
+P0366,SKS-19-00435,60-7113056-P44,Prosper,Mutasa,M,2000-10-07,023749927,"No. 8647 Unit G, Seke",Seke South,2019-06-23,Agnes Chari (aunt),,treatment failure,Died
+P0367,SMY-09-00686,56-9044764-D21,Spiwe,Mlambo,F,1991-05-06,021135126,"House 3156, St Mary's, Chitungwiza",St Mary's,2009-07-20,,24754222,treatment failure,Active
+P0368,ZGZ-25-00574,29699110T35,Tafadzwa,Ndlovu,M,2005-05-08,025132056,8715 Zengeza 5,Zengeza,2025-01-08,Sithembiso Zhou (friend),095040285,initiation,Active
+P0369,ZGZ-12-00577,15-370301-T94,Vimbai,Banda,F,25/04/1964,023208489,,Zengeza,2012-06-25,Tinashe Banda (son),,regimen switch,Active
+P0370,SKS-17-00437,70-7507016-P17,Constance,Kamba,F,1987-08-12,,"No. 7846 Unit A, Seke",Seke South,2017-09-28,Tsitsi Kamba (daughter),024 990 362,stable follow-up,Lost to follow-up
+P0371,ZGZ-21-00581,62-5925255-E75,Matipa,Mandaza,F,1954-05-09,,"House 9393, Zengeza 3, Chitungwiza",Zengeza,2021-05-01,,27986902,stable follow-up,Active
+P0372,SMY-11-00689,74-0082741-H52,Rudo,Sithole,F,2008-06-30,095748838,"House 15, Zengeza 1, Chitungwiza",St Mary's,2011-07-01,Sharon Ndlovu (mother),020775108,stable follow-up,Active
+P0373,SKN-22-01032,59-6487742-C75,Loveness,Matanda,F,1990-03-04,022941183,,Seke North,2022-04-05,Loveness Mangena (aunt),091571765,stable follow-up,Active
+P0374,SKS-08-00440,18-496070-D39,Tsitsi,Mlambo,F,1990-07-27,027052953,"No. 8366 Unit N, Seke",Seke South,2008-11-05,Blessing Mlambo (son),027427257,treatment failure,Active
+P0375,SMY-12-00693,85-6935716-X99,Blessing,Mapfumo,M,1977-11-29,097923701,,St Mary's,2012-04-09,Loveness Jera (friend),,stable follow-up,Active
+P0376,SMY-20-00696,48-2296413-H29,Patience,Gondo,F,2020-02-20,097727441,"House 8695, Zengeza 1, Chitungwiza",St Mary's,2020-05-22,Rudo Muchengeti (aunt),022313932,stable follow-up,Active
+P0377,SKN-15-01033,41-3619574-T22,Precious,Mutambara,F,1998-02-11,095485832,2725 Zengeza 5,Seke North,2015-12-14,Takunda Moyo (brother),099 935 556,stable follow-up,Active
+P0378,SKS-17-00443,18-9653708-S94,Grace,Moyo,F,1968-07-15,026423353,Stand 3920 Manyame Park,Seke South,2017-11-22,,,stable follow-up,Died
+P0379,SMY-15-00697,26-833273-F61,Shingai,Mangena,F,1995-11-10,094865613,"House 7031, Zengeza 1, Chitungwiza",St Mary's,2015-12-24,Gift Kanengoni (son),28373856,treatment failure,Active
+P0380,SKN-12-01035,83-7889994-L23,Lovemore,Makanda,M,1990-10-21,,9999 Unit J Seke,Seke North,2012-07-18,Sithembiso Chigumba (aunt),,regimen switch,Active
+P0381,SKS-20-00447,84-283005-F26,Clever,Mlambo,M,1954-05-01,025401762,8755 Unit H Seke,Seke South,2020-11-07,Sipho Musona (brother),095412242,regimen switch,Active
+P0382,SMY-13-00699,44-7134456-P97,Tinotenda,Mutambara,F,1980-11-06,091735856,"House 1316, Makoni, Chitungwiza",St Mary's,2013-10-01,Takunda Mutambara (husband),090651680,regimen switch,Lost to follow-up
+P0383,SKS-21-00448,52-1638478-F65,Tinotenda,Kamba,F,1959-09-26,022781729,Lodger at 9835 Unit O Seke,Seke South,19/04/2021,Lovemore Chigumba (brother),,regimen switch,Active
+P0384,SKS-24-00451,36-0683797-N41,Obert,Machingura,M,2000-07-10,029627787,"Lodger at No. 9556 Unit G, Seke",Seke South,2024-08-05,Themba Machingura (son),099852887,initiation,Transferred out
+P0385,SKN-18-01036,16-2858777-L81,Clever,Mangena,M,1991-12-19,097956777,"No. 4990 Unit K, Seke",Seke North,2018-07-17,Ruvimbo Mangena (daughter),096571664,stable follow-up,Active
+P0386,ZGZ-10-00583,22-3477719-A96,Tinotenda,Makanda,F,1972-01-01,096457281,,Zengeza,2010-11-25,Matipa Makanda (daughter),097618075,regimen switch,Active
+P0387,SKN-12-01039,81-6802803-B10,Clever,Kativhu,M,1989-05-23,021143934,495 Zengeza 2,Seke North,2012-11-09,Admire Mhlanga (friend),096 399 523,treatment failure,Lost to follow-up
+P0388,SMY-24-00700,75-4176282-W17,Rudo,Chiweshe,F,2001-07-01,,"House 291, Makoni, Chitungwiza",St Mary's,20/01/2024,Tatenda Chiweshe (son),095141249,initiation,Transferred out
+P0389,SMY-16-00701,45-2938635-F28,Tonderai,Chigumba,M,1987-09-06,093632700,9945 St Mary's,St Mary's,2016-06-04,,,regimen switch,Active
+P0390,ZGZ-10-00586,82-155180-R30,Nyasha,Mlambo,F,1971-04-19,025035347,"House 3191, Zengeza 2, Chitungwiza",Zengeza,2010-09-01,,093 849 982,stable follow-up,Active
+P0391,ZGZ-17-00590,,Patience,Nyamayaro,F,1954-09-06,091164533,5060 Zengeza 2,Zengeza,2017-05-06,,020709565,stable follow-up,Active
+P0392,SMY-10-00703,24-4818951-E53,Thandiwe,Hove,F,1990-09-28,92144003,"No. 6768 Unit M, Seke",St Mary's,2010-02-13,Eunice Chigumba (sister),091281673,stable follow-up,Active
+P0393,SKS-22-00455,03-9924846-T42,Memory,Murambiwa,F,1980-07-01,025525142,Stand 5767 Manyame Park,Seke South,2022-04-01,Fungai Murambiwa (son),093846664,stable follow-up,Active
+P0394,SMY-21-00705,38-3176310-Q78,Ruth,Phiri,F,1952-07-15,097280086,729 St Mary's,St Mary's,2021-02-06,Grace Machingura (mother),096075823,treatment failure,Active
+P0395,SKN-08-01041,39-209551-W92,Simbarashe,Mangena,M,1955-01-11,020746297,"No. 6924 Unit L, Seke",Seke North,2008-04-17,Tatenda Mpofu (aunt),029601329,treatment failure,Active
+P0396,ZGZ-14-00594,,Constance,Sibanda,F,2010-07-12,029142565,"House 9600, Zengeza 4, Chitungwiza",Zengeza,2014-09-18,Agnes Chikwanha (mother),020138226,stable follow-up,Lost to follow-up
+P0397,ZGZ-06-00595,,Shepherd,Gumbo,M,1979-07-12,022248432,8594 Zengeza 4,Zengeza,2006-04-29,Sithembiso Kativhu (sister),,stable follow-up,Active
+P0398,SKS-22-00456,,Tariro,Chigumba,F,2020-06-17,+263 99913105,"No. 3471 Unit P, Seke",Seke South,2022-01-02,,,stable follow-up,Active
+P0399,SKN-18-01045,,Trust,Dube,M,1988-01-01,099309444,3682 Unit G Seke,Seke North,2018-06-09,Gift Dube (son),,stable follow-up,Active
+P0400,SKS-24-00458,22-8964449-C69,Munyaradzi,Bhebhe,M,1993-02-03,028075340,"No. 4335 Unit H, Seke",Seke South,2024-07-14,Blessing Muchengeti (friend),,initiation,Active
+P0401,SKN-25-01048,,Chiedza,Hove,F,2020-10-03,,6975 Unit M Seke,Seke North,2025-04-18,Patience Phiri (gogo),027838300,initiation,Active
+P0402,SKS-16-00461,56-470893-L94,Givemore,Kativhu,M,1954-05-29,091359241,"No. 4281 Unit O, Seke",Seke South,2016-12-01,Patience Hove (aunt),,treatment failure,Active
+P0403,SKS-10-00462,22-6945538-W96,Tonderai,Ncube,M,1967-03-18,028301759,Stand 2321 Manyame Park,Seke South,2010-07-13,Faith Zhou (daughter),098001663,treatment failure,Active
+P0404,SKS-20-00463,34-840959-H11,Douglas,Kamba,M,1952-01-19,,Stand 8010 Nyatsime,Seke South,2020-04-26,,095991711,stable follow-up,Active
+P0405,SMY-20-00709,51-769787-Y18,Sekai,Matanda,F,1963-01-31,097545272,2760 Makoni,St Mary's,2020-04-21,Primrose Ncube (sister),026488848,stable follow-up,Active
+P0406,SMY-21-00710,67-8341592-J97,Rudo,Zulu,F,1985-03-23,98340991,"Lodger at House 3572, Zengeza 2, Chitungwiza",St Mary's,2021-02-24,Prosper Sibanda (friend),022983060,treatment failure,Transferred out
+P0407,ZGZ-19-00597,57-9719632-W50,Vimbai,Chakanetsa,F,2016-09-19,022618064,"No. 8083 Unit A, Seke",Zengeza,2019-06-09,Eunice Chirwa (gogo),095065192,regimen switch,Active
+P0408,SMY-19-00713,58-056258-C35,Lameck,Chinembiri,M,1996-12-14,092345719,"House 4594, Zengeza 1, Chitungwiza",St Mary's,2019-01-27,Admire Mutasa (brother),,stable follow-up,Active
+P0409,SKN-15-01049,03-1897946-S81,Constance,Makanda,F,1969-04-07,021699299,"No. 9174 Unit H, Seke",Seke North,2015-05-31,,021399590,stable follow-up,Active
+P0410,SKN-11-01051,16-392299-D66,Chiedza,Masuku,F,1961-03-10,,"No. 3190 Unit M, Seke",Seke North,2011-05-18,,90762542,stable follow-up,Active
+P0411,ZGZ-19-00601,03-7731991-R93,Beauty,Chabata,F,1996-06-24,099147187,"House 5203, Zengeza 2, Chitungwiza",Zengeza,2019-11-06,Tawanda Chabata (husband),025067797,treatment failure,Active
+P0412,SKS-18-00467,,Chenai,Sibanda,F,1992-01-01,+263 93626682,Lodger at Stand 2462 Nyatsime,Seke South,2018-07-08,Beauty Mhlanga (aunt),,stable follow-up,Active
+P0413,SKN-12-01054,62-2769718-A26,Fungai,Chikwanha,M,1991-11-22,,"No. 9000 Unit J, Seke",Seke North,2012-05-23,Nyasha Mwale (friend),,stable follow-up,Active
+P0414,SKS-11-00471,64-3237273-C56,Malcom,Mudzingwa,M,1980-09-28,,"No. 300 Unit D, Seke",Seke South,2011-08-23,,,stable follow-up,Active
+P0415,SMY-24-00717,09-2210811-R28,Ropafadzo,Sibanda,F,1985-01-01,024570885,5024 Makoni,St Mary's,2024-01-24,Givemore Masuku (brother),099691211,initiation,Active
+P0416,SMY-13-00718,86-6815821-G61,Nokuthula,Machingura,F,1973-03-14,,"House 2688, Zengeza 1, Chitungwiza",St Mary's,2013-12-11,Rutendo Kamba (aunt),090714931,stable follow-up,Active
+P0417,ZGZ-24-00605,56-3628898-D60,Peter,Sibanda,M,1978-01-06,097 847 884,1808 Zengeza 2,Zengeza,2024-11-02,Munyaradzi Moyo (friend),094166886,initiation,Transferred out
+P0418,SMY-20-00720,64-003653-H42,Constance,Mudzingwa,F,1990-05-07,,"House 5438, St Mary's, Chitungwiza",St Mary's,2020-07-25,Tatenda Sithole (friend),,regimen switch,Active
+P0419,SKN-08-01056,55-3627529-G46,Tafadzwa,Sithole,M,1974-04-01,,Stand 7784 Manyame Park,Seke North,2008-08-11,Memory Sithole (daughter),091464805,treatment failure,Active
+P0420,ZGZ-15-00608,,Kudakwashe,Mwale,M,2013-05-29,,,Zengeza,2015-01-24,Obert Ncube (father),092483520,regimen switch,Active
+P0421,SMY-05-00724,48-2860808-G29,Shingai,Chiweshe,F,2004-06-01,,"House 3085, Zengeza 1, Chitungwiza",St Mary's,2005-01-04,,,regimen switch,Active
+P0422,ZGZ-12-00612,33-5986583-v14,Tinashe,Gwaze,M,1991-07-22,093387288,"House 8291, Zengeza 3, Chitungwiza",Zengeza,2012-03-08,,095547652,treatment failure,Active
+P0423,ZGZ-13-00615,21-9243456-S44,Shingai,Kanengoni,F,1988-09-29,020604725,"House 7832, Zengeza 5, Chitungwiza",Zengeza,2013-06-08,Wellington Mwale (brother),026990057,regimen switch,Active
+P0424,ZGZ-16-00617,17-3823170-N63,Shepherd,Mhlanga,M,2000-03-28,027865872,5283 Zengeza 3,Zengeza,2016-11-09,Tatenda Mhlanga (son),020870676,treatment failure,Active
+P0425,SKN-19-01058,50-703264-Z65,Agnes,Dube,F,1983-10-23,,4965 Unit G Seke,Seke North,2019-09-28,Nigel Dube (husband),,treatment failure,Active
+P0426,SKN-14-01061,,Tatenda,Chirwa,F,17/02/1988,098534625,"No. 3179 Unit L, Seke",Seke North,2014-02-16,,,treatment failure,Active
+P0427,ZGZ-20-00618,14-118618-P41,Fungai,Ndlovu,M,2000-05-31,027613719,9216 Zengeza 5,Zengeza,2020-07-13,Peter Chikwanha (brother),025370655,regimen switch,Active
+P0428,ZGZ-17-00622,10-2516468-H97,Ruth,Ncube,F,1985-08-13,027454273,Lodger at 50 Zengeza 3,Zengeza,2017-11-15,Farai Chinembiri (brother),,stable follow-up,Active
+P0429,ZGZ-18-00626,28360498S48,Blessing,Machingura,F,1979-02-20,,9280 Zengeza 3,Zengeza,2018-03-07,,028096836,stable follow-up,Active
+P0430,ZGZ-25-00629,34-798035-T19,Precious,Chari,F,2000-05-06,29431771,756 Zengeza 2,Zengeza,2025-01-26,Tendai Chinembiri (brother),,initiation,Active
+P0431,SMY-24-00727,44-4309928-Q29,Trust,Gumbo,M,2009-03-29,096118895,2954 Makoni,St Mary's,2024-01-22,Rudo Kamba (mother),094929665,initiation,Active
+P0432,SMY-10-00729,22-7601887-M24,Gladys,Tembo,F,01/09/1979,,"House 7720, Makoni, Chitungwiza",St Mary's,2010-07-23,,093408430,stable follow-up,Transferred out
+P0433,SMY-16-00730,14-971438-M10,Spiwe,Masuku,F,1991-12-27,091220292,1912 Unit B Seke,St Mary's,2016-01-07,Tatenda Rusike (mother),092952005,treatment failure,Active
+P0434,SMY-07-00732,23-2579741-X35,Takunda,Mwale,M,1981-03-15,+263 20219041,397 Zengeza 1,St Mary's,2007-10-07,Collen Kativhu (brother),,treatment failure,Active
+P0435,SMY-24-00735,50-3475723-E28,Trust,Hove,M,1979-05-22,095908275,107 Makoni,St Mary's,2024-06-28,,027738478,initiation,Active
+P0436,SKS-25-00472,40-3485267-P83,Nokuthula,Bhebhe,F,2024-11-15,090152978,Stand 7621 Manyame Park,Seke South,2025-04-16,Kudzai Chimombe (gogo),024944988,initiation,Active
+P0437,SMY-11-00737,10-6760794-C63,Themba,Tembo,M,1981-10-01,027731614,8663 Makoni,St Mary's,2011-06-13,Tichaona Kamba (brother),,stable follow-up,Active
+P0438,SKS-17-00473,85-7064962-T15,Anesu,Chigumba,F,1990-02-24,095395728,Stand 4543 Nyatsime,Seke South,2017-11-11,Shamiso Chiweshe (mother),097962012,regimen switch,Lost to follow-up
+P0439,ZGZ-20-00632,47-477686-W23,Nokuthula,Chigumba,F,2015-01-31,,"House 7186, Zengeza 5, Chitungwiza",Zengeza,2020-03-19,Tafadzwa Chigumba (father),099 297 781,regimen switch,Active
+P0440,SKN-08-01063,56-4145230-W35,Ruth,Sithole,F,1951-09-29,093 520 059,6375 Unit P Seke,Seke North,2008-03-17,,,treatment failure,Active
+P0441,SMY-24-00740,50-632962-C59,Blessing,Murambiwa,F,1987-11-07,093107093,"House 3369, Makoni, Chitungwiza",St Mary's,2024-02-02,,,initiation,Active
+P0442,SKN-25-01064,24-9962146-Q18,Shingai,Ndlovu,F,1977-02-03,024137835,4743 Unit K Seke,Seke North,2025-09-17,Sharon Mangena (sister),,initiation,Active
+P0443,SMY-17-00741,14-0979968-M34,Lovemore,Sibanda,M,1997-10-12,026 472 573,"House 2153, St Mary's, Chitungwiza",St Mary's,2017-05-18,Matipa Sibanda (wife),022631847,regimen switch,Active
+P0444,SKS-21-00476,,Constance,Gondo,F,1999-10-31,097656716,Stand 1357 Nyatsime,Seke South,2021-07-27,Precious Tembo (friend),091073273,treatment failure,Active
+P0445,ZGZ-21-00634,32-7792906-H18,Faith,Mpofu,F,1992-04-07,098820449,5755 Unit J Seke,Zengeza,2021-12-29,Joseph Mushonga (brother),094078959,stable follow-up,Active
+P0446,SKS-24-00477,66-087336-V78,Kuda,Chimombe,M,1984-04-27,020074716,"No. 8936 Unit A, Seke",Seke South,2024-09-13,Sithembiso Kativhu (sister),024880287,initiation,Active
+P0447,SKS-24-00478,69-1607554-Q62,Ropafadzo,Mandaza,F,1991-09-04,029965543,Stand 5440 Nyatsime,Seke South,2024-06-20,,020721685,initiation,Active
+P0448,SMY-06-00745,73-3994915-Z80,Spiwe,Gumbo,F,1952-09-11,099947096,501 Unit O Seke,St Mary's,2006-02-27,Tendai Zhou (aunt),097006210,regimen switch,Active
+P0449,SMY-12-00747,60-1620409-P94,Admire,Gondo,M,21/06/1984,094065352,8313 Zengeza 1,St Mary's,2012-03-17,Munyaradzi Nyakudya (brother),,treatment failure,Active
+P0450,SMY-11-00751,06-206358-T55,Thandiwe,Marufu,F,1978-01-01,099849996,791 Zengeza 1,St Mary's,2011-07-29,Gladys Jera (daughter),091871046,regimen switch,Active
+P0451,SKN-14-01067,65118284P23,Precious,Bhebhe,F,2009-03-22,021347179,"No. 6071 Unit G, Seke",Seke North,2014-11-11,Tatenda Mazarura (sister),029531526,treatment failure,Active
+P0452,SMY-12-00755,71-3883680-Y12,Tonderai,Mandaza,M,1986-11-27,098314954,"Lodger at House 3424, Zengeza 1, Chitungwiza",St Mary's,2012-05-02,Loveness Phiri (sister),027 075 234,regimen switch,Active
+P0453,SMY-15-00757,50-444340-L11,Chiedza,Sibanda,F,1987-01-08,093727651,766 Makoni,St Mary's,2015-01-19,Chenai Sibanda (daughter),022081092,regimen switch,Active
+P0454,ZGZ-20-00638,83-4358978-Q18,Matipa,Ndlovu,F,1983-10-31,,"House 7528, Zengeza 3, Chitungwiza",Zengeza,2020-08-12,Patience Tembo (mother),025627956,treatment failure,Active
+P0455,SMY-24-00761,,Precious,Chinembiri,F,2006-08-27,098859393,4525 Zengeza 4,St Mary's,2024-04-20,Grace Zulu (aunt),023751962,initiation,Active
+P0456,SKN-24-01071,86-9114690-B37,Sekai,Mlambo,F,1989-04-29,025829840,"No. 2469 Unit L, Seke",Seke North,2024-11-04,Wellington Chikwanha (brother),,initiation,Active
+P0457,SMY-07-00762,38-4233013-R57,Agnes,Chinembiri,F,1990-08-11,026618587,2344 Makoni,St Mary's,2007-11-29,Matipa Chiweshe (mother),+263 28170229,regimen switch,Active
+P0458,SKS-15-00482,40-792146-M17,Primrose,Mwale,F,1956-08-02,,"No. 6974 Unit D, Seke",Seke South,2015-07-27,Rutendo Mpofu (aunt),099 248 785,stable follow-up,Active
+P0459,ZGZ-12-00641,,Kudakwashe,Musona,M,1996-11-07,023551864,8809 Zengeza 4,Zengeza,2012-11-21,Netsai Dube (mother),095296017,stable follow-up,Active
+P0460,SMY-18-00766,68002569P50,Tatenda,Mwale,M,2000-01-06,92807663,"House 5903, Zengeza 1, Chitungwiza",St Mary's,2018-08-31,Chenai Rusike (mother),,treatment failure,Active
+P0461,ZGZ-13-00643,25-8409496-G21,Blessing,Chabata,F,1994-05-09,025008309,"No. 7842 Unit G, Seke",Zengeza,2013-10-07,Ruvimbo Rusike (sister),095 111 499,stable follow-up,Active
+P0462,ZGZ-21-00644,29-805548-G58,Rutendo,Mapfumo,F,1992-07-02,099939147,"House 9231, Zengeza 5, Chitungwiza",Zengeza,2021-05-12,Tinotenda Gwaze (mother),094477708,regimen switch,Active
+P0463,ZGZ-07-00646,16-8176148-A60,Shamiso,Kativhu,F,1977-07-28,091875081,1745 Zengeza 2,Zengeza,2007-05-03,Chenai Kativhu (daughter),,treatment failure,Active
+P0464,SKN-14-01072,22-4237726-F45,Prosper,Gumbo,M,2009-07-19,093698747,1375 Unit H Seke,Seke North,2014-10-05,Spiwe Gumbo (wife),024356041,regimen switch,Active
+P0465,SMY-24-00767,,Nokuthula,Mutambara,F,2023-09-07,,Lodger at 453 Zengeza 1,St Mary's,2024-02-16,Gladys Makanda (gogo),,treatment failure,Active
+P0466,SKN-19-01076,,Gladys,Musona,F,1978-09-20,029128573,"No. 5483 Unit N, Seke",Seke North,2019-04-22,,,regimen switch,Active
+P0467,SKS-16-00484,52 9278501 X11,Tonderai,Chimombe,M,1995-05-02,,"No. 4012 Unit P, Seke",Seke South,2016-11-02,Sithembiso Chimombe (daughter),,stable follow-up,Active
+P0468,SMY-18-00771,23-1017904-C84,Loveness,Chikwanha,F,1992-09-29,093839912,"House 8437, Zengeza 1, Chitungwiza",St Mary's,2018-10-30,Beauty Nyathi (friend),024589695,regimen switch,Active
+P0469,SMY-19-00774,,Tatenda,Moyo,F,2015-12-28,090868385,"House 2830, St Mary's, Chitungwiza",St Mary's,2019-02-28,Clever Moyo (father),,treatment failure,Active
+P0470,SKN-02-01077,12-7159950-C27,Farirai,Chimombe,F,2001-10-25,026622589,"No. 4190 Unit E, Seke",Seke North,2002-10-01,Shamiso Mwale (sister),,regimen switch,Active
+P0471,ZGZ-15-00648,06-2731757-X80,Clever,Sibanda,M,1986-08-06,,8808 Zengeza 2,Zengeza,2015-12-22,Agnes Chiweshe (aunt),096 896 536,stable follow-up,Active
+P0472,SMY-13-00777,60-9735261-A60,Clever,Mapfumo,M,1955-04-23,020152995,"House 9023, Zengeza 1, Chitungwiza",St Mary's,2013-05-27,Faith Mushonga (sister),021192057,stable follow-up,Active
+P0473,SKN-10-01079,14-3539578-H22,Shingai,Mutasa,F,1990-07-06,097054112,7418 Unit M Seke,Seke North,2010-03-28,Lameck Dzvairo (brother),,treatment failure,Active
+P0474,SKS-17-00488,,Fungai,Chakanetsa,M,1985-06-27,024802744,Stand 3790 Nyatsime,Seke South,2017-12-28,Tatenda Dzvairo (mother),,treatment failure,Active
+P0475,SKS-10-00492,49-692488-N68,Tsitsi,Zhou,F,1989-01-01,021042845,2307 Unit P Seke,Seke South,2010-01-21,Tatenda Sithole (sister),024837771,regimen switch,Active
+P0476,SKN-18-01083,21140870M41,Chenai,Hove,F,2001-04-07,028699089,8836 Zengeza 5,Seke North,2018-09-20,,094183449,treatment failure,Lost to follow-up
+P0477,SMY-22-00778,48-584321-W83,Sharon,Mudzingwa,F,2003-02-16,097665578,3099 St Mary's,St Mary's,2022-06-17,,097487321,treatment failure,Active
+P0478,SMY-07-00780,45-8982098-R67,Thandiwe,Matanda,F,1978-09-06,099018406,9494 Unit N Seke,St Mary's,2007-04-19,Rutendo Mlambo (aunt),099677810,stable follow-up,Active
+P0479,SMY-17-00783,08-9732405-B36,Takudzwa,Mudzingwa,M,1974-10-27,093976525,Stand 4913 Manyame Park,St Mary's,2017-04-04,,025 991 452,stable follow-up,Active
+P0480,SKN-15-01084,64-2045198-C45,Kuda,Mangena,M,1984-11-21,098446429,"No. 6718 Unit K, Seke",Seke North,2015-01-21,Takunda Mpofu (brother),,treatment failure,Active
+P0481,SKS-19-00495,45-6818536-Z20,Rudo,Dzvairo,F,1978-10-14,+263 28272528,"No. 2235 Unit P, Seke",Seke South,2019-12-19,Gladys Gwaze (aunt),095191330,stable follow-up,Active
+P0482,SKN-24-01086,06-2821996-B79,Sipho,Mlambo,M,1985-05-22,,"No. 8948 Unit H, Seke",Seke North,2024-03-21,Beauty Shumba (wife),,initiation,Transferred out
+P0483,ZGZ-24-00651,03-8373338-E42,Rutendo,Machingura,F,2009-11-06,093062816,"House 8625, Zengeza 5, Chitungwiza",Zengeza,2024-09-19,Spiwe Mlambo (mother),029 523 693,initiation,Active
+P0484,SKS-24-00498,,Sekai,Mapfumo,F,2011-05-05,,Lodger at 52 Unit B Seke,Seke South,2024-04-10,Rudo Chakanetsa (gogo),,initiation,Lost to follow-up
+P0485,ZGZ-11-00654,26-9644183-Y22,Faith,Sithole,F,1970-04-07,098663779,,Zengeza,2011-11-23,,025156069,treatment failure,Active
+P0486,ZGZ-14-00655,85-9710699-N87,Tichaona,Nyamayaro,M,1965-04-20,099354054,"House 2275, Zengeza 2, Chitungwiza",Zengeza,2014-10-09,,024953260,treatment failure,Active
+P0487,SKS-15-00500,77-261300-H16,Prosper,Mhlanga,M,1957-11-06,091931137,9594 Unit D Seke,Seke South,2015-02-07,,091025834,regimen switch,Active
+P0488,SKS-07-00503,28-0323125-L89,Collen,Mapfumo,M,2007-01-06,099 480 695,7253 Unit P Seke,Seke South,2007-04-16,,026541104,regimen switch,Active
+P0489,SMY-09-00787,03-1088539-T33,Munyaradzi,Marufu,M,1989-07-22,099251858,"House 7736, Makoni, Chitungwiza",St Mary's,2009-02-17,,093888474,regimen switch,Active
+P0490,SKS-10-00505,60-8629046-J87,Sithembiso,Mazarura,F,1979-10-30,090942010,6139 Unit A Seke,Seke South,2010-04-16,Thandiwe Gwaze (mother),,stable follow-up,Active
+P0491,ZGZ-20-00657,08-096799-H66,Eunice,Nyamayaro,F,1993-02-20,020658806,4035 Zengeza 3,Zengeza,2020-02-06,Patience Tembo (daughter),021895457,treatment failure,Active
+P0492,SKN-08-01089,80-603365-W34,Primrose,Mapfumo,F,1977-02-19,024592174,"No. 6740 Unit B, Seke",Seke North,2008-09-15,Obert Nyakudya (friend),,regimen switch,Active
+P0493,SKN-10-01091,15-667348-D97,Fungai,Mudzingwa,M,1994-06-08,098467590,"No. 2023 Unit F, Seke",Seke North,2010-07-18,Sithembiso Murambiwa (mother),,regimen switch,Active
+P0494,ZGZ-24-00660,,Obert,Chiweshe,M,2022-07-06,094540153,8806 Zengeza 2,Zengeza,25/03/2024,,,initiation,Active
+P0495,SMY-09-00791,81-3414654-P69,Joseph,Chikwanha,M,12/02/2009,021175342,1862 Zengeza 1,St Mary's,2009-07-11,,,treatment failure,Active
+P0496,SKS-08-00509,20-3588050-F33,Constance,Mutambara,F,2005-11-21,096892176,9825 Unit A Seke,Seke South,2008-01-28,Munyaradzi Mutambara (son),095976069,treatment failure,Lost to follow-up
+P0497,SKN-24-01093,19-1539790-V45,Rudo,Mapfumo,F,1980-02-25,021556674,"No. 5955 Unit K, Seke",Seke North,2024-08-13,,,initiation,Active
+P0498,SKN-09-01097,72-9609909-R19,Primrose,Phiri,F,1981-04-20,026941657,Stand 1219 Nyatsime,Seke North,2009-01-08,,027754478,stable follow-up,Active
+P0499,SMY-23-00794,,Lameck,Murambiwa,M,2023-01-26,020832415,Lodger at 8671 Makoni,St Mary's,2023-06-10,Shingai Mutambara (gogo),097767203,stable follow-up,Active
+P0500,SKS-09-00510,38-1398545-B52,Nokuthula,Phiri,F,1992-09-10,025995406,,Seke South,2009-05-30,Tinashe Tembo (brother),,stable follow-up,Active
