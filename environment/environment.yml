@@ -326,7 +326,7 @@ dependencies:
       - tomlkit==0.14.0
       - torch==2.14.1+cu126
       - torchsummary==1.5.1
-      - tqdm==4.70.1
+      - tqdm==4.67.1
       - transformers==5.27.1
       - truststore==0.10.5
       - typer==0.29.3
