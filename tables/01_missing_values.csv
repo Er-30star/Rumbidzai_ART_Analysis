@@ -1,0 +1,31 @@
+Table,Column,Missing,Missing %,Type,Reason
+Clinical,edd,3062,97.3,Structural (expected),pregnant women only
+Clinical,gestational_age_weeks,3052,97.0,Structural (expected),pregnant women only
+Clinical,height_cm,2920,92.8,Structural (expected),mainly measured in children
+Labs,comment,1155,91.2,Structural (expected),only filled when there is a problem
+Clinical,other_conditions,2631,83.6,Structural (expected),blank = no condition recorded
+Clinical,allergies,2369,75.3,Structural (expected),blank = not recorded
+Clinical,family_planning,2247,71.4,Structural (expected),women 15-49 only
+Clinical,pregnancy_status,1928,61.3,Structural (expected),"blank for men, children, women 50+"
+Clinical,bp,1695,53.9,Structural (expected),"adults only, not every visit"
+Clinical,who_stage,1591,50.6,Structural (expected),not re-recorded every visit
+Regimens,end_date,500,48.4,Structural (expected),blank = current regimen
+Regimens,reason_for_change,500,48.4,Structural (expected),blank for the first regimen
+Labs,unit,223,17.6,Structural (expected),blank when no result
+Visits,scheduled_date,501,15.9,Structural (expected),blank for a patient's first visit
+Visits,days_late,501,15.9,Structural (expected),blank for a patient's first visit
+Labs,result,105,8.3,Structural (expected),blank = result pending / rejected
+Labs,result_date,98,7.7,Structural (expected),blank = result pending / not returned
+Visits,next_appointment_date,8,0.3,Structural (expected),blank after death
+Patients,supporter_phone,174,34.8,True gap,
+Patients,treatment_supporter,113,22.6,True gap,
+Clinical,cotrimoxazole,625,19.9,True gap,
+Clinical,tpt_status,467,14.8,True gap,
+Clinical,weight_kg,423,13.4,True gap,
+Patients,national_id,65,13.0,True gap,
+Patients,phone,60,12.0,True gap,
+Clinical,tb_screen,327,10.4,True gap,
+Regimens,line,97,9.4,True gap,
+Visits,dsd_model,159,5.0,True gap,
+Patients,address,18,3.6,True gap,
+Visits,months_dispensed,105,3.3,True gap,

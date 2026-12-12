@@ -1,0 +1,46 @@
+NOTEBOOK 01 – DATA INSPECTION REPORT (synthetic data, before de-identification)
+Created: 2026-12-12 23:57
+
+Table sizes:
+  Patients            500 rows   15 columns
+  Visits            3,160 rows   12 columns
+  Regimens          1,034 rows    7 columns
+  Labs              1,267 rows    8 columns
+  Clinical          3,146 rows   15 columns
+  Notes             3,418 rows    5 columns
+  Summaries           500 rows   10 columns
+  Identifier key    2,997 rows    5 columns
+
+Primary keys OK : 7 of 8 tables
+Links OK        : 10 of 10 links
+Consistency OK  : 3 of 3 checks
+
+Issues to handle in Notebook 03 (cleaning): 28
+  - Visits: 14 duplicate key rows (14 exact duplicates)
+  - Patients with no viral load test: 14 (2.8%)
+  - Visits with no note: 238 (7.6%)
+  - Notes with no planted identifiers: 1505 (44.0%)
+  - Identical note text (anywhere): 297
+  - Identical note text within the same patient: 3
+  - Patients.date_of_birth: 2.8% need format fixing
+  - Patients.art_start_date: 2.2% need format fixing
+  - Visits.visit_date: 2.2% need format fixing
+  - Regimens.start_date: 2.2% need format fixing
+  - Regimens.end_date: 0.5% need format fixing
+  - Labs.sample_date: 1.3% need format fixing
+  - Labs.result: 44.8% need format fixing
+  - Summaries.index_visit_date: 2.4% need format fixing
+  - Patients.sex: inconsistent spelling/case
+  - Regimens.regimen: inconsistent spelling/case
+  - Patients.supporter_phone: 34.8% missing
+  - Patients.treatment_supporter: 22.6% missing
+  - Clinical.cotrimoxazole: 19.9% missing
+  - Clinical.tpt_status: 14.8% missing
+  - Clinical.weight_kg: 13.4% missing
+  - Patients.national_id: 13.0% missing
+  - Patients.phone: 12.0% missing
+  - Clinical.tb_screen: 10.4% missing
+  - Regimens.line: 9.4% missing
+  - Visits.dsd_model: 5.0% missing
+  - Patients.address: 3.6% missing
+  - Visits.months_dispensed: 3.3% missing

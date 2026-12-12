@@ -1,0 +1,58 @@
+{
+  "title": "BART-based summarisation of synthetic HIV/ART clinical records (Chitungwiza model)",
+  "data": "Synthetic dataset, 500 patients, 4 facilities; split 350/75/75 stratified by care stage",
+  "objectives": {
+    "O1": "Identify ART clinical features essential for summarising HIV clinical reports",
+    "O2": "Develop a BART-based transformer model for automated summarisation of HIV clinical reports",
+    "O3": "Evaluate the clinical utility of the developed BART-based summarisation model"
+  },
+  "research_questions": {
+    "RQ1": "What ART clinical features are essential for summarising HIV clinical reports?",
+    "RQ2": "How can a BART-based transformer model be developed to summarise HIV clinical reports?",
+    "RQ3": "How well does the developed model perform when evaluated for clinical utility?"
+  },
+  "hypotheses": {
+    "H01": "No difference in mean review time with and without an automatically generated summary",
+    "H11": "A difference in mean review time with and without an automatically generated summary",
+    "H02": "Comprehension with a summary is inferior: mean key-fact score lower by more than 1 point (0-8 scale)",
+    "H12": "Comprehension with a summary is not inferior: mean key-fact score lower by no more than 1 point"
+  },
+  "hypothesis_tests": {
+    "review_time": "Two-sided linear mixed model: time ~ condition + period + (1|clinician) + (1|record), alpha = 0.05",
+    "comprehension": "Non-inferiority test, margin = 1 point; lower 95% CI bound of (assisted - unassisted) > -1"
+  },
+  "objective1_methods": {
+    "matcher_validation": "Precision and recall per feature group on 50 hand-checked records",
+    "panel": "Clinician panel rates 9 feature groups; I-CVI, S-CVI/Ave and modified kappa",
+    "retention_rule": "Keep a feature group if I-CVI >= 0.78",
+    "link_to_O2": "Retained features define the snapshot order, selector, template baseline and factual audit"
+  },
+  "objective2_methods": {
+    "models": [
+      "BART-base (gold targets)",
+      "BART-base (silver targets)",
+      "BioBART-base (gold targets)"
+    ],
+    "baselines": [
+      "Rule template (from O1 features)",
+      "TextRank",
+      "Lead-N"
+    ],
+    "tuning": "Grid over learning rate x epochs on validation ROUGE-L; early stopping",
+    "learning_curve": "25/50/75/100% of training data"
+  },
+  "evaluation_layers": {
+    "layer1_automatic": "ROUGE-1/2/L and BERTScore F1; bootstrap 95% CIs; paired Wilcoxon vs each baseline",
+    "layer2_factual": "Fact recall/precision per feature group; regimen and VL accuracy; hallucination rate",
+    "layer3_clinician": "Correctness, completeness, conciseness (1-5); harm severity; >= 2 raters, weighted kappa",
+    "extra": "Copy rate vs template; subgroup results (care stage, children, pregnancy, long inputs)"
+  },
+  "acceptance_criteria": {
+    "A_beats_best_baseline": "Paired difference in ROUGE-L and BERTScore F1 vs strongest baseline: 95% CI above zero",
+    "B_clinically_safe": "Regimen accuracy and VL value accuracy >= 95%, and no summary rated serious harm for a wrong or invented regimen or VL",
+    "C_clinicians_rate_usable": "Mean correctness >= 4.0 and completeness >= 3.5 (1-5 scales); reported beside the template baseline",
+    "D_saves_time_without_losing_facts": "Assisted review faster at 5% level (two-sided mixed model) AND comprehension non-inferior within the 1-point margin",
+    "interpretation": "A full pass supports only a supervised pilot on real data, nothing more"
+  },
+  "recorded_at": "2026-12-12T23:03:08"
+}

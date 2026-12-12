@@ -1,0 +1,11 @@
+Link,Child rows,Matched,Unmatched,Matched %,Result
+Visits.patient_id -> Patients.patient_id,3160,3160,0,100.0,OK
+Regimens.patient_id -> Patients.patient_id,1034,1034,0,100.0,OK
+Labs.patient_id -> Patients.patient_id,1267,1267,0,100.0,OK
+Clinical.patient_id -> Patients.patient_id,3146,3146,0,100.0,OK
+Notes.patient_id -> Patients.patient_id,3418,3418,0,100.0,OK
+Summaries.patient_id -> Patients.patient_id,500,500,0,100.0,OK
+Clinical.visit_id -> Visits.visit_id,3146,3146,0,100.0,OK
+Notes.visit_id -> Visits.visit_id,3418,3418,0,100.0,OK
+Summaries.index_visit_id -> Visits.visit_id,500,500,0,100.0,OK
+Identifier key.note_id -> Notes.note_id,2997,2997,0,100.0,OK

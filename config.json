@@ -1,0 +1,133 @@
+{
+  "seed": 42,
+  "paths": {
+    "raw": "data/raw",
+    "processed": "data/processed",
+    "restricted": "data/restricted",
+    "figures": "figures",
+    "tables": "tables",
+    "models": "models",
+    "logs": "logs"
+  },
+  "files": {
+    "patients": "SYNTHETIC_patients.csv",
+    "visits": "SYNTHETIC_visits.csv",
+    "regimens": "SYNTHETIC_regimens.csv",
+    "labs": "SYNTHETIC_labs.csv",
+    "clinical": "SYNTHETIC_clinical.csv",
+    "notes": "SYNTHETIC_notes.csv",
+    "summaries": "SYNTHETIC_summaries.csv",
+    "identifier_key": "SYNTHETIC_identifier_key.csv"
+  },
+  "facilities": [
+    "St Mary's",
+    "Seke North",
+    "Zengeza",
+    "Seke South"
+  ],
+  "care_stages": [
+    "initiation",
+    "stable follow-up",
+    "regimen switch",
+    "treatment failure"
+  ],
+  "extract_window": {
+    "start": "2023-01-01",
+    "end": "2026-06-30"
+  },
+  "age_bands": {
+    "0-4": [
+      0,
+      4
+    ],
+    "5-14": [
+      5,
+      14
+    ],
+    "15-24": [
+      15,
+      24
+    ],
+    "25-49": [
+      25,
+      49
+    ],
+    "50+": [
+      50,
+      120
+    ]
+  },
+  "date_shift_days": [
+    -365,
+    365
+  ],
+  "identifier_tags": {
+    "PATIENT_NAME": "[PATIENT]",
+    "RELATIVE_NAME": "[RELATIVE]",
+    "CLINICIAN_NAME": "[CLINICIAN]",
+    "PHONE": "[PHONE]",
+    "NATIONAL_ID": "[ID]",
+    "ART_NUMBER": "[ID]",
+    "ADDRESS": "[ADDRESS]",
+    "SCHOOL": "[SCHOOL]",
+    "DATE": "[DATE]"
+  },
+  "vl_suppressed": 50,
+  "vl_failure": 1000,
+  "iit_days": 28,
+  "feature_groups": [
+    "treatment history",
+    "virological status",
+    "immunological and clinical status",
+    "co-infection and comorbidity",
+    "adherence and retention",
+    "mental health and substance use",
+    "social circumstances and stigma",
+    "pregnancy and PMTCT",
+    "pending actions"
+  ],
+  "panel_icvi_threshold": 0.78,
+  "manual_check_sample": 50,
+  "split": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "stratify_by": "care_stage",
+  "model_name": "facebook/bart-base",
+  "alt_model_name": "GanjinZero/biobart-base",
+  "max_input_tokens": 1024,
+  "max_target_tokens": 128,
+  "generation": {
+    "num_beams": 4,
+    "max_new_tokens": 128,
+    "no_repeat_ngram_size": 3,
+    "length_penalty": 1.0
+  },
+  "training": {
+    "learning_rates": [
+      2e-05,
+      3e-05,
+      5e-05
+    ],
+    "epochs": [
+      5,
+      10
+    ],
+    "batch_size": 4,
+    "gradient_accumulation_steps": 4,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "early_stopping_patience": 3,
+    "fp16": true
+  },
+  "learning_curve_fractions": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "bootstrap_samples": 1000,
+  "confidence_level": 0.95,
+  "alpha": 0.05
+}

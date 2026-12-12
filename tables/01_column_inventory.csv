@@ -1,0 +1,78 @@
+Table,Column,Intended type,Example,Missing %,Clean %,Needs fixing %,Unique values,Notes
+Patients,patient_id,identifier,P0001,0.0,100.0,0.0,500,0 repeated values
+Patients,art_number,identifier,SKS-14-00240,0.0,100.0,0.0,500,0 repeated values
+Patients,national_id,identifier,86-0460239-Z95,13.0,87.0,0.0,435,0 repeated values
+Patients,first_name,free text,Tinotenda,0.0,100.0,0.0,83,average length 7 characters
+Patients,surname,free text,Sibanda,0.0,100.0,0.0,56,average length 7 characters
+Patients,sex,category,F,0.0,100.0,0.0,6,"INCONSISTENT CASE/SPELLING (6 spellings of 4 values): F, M, f, m, Male, female"
+Patients,date_of_birth,date,1990-01-01,0.0,97.2,2.8,480,14 in dd/mm/yyyy format; 0 other/unreadable
+Patients,phone,identifier,097451507,12.0,88.0,0.0,440,0 repeated values
+Patients,address,free text,"No. 1496 Unit D, Seke",3.6,96.4,0.0,481,average length 20 characters
+Patients,facility,category,Seke South,0.0,100.0,0.0,4,"St Mary's, Zengeza, Seke South, Seke North"
+Patients,art_start_date,date,2014-05-08,0.0,97.8,2.2,479,11 in dd/mm/yyyy format; 0 other/unreadable
+Patients,treatment_supporter,free text,Shamiso Chinembiri (aunt),22.6,77.4,0.0,384,average length 23 characters
+Patients,supporter_phone,identifier,026 529 506,34.8,65.2,0.0,326,0 repeated values
+Patients,care_stage,category,treatment failure,0.0,100.0,0.0,4,"stable follow-up, treatment failure, regimen switch, initiation"
+Patients,outcome,category,Lost to follow-up,0.0,100.0,0.0,4,"Active, Lost to follow-up, Transferred out, Died"
+Visits,visit_id,identifier,V000001,0.0,100.0,0.0,3146,14 repeated values
+Visits,patient_id,identifier,P0001,0.0,100.0,0.0,500,2660 repeated values
+Visits,facility,category,Seke South,0.0,100.0,0.0,4,"St Mary's, Zengeza, Seke North, Seke South"
+Visits,visit_date,date,2024-09-20,0.0,97.8,2.2,892,68 in dd/mm/yyyy format; 0 other/unreadable
+Visits,visit_type,category,Follow-up,0.0,100.0,0.0,6,"Follow-up, EAC session, Unscheduled, Pharmacy refill, Initiation, ANC booking"
+Visits,scheduled_date,date,2024-10-20,15.9,84.1,0.0,785,0 in dd/mm/yyyy format; 0 other/unreadable
+Visits,appointment_status,category,On time,0.0,100.0,0.0,5,"On time, Late, Returned after IIT, Unscheduled, New"
+Visits,days_late,number,1,15.9,84.1,0.0,112,range 0 to 120
+Visits,months_dispensed,number,1,3.3,96.7,0.0,4,range 1 to 6
+Visits,dsd_model,category,Standard care,5.0,95.0,0.0,5,"Standard care, Fast track, CARG, Clinic club, Out-of-facility refill"
+Visits,next_appointment_date,date,2024-10-20,0.3,99.7,0.0,881,0 in dd/mm/yyyy format; 0 other/unreadable
+Visits,entered_by,free text,Sr P. Gumbo,0.0,100.0,0.0,32,average length 13 characters
+Regimens,regimen_id,identifier,R00001,0.0,100.0,0.0,1034,0 repeated values
+Regimens,patient_id,identifier,P0001,0.0,100.0,0.0,500,534 repeated values
+Regimens,regimen,category,TDF/3TC/EFV,0.0,100.0,0.0,21,"INCONSISTENT CASE/SPELLING (21 spellings of 20 values): TDF/3TC/DTG, TDF/3TC/EFV, TLD, AZT/3TC/NVP, AZT/3TC/ATV/r, TLE"
+Regimens,line,category,1st,9.4,90.6,0.0,2,"1st, 2nd"
+Regimens,start_date,date,08/05/2014,0.0,97.8,2.2,916,23 in dd/mm/yyyy format; 0 other/unreadable
+Regimens,end_date,date,2022-03-27,48.4,51.2,0.5,473,5 in dd/mm/yyyy format; 0 other/unreadable
+Regimens,reason_for_change,category,Optimisation to DTG-based regimen,48.4,51.6,0.0,12,"National guideline change, Optimisation to DTG-based regimen, Confirmed virological failure, Transition to DTG, Toxicity: peripheral neuropathy, d4T phase-out"
+Labs,lab_id,identifier,L00001,0.0,100.0,0.0,1267,0 repeated values
+Labs,patient_id,identifier,P0001,0.0,100.0,0.0,500,767 repeated values
+Labs,test,category,Viral load,0.0,100.0,0.0,7,"Viral load, Creatinine, GeneXpert MTB/RIF, CD4, Haemoglobin, HIV drug resistance test"
+Labs,sample_date,date,2024-08-13,0.0,98.7,1.3,630,16 in dd/mm/yyyy format; 0 other/unreadable
+Labs,result_date,date,2024-08-26,7.7,92.3,0.0,622,0 in dd/mm/yyyy format; 0 other/unreadable
+Labs,result,lab result (mixed),6020,8.3,47.0,44.8,531,"non-numeric: <50 (167), LDL (112), MTB not detected (65), TND (41), Target Not Detected (41), <20 (35)"
+Labs,unit,category,copies/mL,17.6,82.4,0.0,4,"copies/mL, umol/L, cells/uL, g/dL"
+Labs,comment,free text,Pending,91.2,8.8,0.0,6,average length 16 characters
+Clinical,visit_id,identifier,V000001,0.0,100.0,0.0,3146,0 repeated values
+Clinical,patient_id,identifier,P0001,0.0,100.0,0.0,500,2646 repeated values
+Clinical,weight_kg,number,73.0,13.4,86.6,0.0,668,range 6 to 792
+Clinical,height_cm,number,92.0,92.8,7.2,0.0,78,range 60 to 165
+Clinical,bp,free text,114/79,53.9,46.1,0.0,669,average length 6 characters
+Clinical,who_stage,category,1,50.6,49.4,0.0,4,"1, 2, 3, 4"
+Clinical,tb_screen,category,Negative,10.4,89.6,0.0,3,"Negative, On TB treatment, Presumptive TB"
+Clinical,tpt_status,category,Completed,14.8,85.2,0.0,4,"Completed, On 3HP, Started 3HP, Not eligible (on TB Rx)"
+Clinical,cotrimoxazole,category,No,19.9,80.1,0.0,3,"No, Yes, No (allergy)"
+Clinical,pregnancy_status,category,Not pregnant,61.3,38.7,0.0,3,"Not pregnant, Pregnant, Breastfeeding"
+Clinical,gestational_age_weeks,number,24,97.0,3.0,0.0,31,range 10 to 41
+Clinical,edd,date,2025-04-23,97.3,2.7,0.0,32,0 in dd/mm/yyyy format; 0 other/unreadable
+Clinical,family_planning,category,Implant,71.4,28.6,0.0,4,"Implant, Injectable (Depo), Oral pills, Condoms"
+Clinical,other_conditions,category,Depression,83.6,16.4,0.0,6,"Hypertension, Depression, Diabetes, Hypertension; Depression, Hypertension; Diabetes, Diabetes; Depression"
+Clinical,allergies,category,NKDA,75.3,24.7,0.0,4,"NKDA, Sulfa (cotrimoxazole) - rash, Penicillin, NVP - skin reaction"
+Notes,note_id,identifier,N000001,0.0,100.0,0.0,3418,0 repeated values
+Notes,visit_id,identifier,V000001,0.0,100.0,0.0,2908,510 repeated values
+Notes,patient_id,identifier,P0001,0.0,100.0,0.0,500,2918 repeated values
+Notes,author_role,category,clinician,0.0,100.0,0.0,3,"clinician, counsellor, doctor"
+Notes,note_text,free text,'mapiritsi ndiri kunwa zvakanaka' per pt,0.0,100.0,0.0,3121,average length 156 characters
+Summaries,summary_id,identifier,S0001,0.0,100.0,0.0,500,0 repeated values
+Summaries,patient_id,identifier,P0001,0.0,100.0,0.0,500,0 repeated values
+Summaries,index_visit_id,identifier,V000006,0.0,100.0,0.0,500,0 repeated values
+Summaries,index_visit_date,date,2025-05-15,0.0,97.6,2.4,252,12 in dd/mm/yyyy format; 0 other/unreadable
+Summaries,care_stage,category,treatment failure,0.0,100.0,0.0,4,"stable follow-up, treatment failure, regimen switch, initiation"
+Summaries,split,category,train,0.0,100.0,0.0,3,"train, validation, test"
+Summaries,summary_text,free text,"Woman aged 25-49, on ART for 11 years (W",0.0,100.0,0.0,500,average length 362 characters
+Summaries,writer_style,category,C,0.0,100.0,0.0,3,"C, B, A"
+Summaries,word_count,number,65,0.0,100.0,0.0,67,range 25 to 102
+Summaries,key_facts,free text,regimen: TDF/3TC/DTG | viral_load: unsup,0.0,100.0,0.0,379,average length 130 characters
+Identifier key,note_id,identifier,N000002,0.0,100.0,0.0,1913,1084 repeated values
+Identifier key,identifier_type,category,RELATIVE_NAME,0.0,100.0,0.0,8,"CLINICIAN_NAME, DATE, PATIENT_NAME, PHONE, RELATIVE_NAME, ADDRESS"
+Identifier key,value,free text,Shamiso Chinembiri,0.0,100.0,0.0,1152,average length 11 characters
+Identifier key,char_start,number,38,0.0,100.0,0.0,506,range 0 to 933
+Identifier key,char_end,number,56,0.0,100.0,0.0,517,range 5 to 946

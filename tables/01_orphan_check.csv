@@ -1,0 +1,10 @@
+Check,Total,Orphans,Orphans %
+Patients with no visits,500,0,0.0
+Patients with no regimen record,500,0,0.0
+Patients with no lab results,500,0,0.0
+Patients with no viral load test,500,14,2.8
+Patients with no notes,500,0,0.0
+Patients with no summary,500,0,0.0
+Visits with no clinical record,3146,0,0.0
+Visits with no note,3146,238,7.6
+Notes with no planted identifiers,3418,1505,44.0

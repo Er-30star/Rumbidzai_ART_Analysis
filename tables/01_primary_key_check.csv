@@ -1,0 +1,9 @@
+Table,Primary key,Rows,Unique keys,Duplicate key rows,Of which exact duplicates,Missing keys,Result
+Patients,patient_id,500,500,0,0,0,OK
+Visits,visit_id,3160,3146,14,14,0,CHECK
+Regimens,regimen_id,1034,1034,0,0,0,OK
+Labs,lab_id,1267,1267,0,0,0,OK
+Clinical,visit_id,3146,3146,0,0,0,OK
+Notes,note_id,3418,3418,0,0,0,OK
+Summaries,summary_id,500,500,0,0,0,OK
+Identifier key,note_id + char_start,2997,2997,0,0,0,OK

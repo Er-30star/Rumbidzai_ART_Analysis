@@ -1,0 +1,6 @@
+Check,Rows
+"Same patient, two visits on the same date",0
+"Same patient, same lab test, same sample date",0
+"Same patient, same regimen, same start date",0
+Identical note text (anywhere),297
+Identical note text within the same patient,3

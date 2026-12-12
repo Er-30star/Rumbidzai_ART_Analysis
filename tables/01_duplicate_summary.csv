@@ -1,0 +1,9 @@
+Table,Rows,Exact duplicates,"Same content, different ID"
+Patients,500,0,0
+Visits,3160,14,0
+Regimens,1034,0,0
+Labs,1267,0,0
+Clinical,3146,0,7
+Notes,3418,0,0
+Summaries,500,0,0
+Identifier key,2997,0,0
