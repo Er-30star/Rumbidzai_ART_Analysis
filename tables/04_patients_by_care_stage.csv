@@ -1,0 +1,5 @@
+Care stage,Patients,%
+initiation,100,20.0
+stable follow-up,150,30.0
+regimen switch,125,25.0
+treatment failure,125,25.0

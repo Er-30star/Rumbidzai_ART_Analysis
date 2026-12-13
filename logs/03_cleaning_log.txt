@@ -1,0 +1,51 @@
+NOTEBOOK 2 – DATA CLEANING LOG (de-identified art data)
+Created: 2026-12-13 15:10
+
+Rules applied: 30 | Values changed in total: 25,142
+
+Step 47:
+  patients.sex: Female/female/f -> F; Male/male/m -> M – 9 values
+Step 48:
+  patients.art_start_date: Text -> date (YYYY-MM-DD) – 500 values
+  visits.visit_date: Text -> date (YYYY-MM-DD) – 3,160 values
+  visits.scheduled_date: Text -> date (YYYY-MM-DD) – 2,659 values
+  visits.next_appointment_date: Text -> date (YYYY-MM-DD) – 3,152 values
+  regimens.start_date: Text -> date (YYYY-MM-DD) – 1,034 values
+  regimens.end_date: Text -> date (YYYY-MM-DD) – 534 values
+  labs.sample_date: Text -> date (YYYY-MM-DD) – 1,267 values
+  labs.result_date: Text -> date (YYYY-MM-DD) – 1,169 values
+  clinical.edd: Text -> date (YYYY-MM-DD) – 84 values
+  summaries.index_visit_date: Text -> date (YYYY-MM-DD) – 500 values
+Step 49:
+  regimens.regimen: Spelling variants -> standard regimen name – 336 values
+  regimens.line: Blank line filled from regimen (national guideline classification) – 97 values
+Step 50:
+  labs.result (viral load): Below-detection codes (<50, LDL, TND...) -> 0 – 421 values
+  labs.result (viral load): Commas/units removed -> numeric copies/mL – 383 values
+Step 52:
+  visits.(all columns): Exact duplicate rows removed (double entry) – 14 values
+Step 53:
+  clinical.weight_kg: Decimal-point errors corrected (÷10, checked against patient's usual weight) – 10 values
+  clinical.weight_kg: Impossible weights not explained by decimal error -> blank – 0 values
+  clinical.height_cm: Impossible heights -> blank – 0 values
+Step 54:
+  visits.next_appointment_date: Date on/before visit date -> flagged (next_appt_error) and blanked – 14 values
+Step 55:
+  labs.result_status: Missing result classified as 'Rejected' – 20 values
+  labs.result_status: Missing result classified as 'Lost / not returned' – 24 values
+  labs.result_status: Missing result classified as 'Pending' – 61 values
+Step 56:
+  clinical.allergies: Split into allergy_status / allergen / reaction; blank = 'Not recorded' – 777 values
+  patients.allergy: One allergy status per patient across all visits – 381 values
+Step 57:
+  notes.note_text_expanded: Abbreviations and time notation expanded (original kept) – 2,932 values
+Step 58:
+  notes.note_text: Spacing and punctuation normalised (case unchanged) – 684 values
+  notes.note_text_expanded: Spacing and punctuation normalised (case unchanged) – 683 values
+Step 59:
+  clinical.who_stage: Carried forward within patient (last recorded stage) – 1,591 values
+  visits.days_late: Recalculated from cleaned visit and scheduled dates – 2,646 values
+
+Principles: originals kept where values were recoded (regimen_raw, line_raw, result, note_text);
+no values were filled with averages or invented; impossible values were corrected only when the
+patient's own records supported the correction, otherwise set to blank.

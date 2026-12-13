@@ -1,0 +1,70 @@
+Column,Type,Complete %,Role
+patient_id,object,100.0,Administrative (identifier / split / not for input)
+sex,object,100.0,Model input – structured / analysis
+facility,object,100.0,Model input – structured / analysis
+art_start_date,datetime64[ns],100.0,Model input – structured / analysis
+care_stage,object,100.0,Model input – structured / analysis
+outcome,object,100.0,Administrative (identifier / split / not for input)
+supporter_relationship,object,77.4,Model input – structured / analysis
+age_band,object,100.0,Model input – structured / analysis
+allergy,object,100.0,Model input – structured / analysis
+index_visit_id,object,100.0,Administrative (identifier / split / not for input)
+index_visit_date,datetime64[ns],100.0,Model input – structured / analysis
+split,object,100.0,Administrative (identifier / split / not for input)
+n_visits,int64,100.0,Model input – structured / analysis
+first_visit_date,datetime64[ns],100.0,Model input – structured / analysis
+n_on_time,int64,100.0,Model input – structured / analysis
+n_late,int64,100.0,Model input – structured / analysis
+n_iit,int64,100.0,Model input – structured / analysis
+n_unscheduled,int64,100.0,Model input – structured / analysis
+n_eac_sessions,int64,100.0,Model input – structured / analysis
+max_days_late,float64,100.0,Model input – structured / analysis
+n_late_12m,int64,100.0,Model input – structured / analysis
+n_notes,int64,100.0,Model input – structured / analysis
+n_visits_without_note,int64,100.0,Model input – structured / analysis
+n_iit_12m,int64,100.0,Model input – structured / analysis
+follow_up_months,float64,100.0,Model input – structured / analysis
+months_on_art_at_index,float64,100.0,Model input – structured / analysis
+pct_visits_on_time,float64,100.0,Model input – structured / analysis
+latest_vl_copies,float64,87.6,Model input – structured / analysis
+latest_vl_category,object,87.6,Model input – structured / analysis
+previous_vl_copies,float64,42.8,Model input – structured / analysis
+months_since_latest_vl,float64,87.6,Model input – structured / analysis
+vl_pending_at_index,bool,100.0,Model input – structured / analysis
+latest_cd4_count,float64,15.2,Model input – structured / analysis
+current_regimen,object,100.0,Model input – structured / analysis
+current_line,object,100.0,Model input – structured / analysis
+months_on_current_regimen,float64,100.0,Model input – structured / analysis
+who_stage,object,100.0,Model input – structured / analysis
+suppressed_at_index,float64,87.6,Model input – structured / analysis
+vl_trend,object,100.0,Model input – structured / analysis
+n_regimens,int64,100.0,Model input – structured / analysis
+regimen_history,object,100.0,Model input – structured / analysis
+ever_second_line,bool,100.0,Model input – structured / analysis
+last_switch_date,datetime64[ns],66.6,Model input – structured / analysis
+last_switch_reason,object,66.6,Model input – structured / analysis
+n_switches,int64,100.0,Model input – structured / analysis
+months_since_last_switch,float64,66.6,Model input – structured / analysis
+n_vl_results,int64,100.0,Model input – structured / analysis
+n_vl_unsuppressed,int64,100.0,Model input – structured / analysis
+highest_vl,float64,87.6,Model input – structured / analysis
+hivdr_pending,bool,100.0,Model input – structured / analysis
+is_child,bool,100.0,Model input – structured / analysis
+pregnant_at_index,bool,100.0,Model input – structured / analysis
+gestational_weeks_at_index,float64,0.8,Model input – structured / analysis
+breastfeeding_at_index,bool,100.0,Model input – structured / analysis
+pregnancy_during_follow_up,bool,100.0,Model input – structured / analysis
+on_tb_treatment_at_index,bool,100.0,Model input – structured / analysis
+tb_during_follow_up,bool,100.0,Model input – structured / analysis
+presumptive_tb_at_index,bool,100.0,Model input – structured / analysis
+tpt_status_latest,object,100.0,Model input – structured / analysis
+cotrimoxazole_at_index,object,78.0,Model input – structured / analysis
+all_notes,object,100.0,Model input – free text
+all_notes_expanded,object,100.0,Model input – free text
+notes_words,int64,100.0,Model input – structured / analysis
+notes_words_expanded,int64,100.0,Model input – structured / analysis
+summary_words,int64,100.0,Model input – structured / analysis
+summary_id,object,100.0,Administrative (identifier / split / not for input)
+summary_text,object,100.0,TARGET – what the model learns to write (never input)
+key_facts,object,100.0,ANSWER KEY – for factual audit only (never input)
+writer_style,object,100.0,Administrative (identifier / split / not for input)

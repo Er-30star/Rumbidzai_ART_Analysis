@@ -1,0 +1,31 @@
+Table,Column,Missing,Missing %,Decision,Reason
+Clinical,allergies,2369,75.3,Derive,Patient-level allergy status derived in step 56
+Labs,result,105,8.3,Derive,Result status (pending/rejected/lost) derived in step 55
+Visits,days_late,500,15.9,Derive,Recalculated from visit_date - scheduled_date
+Clinical,bp,1695,53.9,Leave blank,Adults only and not every visit
+Clinical,cotrimoxazole,625,19.9,Leave blank,Prophylaxis can start/stop; not carried forward
+Clinical,tb_screen,327,10.4,Leave blank,Screening result varies by visit; not carried forward
+Clinical,tpt_status,467,14.8,Leave blank,Status changes over time (started/on/completed); not carried forward
+Clinical,weight_kg,423,13.4,Leave blank,"Not measured at every visit; weight changes, so not carried forward"
+Labs,turnaround_days,98,7.7,Leave blank,Not recorded
+Labs,vl_below_detection,463,36.5,Leave blank,Not recorded
+Labs,vl_category,463,36.5,Leave blank,Not recorded
+Labs,vl_copies,463,36.5,Leave blank,Not recorded
+Labs,vl_suppressed_1000,463,36.5,Leave blank,Not recorded
+Patients,supporter_relationship,113,22.6,Leave blank,Treatment supporter not recorded
+Regimens,line_raw,97,9.4,Leave blank,Not recorded
+Visits,dsd_model,157,5.0,Leave blank,Not recorded; cannot be inferred reliably
+Visits,months_dispensed,104,3.3,Leave blank,Not recorded; cannot be inferred reliably
+Visits,next_appointment_date,22,0.7,Leave blank,Not recorded or impossible (step 54)
+Clinical,edd,3062,97.3,Structural,Pregnant women only
+Clinical,family_planning,2247,71.4,Structural,"Women 15-49, not pregnant"
+Clinical,gestational_age_weeks,3052,97.0,Structural,Pregnant women only
+Clinical,height_cm,2920,92.8,Structural,Measured mainly in children
+Clinical,other_conditions,2631,83.6,Structural,Blank = no condition recorded
+Clinical,pregnancy_status,1928,61.3,Structural,"Blank for men, children and women 50+"
+Labs,comment,1155,91.2,Structural,Only filled when there is a problem
+Labs,result_date,98,7.7,Structural,Blank when no result returned
+Labs,unit,223,17.6,Structural,Blank when no result
+Regimens,end_date,500,48.4,Structural,Blank = current regimen
+Regimens,reason_for_change,500,48.4,Structural,Blank for the first regimen
+Visits,scheduled_date,500,15.9,Structural,No scheduled date for a patient's first visit

@@ -1,0 +1,19 @@
+Check,Passed,Detail
+Exactly 500 rows,True,500 rows
+patient_id unique,True,
+No duplicate column names,True,69 columns
+No leftover _x/_y columns,True,
+Visit counts match visit-level table,True,per patient
+Index visit is the patient's last visit,True,
+First visit on/before index visit,True,
+ART start before index visit,True,
+Every patient has a current regimen,True,
+Current regimen = last in history,True,
+Switches = regimens - 1,True,
+Every patient has notes,True,
+Every patient has a summary,True,
+Every patient has a split,True,"{'train': 350, 'validation': 75, 'test': 75}"
+Split is 350 / 75 / 75,True,
+Key fields complete,True,
+No pregnancy flags for men/children,True,
+No future lab data (VL result ≤ index),True,

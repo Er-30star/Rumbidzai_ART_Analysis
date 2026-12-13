@@ -1,0 +1,11 @@
+Check,Result,Detail
+Visit-level rows = cleaned visits,True,"3,146 vs 3,146"
+visit_id unique (one row per visit),True,"3,146 unique"
+Every visit has a patient,True,0 missing
+Every visit has clinical data,True,clinical columns present
+Every visit has a regimen,True,0 missing
+All notes included,True,"3,418 of 3,418"
+No lab result after visit (no leakage),True,result_date <= visit_date
+No duplicate column names,True,59 columns
+No leftover _x/_y columns,True,
+All 500 patients present,True,500 patients

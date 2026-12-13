@@ -1,0 +1,6 @@
+care_stage,Patients,VL suppressed <1000 (%),VL undetectable <50 (%),No VL result yet (%),On 2nd/3rd line (%),Median switches,TB during follow-up (%),Hypertension (%),Depression recorded (%),Drug allergy (%)
+initiation,100.0,91.8,87.7,27.0,0.0,0.0,9.0,8.0,11.0,6.0
+stable follow-up,150.0,100.0,87.4,20.7,0.0,1.0,2.7,18.7,6.7,9.3
+regimen switch,125.0,71.9,60.3,3.2,49.6,2.0,9.6,13.6,9.6,10.4
+treatment failure,125.0,12.8,0.0,0.0,19.2,1.0,4.0,8.0,8.0,8.8
+All patients,500.0,66.0,55.0,12.4,17.2,1.0,6.0,12.1,8.8,8.8

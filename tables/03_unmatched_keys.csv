@@ -1,0 +1,8 @@
+Source,Total,Not linked,Expected?
+Clinical records,3146,0,No – should be 0
+Notes,3418,0,No – should be 0
+Regimens (ended before first visit),1034,409,Yes – earlier treatment history
+"Regimens (other, unexplained)",1034,0,No – should be 0
+VL results (returned after last visit),804,72,Yes – result came back after the last visit
+VL results (superseded before next visit),804,722,Yes – a newer result came back before the visit
+Summaries (index visit),500,0,No – should be 0

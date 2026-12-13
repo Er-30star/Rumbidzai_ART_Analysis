@@ -1,0 +1,5 @@
+care_stage,Median note tokens,% over 1024 (original),% over 1024 (expanded)
+initiation,371.5,1.0,3.0
+stable follow-up,176.5,0.0,0.0
+regimen switch,416.0,8.8,8.0
+treatment failure,614.0,9.6,12.8
