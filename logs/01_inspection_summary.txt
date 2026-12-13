@@ -1,5 +1,5 @@
 NOTEBOOK 01 – DATA INSPECTION REPORT (synthetic data, before de-identification)
-Created: 2026-12-12 23:57
+Created: 2026-12-13 11:10
 
 Table sizes:
   Patients            500 rows   15 columns

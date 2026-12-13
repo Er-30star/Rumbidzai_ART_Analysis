@@ -1,0 +1,15 @@
+Identifier type,Pattern,Group
+PHONE,"(?<!\d)\+263\s?[279]\d{7,8}(?!\d)",0
+PHONE,(?<!\d)0[29]\d\s\d{3}\s\d{3}(?!\d),0
+PHONE,(?<!\d)0[29]\d{7}(?!\d),0
+PHONE,(?<!\d)07\d{8}(?!\d),0
+PHONE,"(?<![\d,.])[29]\d{7}(?![\d,])",0
+NATIONAL_ID,"(?<![\w])\d{2}[-\s]?\d{6,7}[-\s]?[A-Za-z][-\s]?\d{2}(?![\w])",0
+ART_NUMBER,\b[A-Z]{3}-\d{2}-\d{5}\b,0
+ADDRESS,"(?:Lodger at )?(?:No\.\s?|House\s|Stand\s)?\d{1,4},?\s(?:Unit [A-P](?:,?\sSeke)?|Zengeza \d(?:,\sChitungwiza)?|St Mary's(?:,\sChitungwiza)?|Makoni(?:,\sChitungwiza)?|Manyame Park|Nyatsime)",0
+SCHOOL,\b(?:Seke|Zengeza|Chitungwiza|St Mary's) \d (?:Primary|High)\b,0
+CLINICIAN_NAME,\b(?:Sr|Dr|Mr|Mrs|Ms)\.? [A-Z]\. [A-Z][a-z]+,0
+DATE,"\b\d{1,2}/\d{1,2}/(?:\d{4}|\d{2})\b",0
+DATE,"\b\d{1,2} (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{2}\b",0
+DATE,"(?:\bon |\bRV |\()(\d{1,2}/\d{1,2})(?![/\d])",1
+DATE,\bsince ((?:19|20)\d{2})\b,1

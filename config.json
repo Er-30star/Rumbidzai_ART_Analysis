@@ -10,14 +10,14 @@
     "logs": "logs"
   },
   "files": {
-    "patients": "SYNTHETIC_patients.csv",
-    "visits": "SYNTHETIC_visits.csv",
-    "regimens": "SYNTHETIC_regimens.csv",
-    "labs": "SYNTHETIC_labs.csv",
-    "clinical": "SYNTHETIC_clinical.csv",
-    "notes": "SYNTHETIC_notes.csv",
-    "summaries": "SYNTHETIC_summaries.csv",
-    "identifier_key": "SYNTHETIC_identifier_key.csv"
+    "patients": "art_patients.csv",
+    "visits": "art_visits.csv",
+    "regimens": "art_regimens.csv",
+    "labs": "art_labs.csv",
+    "clinical": "art_clinical.csv",
+    "notes": "art_notes.csv",
+    "summaries": "art_summaries.csv",
+    "identifier_key": "art_identifier_key.csv"
   },
   "facilities": [
     "St Mary's",

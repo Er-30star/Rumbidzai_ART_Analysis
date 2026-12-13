@@ -1,0 +1,35 @@
+NOTEBOOK 1 – DE-IDENTIFICATION LOG 
+Completed: 2026-12-13 13:12
+
+STRUCTURED FIELDS
+  Direct identifiers removed from patients: first_name, surname, national_id, phone, address, treatment_supporter, supporter_phone
+  Treatment supporter -> relationship only (supporter_relationship)
+  ART number -> study ID (patient_id); mapping kept in data/restricted
+  Date of birth -> age band at index visit (0-4, 5-14, 15-24, 25-49, 50+)
+  All dates shifted by a random per-patient offset (-365 to 365 days); intervals preserved; offsets kept in data/restricted
+  Staff names (entered_by) -> staff role only
+
+FREE-TEXT NOTES
+  Phones -> [PHONE]; national ID and ART numbers -> [ID]; addresses and suburbs -> [ADDRESS];
+  schools -> [SCHOOL]; names -> [PATIENT] / [RELATIVE] / [CLINICIAN];
+  dates in notes shifted by the same per-patient offset (unreadable dates -> [DATE])
+
+EVALUATION AGAINST THE IDENTIFIER KEY
+  Precision 1.000 | Recall (strict) 0.988 (95% CI 0.984–0.992) | F1 0.994
+
+ROUNDS OF RULE REFINEMENT
+  Round 1: recall 0.9883, precision 1.0000, missed 35 – Initial rules (steps 27–40)
+  Round 2: recall 0.9883, precision 1.0000, missed 35 – Round 2: added rule 7 – names after a 'supporter' label, tolerant of misspelled relationship words
+
+FINAL INDEPENDENT SWEEP (all tables): PASSED – no remaining identifiers found
+
+FILES
+  data/processed/deid_patients.csv  (500 rows)
+  data/processed/deid_visits.csv  (3,160 rows)
+  data/processed/deid_regimens.csv  (1,034 rows)
+  data/processed/deid_labs.csv  (1,267 rows)
+  data/processed/deid_clinical.csv  (3,146 rows)
+  data/processed/deid_summaries.csv  (500 rows)
+  data/processed/deid_notes.csv  (3,418 rows)
+  Restricted (not shared): name_dictionary.json, id_mapping_study_to_art.csv, date_offsets.csv,
+  deid_detections.csv, deid_missed_identifiers.csv, deid_false_positives.csv, identifier key

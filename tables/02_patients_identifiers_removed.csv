@@ -1,0 +1,8 @@
+Column removed,Values removed,Action
+first_name,500,removed
+surname,500,removed
+national_id,435,removed
+phone,440,removed
+address,482,removed
+treatment_supporter,387,replaced by supporter_relationship
+supporter_phone,326,removed

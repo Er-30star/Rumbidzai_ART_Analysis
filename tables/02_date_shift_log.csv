@@ -1,0 +1,11 @@
+Table,Column,Dates shifted,Blank (left blank),Unreadable
+patients,art_start_date,500,0,0
+visits,visit_date,3160,0,0
+visits,scheduled_date,2659,501,0
+visits,next_appointment_date,3152,8,0
+regimens,start_date,1034,0,0
+regimens,end_date,534,500,0
+labs,sample_date,1267,0,0
+labs,result_date,1169,98,0
+clinical,edd,84,3062,0
+summaries,index_visit_date,500,0,0

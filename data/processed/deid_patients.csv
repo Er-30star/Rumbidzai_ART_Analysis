@@ -1,0 +1,501 @@
+patient_id,sex,facility,art_start_date,care_stage,outcome,supporter_relationship,age_band
+P0001,F,Seke South,2013-07-12,treatment failure,Lost to follow-up,aunt,25-49
+P0002,F,Seke South,2021-03-16,treatment failure,Active,husband,25-49
+P0003,M,Zengeza,2024-08-01,initiation,Active,aunt,25-49
+P0004,m,St Mary's,2011-12-13,regimen switch,Active,brother,25-49
+P0005,M,St Mary's,2013-04-03,treatment failure,Active,wife,15-24
+P0006,M,Seke South,2022-02-10,regimen switch,Active,son,25-49
+P0007,F,St Mary's,2023-04-05,initiation,Active,son,25-49
+P0008,M,Seke South,2025-06-06,initiation,Active,,15-24
+P0009,F,Zengeza,2003-12-21,stable follow-up,Active,sister,15-24
+P0010,F,Seke North,2019-02-07,treatment failure,Active,,50+
+P0011,F,St Mary's,2006-07-02,regimen switch,Active,,25-49
+P0012,F,Seke North,2013-05-26,stable follow-up,Active,husband,25-49
+P0013,F,St Mary's,2009-01-07,stable follow-up,Active,daughter,25-49
+P0014,M,Zengeza,2024-07-25,initiation,Active,wife,50+
+P0015,F,Seke South,2019-10-12,stable follow-up,Active,mother,25-49
+P0016,F,Zengeza,2024-12-30,initiation,Active,brother,25-49
+P0017,F,St Mary's,2020-11-06,treatment failure,Active,,25-49
+P0018,F,Zengeza,2022-09-13,treatment failure,Active,,0-4
+P0019,M,Zengeza,2015-06-10,treatment failure,Active,,25-49
+P0020,M,Seke South,2016-03-02,regimen switch,Active,son,50+
+P0021,F,Seke South,2024-02-13,initiation,Active,mother,25-49
+P0022,F,Zengeza,2017-10-31,stable follow-up,Lost to follow-up,gogo,5-14
+P0023,M,Seke South,2024-05-01,initiation,Active,,25-49
+P0024,M,Seke South,2014-04-12,stable follow-up,Lost to follow-up,,25-49
+P0025,M,Seke North,2017-02-12,regimen switch,Active,,25-49
+P0026,M,St Mary's,2025-03-26,initiation,Active,friend,50+
+P0027,M,Seke North,2019-02-04,treatment failure,Lost to follow-up,,50+
+P0028,F,Seke South,2012-02-19,treatment failure,Lost to follow-up,,15-24
+P0029,F,Seke North,2007-04-30,treatment failure,Active,aunt,50+
+P0030,F,Seke North,2017-06-16,treatment failure,Active,sister,50+
+P0031,F,Zengeza,2009-07-04,stable follow-up,Active,brother,50+
+P0032,M,Seke North,2005-10-22,treatment failure,Active,daughter,25-49
+P0033,f,Seke South,2018-07-11,treatment failure,Active,brother,25-49
+P0034,F,Seke South,2015-07-06,regimen switch,Active,sister,25-49
+P0035,F,Zengeza,2015-02-27,stable follow-up,Active,,25-49
+P0036,M,Seke North,2014-05-05,regimen switch,Active,friend,50+
+P0037,F,St Mary's,2008-04-30,treatment failure,Active,brother,25-49
+P0038,F,Seke North,2017-11-16,treatment failure,Active,,5-14
+P0039,F,Seke North,2020-03-07,stable follow-up,Active,sister,50+
+P0040,M,Seke North,2025-02-16,initiation,Active,mother,25-49
+P0041,M,Zengeza,2019-01-06,regimen switch,Active,,25-49
+P0042,F,Zengeza,2012-04-06,stable follow-up,Active,aunt,25-49
+P0043,M,Zengeza,2010-10-19,regimen switch,Active,,50+
+P0044,F,Seke North,2012-03-22,regimen switch,Active,mother,25-49
+P0045,M,Seke South,2023-08-15,initiation,Active,mother,15-24
+P0046,M,Zengeza,2012-08-06,regimen switch,Active,,25-49
+P0047,F,Zengeza,2025-10-14,initiation,Active,,25-49
+P0048,M,St Mary's,2023-02-25,stable follow-up,Lost to follow-up,sister,50+
+P0049,M,Seke South,2024-09-05,initiation,Active,sister,25-49
+P0050,F,Seke North,2014-03-03,stable follow-up,Active,,50+
+P0051,F,Seke North,2013-01-24,regimen switch,Active,sister,25-49
+P0052,M,St Mary's,2010-07-12,stable follow-up,Active,son,25-49
+P0053,M,Seke South,2021-11-09,stable follow-up,Active,mother,50+
+P0054,M,Seke North,2021-07-04,regimen switch,Active,aunt,5-14
+P0055,M,Zengeza,2012-07-31,treatment failure,Active,,25-49
+P0056,F,St Mary's,2018-10-27,treatment failure,Active,daughter,25-49
+P0057,M,Seke North,2010-11-03,treatment failure,Active,brother,25-49
+P0058,M,St Mary's,2024-01-01,initiation,Active,friend,15-24
+P0059,F,Zengeza,2024-09-06,initiation,Active,mother,5-14
+P0060,M,St Mary's,2021-11-20,stable follow-up,Active,aunt,25-49
+P0061,M,Seke North,2017-01-04,treatment failure,Active,mother,25-49
+P0062,F,Zengeza,2011-01-08,stable follow-up,Active,aunt,25-49
+P0063,F,St Mary's,2025-04-17,initiation,Active,,25-49
+P0064,M,Seke South,2018-06-06,stable follow-up,Active,,25-49
+P0065,F,Zengeza,2008-07-26,treatment failure,Active,daughter,15-24
+P0066,F,Seke North,2017-08-06,stable follow-up,Active,friend,25-49
+P0067,M,Seke North,2024-11-14,initiation,Lost to follow-up,,25-49
+P0068,F,Zengeza,2014-03-19,treatment failure,Active,daughter,15-24
+P0069,F,Seke North,2023-02-25,initiation,Lost to follow-up,husband,25-49
+P0070,M,Zengeza,2014-08-22,treatment failure,Active,aunt,25-49
+P0071,F,Seke North,2013-08-30,treatment failure,Active,daughter,15-24
+P0072,M,St Mary's,2009-09-10,regimen switch,Active,wife,25-49
+P0073,F,Seke North,2017-12-20,regimen switch,Active,brother,15-24
+P0074,F,Seke South,2013-03-29,regimen switch,Active,brother,25-49
+P0075,F,St Mary's,2024-10-08,initiation,Lost to follow-up,,25-49
+P0076,M,Zengeza,2009-08-31,treatment failure,Active,sister,50+
+P0077,F,Seke North,2020-05-02,treatment failure,Active,daughter,25-49
+P0078,F,St Mary's,2008-06-09,stable follow-up,Active,,50+
+P0079,M,Seke North,2017-07-23,regimen switch,Active,brother,25-49
+P0080,F,Zengeza,2010-07-10,stable follow-up,Active,mother,25-49
+P0081,M,St Mary's,2020-11-29,regimen switch,Transferred out,aunt,25-49
+P0082,F,Seke North,2013-12-27,treatment failure,Active,friend,25-49
+P0083,M,Zengeza,2024-01-26,initiation,Active,daughter,25-49
+P0084,F,St Mary's,2022-07-29,treatment failure,Active,brother,15-24
+P0085,M,Seke South,2024-05-09,initiation,Active,gogo,5-14
+P0086,f,Zengeza,2010-01-19,regimen switch,Active,husband,50+
+P0087,M,Seke South,2021-08-23,treatment failure,Active,daughter,15-24
+P0088,M,St Mary's,2024-08-14,initiation,Active,aunt,50+
+P0089,F,St Mary's,2019-07-25,regimen switch,Active,daughter,50+
+P0090,M,Zengeza,2022-02-27,regimen switch,Active,,15-24
+P0091,F,St Mary's,2024-12-29,initiation,Active,friend,25-49
+P0092,F,Seke North,2008-07-19,treatment failure,Active,friend,25-49
+P0093,M,Zengeza,2025-10-04,initiation,Active,mother,25-49
+P0094,M,St Mary's,2024-08-04,initiation,Lost to follow-up,father,5-14
+P0095,F,Seke North,2018-06-14,regimen switch,Active,friend,25-49
+P0096,M,St Mary's,2024-11-11,initiation,Active,,25-49
+P0097,F,Seke South,2024-01-19,initiation,Active,friend,15-24
+P0098,M,Seke South,2020-10-17,stable follow-up,Active,son,25-49
+P0099,F,Zengeza,2020-07-02,regimen switch,Active,aunt,25-49
+P0100,F,St Mary's,2024-04-23,initiation,Active,brother,25-49
+P0101,F,St Mary's,2021-06-21,treatment failure,Active,son,25-49
+P0102,F,St Mary's,2008-11-27,regimen switch,Active,son,25-49
+P0103,F,Zengeza,2019-02-26,regimen switch,Active,mother,25-49
+P0104,M,Zengeza,2023-12-19,initiation,Active,sister,15-24
+P0105,M,Zengeza,2012-09-19,regimen switch,Active,son,25-49
+P0106,M,St Mary's,2025-06-07,initiation,Active,mother,50+
+P0107,F,Zengeza,2015-11-26,stable follow-up,Active,daughter,25-49
+P0108,F,Seke South,2024-07-02,initiation,Active,husband,25-49
+P0109,F,Seke South,2018-05-27,stable follow-up,Active,mother,25-49
+P0110,F,Seke South,2024-07-09,initiation,Active,daughter,25-49
+P0111,F,Seke South,2020-09-11,stable follow-up,Active,aunt,25-49
+P0112,M,St Mary's,2010-10-22,treatment failure,Active,,25-49
+P0113,F,Zengeza,2019-08-11,stable follow-up,Active,daughter,25-49
+P0114,M,St Mary's,2012-01-15,treatment failure,Active,friend,25-49
+P0115,F,Zengeza,2024-04-06,initiation,Active,daughter,25-49
+P0116,F,Zengeza,2008-07-03,stable follow-up,Active,mother,25-49
+P0117,F,Seke South,2016-06-06,regimen switch,Active,husband,25-49
+P0118,M,Seke North,2013-12-03,stable follow-up,Active,aunt,50+
+P0119,F,Seke South,2013-06-08,regimen switch,Active,brother,50+
+P0120,F,Seke South,2021-02-07,regimen switch,Died,,5-14
+P0121,F,Zengeza,2014-03-27,regimen switch,Active,husband,25-49
+P0122,F,Zengeza,2023-05-28,regimen switch,Active,mother,0-4
+P0123,F,St Mary's,2024-07-01,initiation,Active,brother,25-49
+P0124,F,Zengeza,2011-10-18,treatment failure,Lost to follow-up,mother,15-24
+P0125,F,Seke South,2009-01-24,stable follow-up,Lost to follow-up,husband,25-49
+P0126,M,St Mary's,2012-06-03,stable follow-up,Active,friend,25-49
+P0127,F,Zengeza,2023-03-17,initiation,Active,daughter,25-49
+P0128,M,Seke North,2014-10-09,stable follow-up,Transferred out,sister,25-49
+P0129,F,St Mary's,2024-02-25,initiation,Lost to follow-up,husband,25-49
+P0130,F,Seke South,2016-05-20,treatment failure,Active,daughter,25-49
+P0131,F,Seke North,2012-04-27,regimen switch,Active,brother,15-24
+P0132,F,St Mary's,2024-09-16,initiation,Active,,25-49
+P0133,M,St Mary's,2017-06-17,treatment failure,Active,brother,25-49
+P0134,M,St Mary's,2015-01-25,regimen switch,Died,daughter,25-49
+P0135,M,Seke South,2020-04-03,stable follow-up,Active,friend,25-49
+P0136,F,Seke South,2020-11-03,stable follow-up,Active,,25-49
+P0137,M,Seke North,2022-02-03,regimen switch,Active,aunt,25-49
+P0138,F,Zengeza,2018-02-28,treatment failure,Active,,25-49
+P0139,F,Seke North,2024-02-21,initiation,Active,,25-49
+P0140,F,Zengeza,2007-03-03,stable follow-up,Active,son,25-49
+P0141,F,Seke South,2015-07-28,stable follow-up,Active,husband,25-49
+P0142,F,St Mary's,2007-04-26,stable follow-up,Active,,50+
+P0143,M,St Mary's,2020-12-13,regimen switch,Active,mother,5-14
+P0144,M,Zengeza,2024-05-25,initiation,Active,daughter,15-24
+P0145,F,Seke North,2008-10-19,treatment failure,Active,,25-49
+P0146,F,Zengeza,2008-11-28,stable follow-up,Active,friend,50+
+P0147,F,St Mary's,2023-03-12,initiation,Lost to follow-up,brother,15-24
+P0148,F,Seke South,2008-01-27,regimen switch,Active,daughter,25-49
+P0149,F,Zengeza,2016-05-18,regimen switch,Active,mother,5-14
+P0150,M,Zengeza,2012-01-18,treatment failure,Active,gogo,5-14
+P0151,F,St Mary's,2019-09-28,stable follow-up,Active,,50+
+P0152,M,St Mary's,2021-09-21,regimen switch,Lost to follow-up,mother,5-14
+P0153,M,Seke North,2025-04-16,initiation,Active,,50+
+P0154,F,St Mary's,2005-10-02,stable follow-up,Active,son,25-49
+P0155,F,Seke North,2013-09-05,regimen switch,Active,aunt,50+
+P0156,M,Seke North,2008-03-17,treatment failure,Active,son,25-49
+P0157,F,Zengeza,2019-05-09,stable follow-up,Active,mother,25-49
+P0158,F,Zengeza,2016-01-11,treatment failure,Transferred out,mother,50+
+P0159,F,Seke North,2022-04-06,stable follow-up,Transferred out,husband,25-49
+P0160,F,Seke South,2013-03-26,regimen switch,Active,husband,25-49
+P0161,F,Zengeza,2010-04-13,stable follow-up,Active,husband,25-49
+P0162,M,Seke South,2021-08-08,stable follow-up,Active,aunt,25-49
+P0163,F,Seke South,2020-05-29,treatment failure,Active,husband,25-49
+P0164,Male,St Mary's,2023-11-25,initiation,Active,brother,25-49
+P0165,M,Seke South,2009-06-12,regimen switch,Active,brother,25-49
+P0166,F,Seke North,2013-12-21,regimen switch,Lost to follow-up,,50+
+P0167,F,Seke South,2014-12-31,stable follow-up,Active,sister,25-49
+P0168,F,St Mary's,2020-02-19,treatment failure,Active,,25-49
+P0169,F,Seke North,2013-11-23,treatment failure,Active,sister,25-49
+P0170,M,Seke South,2013-04-18,stable follow-up,Active,friend,25-49
+P0171,F,Zengeza,2023-08-29,initiation,Active,mother,25-49
+P0172,M,St Mary's,2021-04-16,stable follow-up,Active,mother,0-4
+P0173,M,St Mary's,2013-02-25,stable follow-up,Active,friend,50+
+P0174,M,Zengeza,2008-09-12,regimen switch,Active,aunt,25-49
+P0175,F,St Mary's,2025-02-05,initiation,Active,husband,25-49
+P0176,F,Zengeza,2021-03-31,regimen switch,Active,friend,15-24
+P0177,M,St Mary's,2021-04-26,stable follow-up,Active,brother,15-24
+P0178,F,Zengeza,2017-09-15,stable follow-up,Active,friend,25-49
+P0179,M,Seke South,2009-08-16,regimen switch,Active,,50+
+P0180,F,Zengeza,2020-04-08,treatment failure,Active,friend,15-24
+P0181,F,St Mary's,2013-09-04,stable follow-up,Active,daughter,25-49
+P0182,F,Seke South,2018-11-28,stable follow-up,Active,mother,50+
+P0183,M,Seke North,2024-04-17,initiation,Lost to follow-up,,25-49
+P0184,M,St Mary's,2015-02-25,regimen switch,Active,sister,25-49
+P0185,F,Zengeza,2007-03-10,stable follow-up,Lost to follow-up,sister,50+
+P0186,F,St Mary's,2008-09-21,regimen switch,Active,son,50+
+P0187,M,Seke North,2023-10-11,initiation,Active,aunt,25-49
+P0188,M,Zengeza,2023-12-14,initiation,Active,son,50+
+P0189,F,Seke South,2016-06-08,stable follow-up,Active,friend,50+
+P0190,F,Zengeza,2024-02-22,initiation,Active,husband,25-49
+P0191,M,Seke South,2025-12-29,initiation,Active,brother,15-24
+P0192,F,St Mary's,2012-01-06,stable follow-up,Active,friend,25-49
+P0193,M,Seke North,2015-06-08,stable follow-up,Active,friend,50+
+P0194,F,Seke North,2011-03-05,stable follow-up,Lost to follow-up,aunt,25-49
+P0195,F,Seke North,2025-07-03,initiation,Active,friend,25-49
+P0196,F,Zengeza,2016-04-12,stable follow-up,Active,brother,25-49
+P0197,M,Zengeza,2019-01-01,stable follow-up,Lost to follow-up,friend,25-49
+P0198,M,St Mary's,2018-06-18,treatment failure,Transferred out,wife,25-49
+P0199,F,Seke South,2025-02-09,initiation,Active,aunt,50+
+P0200,F,Zengeza,2025-08-26,initiation,Active,friend,25-49
+P0201,F,St Mary's,2007-07-04,treatment failure,Transferred out,,25-49
+P0202,F,Seke South,2011-07-27,stable follow-up,Transferred out,son,25-49
+P0203,M,St Mary's,2014-10-28,regimen switch,Active,daughter,25-49
+P0204,M,Seke South,2013-08-16,stable follow-up,Active,,25-49
+P0205,F,Zengeza,2020-07-27,regimen switch,Active,daughter,15-24
+P0206,m,Zengeza,2015-08-09,stable follow-up,Lost to follow-up,,50+
+P0207,M,St Mary's,2013-03-10,stable follow-up,Active,,25-49
+P0208,F,Seke South,2019-01-23,stable follow-up,Active,husband,25-49
+P0209,M,Seke South,2014-01-29,regimen switch,Active,mother,15-24
+P0210,M,Zengeza,2014-06-14,stable follow-up,Active,wife,50+
+P0211,M,Seke North,2007-05-18,regimen switch,Active,brother,50+
+P0212,M,Zengeza,2021-04-24,stable follow-up,Active,son,25-49
+P0213,M,Seke South,2022-12-01,treatment failure,Active,mother,0-4
+P0214,F,Seke North,2013-08-05,treatment failure,Active,daughter,15-24
+P0215,M,St Mary's,2024-12-08,initiation,Active,mother,25-49
+P0216,F,St Mary's,2017-04-18,regimen switch,Active,mother,25-49
+P0217,M,St Mary's,2014-01-28,regimen switch,Active,brother,25-49
+P0218,F,St Mary's,2023-03-15,initiation,Active,aunt,25-49
+P0219,F,Seke North,2024-03-23,initiation,Active,,25-49
+P0220,M,Seke North,2026-05-18,initiation,Active,mother,25-49
+P0221,F,Seke South,2018-06-06,treatment failure,Active,,50+
+P0222,F,Seke South,2024-08-09,regimen switch,Active,father,0-4
+P0223,M,Zengeza,2015-10-22,regimen switch,Active,mother,25-49
+P0224,F,Seke South,2018-07-05,regimen switch,Active,brother,25-49
+P0225,M,Zengeza,2016-11-05,stable follow-up,Active,sister,50+
+P0226,F,Zengeza,2018-07-10,stable follow-up,Active,aunt,50+
+P0227,M,St Mary's,2024-11-21,initiation,Active,mother,25-49
+P0228,F,St Mary's,2006-05-26,regimen switch,Active,daughter,25-49
+P0229,F,Seke North,2021-04-12,treatment failure,Died,aunt,25-49
+P0230,F,Seke South,2021-10-08,treatment failure,Active,mother,0-4
+P0231,M,Seke North,2010-09-02,treatment failure,Active,mother,50+
+P0232,F,St Mary's,2011-04-15,stable follow-up,Active,,25-49
+P0233,M,Zengeza,2023-02-09,initiation,Active,,50+
+P0234,F,Zengeza,2016-06-22,regimen switch,Active,friend,25-49
+P0235,F,Zengeza,2009-09-25,regimen switch,Active,friend,50+
+P0236,F,St Mary's,2018-03-23,treatment failure,Active,son,25-49
+P0237,F,Seke South,2017-03-17,treatment failure,Active,mother,25-49
+P0238,M,St Mary's,2017-10-31,treatment failure,Died,,50+
+P0239,F,Seke North,2021-06-10,treatment failure,Active,mother,15-24
+P0240,M,Seke South,2024-11-03,initiation,Active,father,5-14
+P0241,F,St Mary's,2018-01-24,treatment failure,Active,,5-14
+P0242,F,Seke North,2019-08-18,treatment failure,Transferred out,,5-14
+P0243,M,Seke North,2023-10-21,initiation,Active,,25-49
+P0244,female,Seke North,2012-10-12,regimen switch,Active,daughter,50+
+P0245,M,Zengeza,2014-05-18,treatment failure,Lost to follow-up,,25-49
+P0246,M,Seke South,2016-04-11,treatment failure,Active,,50+
+P0247,F,St Mary's,2025-09-21,initiation,Active,,25-49
+P0248,M,Zengeza,2020-06-16,stable follow-up,Active,aunt,50+
+P0249,M,St Mary's,2012-07-31,regimen switch,Active,brother,25-49
+P0250,M,St Mary's,2021-07-17,regimen switch,Active,daughter,15-24
+P0251,F,St Mary's,2005-08-13,stable follow-up,Active,son,15-24
+P0252,F,Seke South,2007-01-03,treatment failure,Active,,25-49
+P0253,F,Seke North,2024-11-05,initiation,Active,sister,15-24
+P0254,F,Zengeza,2006-12-07,stable follow-up,Active,,25-49
+P0255,F,St Mary's,2025-10-29,initiation,Active,sister,25-49
+P0256,F,St Mary's,2024-06-26,initiation,Active,son,25-49
+P0257,F,Seke North,2017-07-26,treatment failure,Lost to follow-up,sister,25-49
+P0258,M,Zengeza,2015-07-11,stable follow-up,Transferred out,brother,25-49
+P0259,F,St Mary's,2020-03-13,regimen switch,Active,aunt,25-49
+P0260,M,St Mary's,2014-09-15,stable follow-up,Active,,25-49
+P0261,M,Zengeza,2021-06-01,treatment failure,Active,gogo,5-14
+P0262,F,St Mary's,2021-10-08,treatment failure,Lost to follow-up,,0-4
+P0263,F,St Mary's,2020-09-26,stable follow-up,Active,daughter,25-49
+P0264,M,St Mary's,2013-09-14,regimen switch,Active,,50+
+P0265,M,Zengeza,2025-10-11,initiation,Active,brother,25-49
+P0266,f,Seke North,2012-06-02,stable follow-up,Active,brother,25-49
+P0267,F,Zengeza,2025-04-21,initiation,Active,brother,25-49
+P0268,M,Zengeza,2011-01-13,stable follow-up,Active,friend,15-24
+P0269,M,St Mary's,2024-06-05,initiation,Active,mother,25-49
+P0270,M,Seke North,2024-07-21,initiation,Active,,25-49
+P0271,F,Zengeza,2014-07-20,regimen switch,Active,mother,25-49
+P0272,F,Seke North,2015-11-04,stable follow-up,Active,mother,25-49
+P0273,M,Seke South,2011-06-30,regimen switch,Active,daughter,25-49
+P0274,M,Seke North,2017-04-30,stable follow-up,Active,mother,5-14
+P0275,M,Seke South,2016-03-01,treatment failure,Active,,5-14
+P0276,F,St Mary's,2024-03-23,initiation,Active,brother,25-49
+P0277,F,St Mary's,2019-04-06,regimen switch,Active,mother,25-49
+P0278,F,Zengeza,2024-11-12,initiation,Active,mother,15-24
+P0279,F,St Mary's,2024-03-07,initiation,Active,daughter,25-49
+P0280,F,Zengeza,2020-12-13,regimen switch,Active,,25-49
+P0281,M,Zengeza,2016-07-10,treatment failure,Active,wife,50+
+P0282,M,Seke North,2021-03-11,treatment failure,Lost to follow-up,son,15-24
+P0283,M,Seke South,2013-06-27,treatment failure,Transferred out,wife,25-49
+P0284,M,Zengeza,2006-02-03,stable follow-up,Active,brother,50+
+P0285,F,St Mary's,2009-12-24,regimen switch,Active,husband,25-49
+P0286,M,Seke South,2014-06-07,treatment failure,Active,brother,15-24
+P0287,F,Zengeza,2023-10-10,initiation,Active,sister,15-24
+P0288,M,St Mary's,2024-05-15,treatment failure,Lost to follow-up,aunt,0-4
+P0289,F,Seke North,2013-06-11,treatment failure,Active,friend,50+
+P0290,M,Seke North,2016-08-23,regimen switch,Active,,25-49
+P0291,F,St Mary's,2024-11-02,initiation,Active,husband,15-24
+P0292,M,St Mary's,2024-04-04,initiation,Active,daughter,25-49
+P0293,F,Zengeza,2010-06-03,treatment failure,Active,,25-49
+P0294,M,St Mary's,2007-06-29,stable follow-up,Active,wife,50+
+P0295,F,Seke North,2024-07-10,initiation,Active,sister,25-49
+P0296,M,Seke South,2018-10-26,stable follow-up,Active,mother,50+
+P0297,f,St Mary's,2018-02-13,treatment failure,Died,daughter,25-49
+P0298,F,Zengeza,2021-07-03,treatment failure,Died,,15-24
+P0299,F,Zengeza,2018-05-12,treatment failure,Active,brother,25-49
+P0300,F,Seke South,2010-12-22,stable follow-up,Active,son,25-49
+P0301,F,Seke North,2009-11-26,stable follow-up,Active,mother,25-49
+P0302,M,Zengeza,2011-11-09,stable follow-up,Active,wife,50+
+P0303,F,St Mary's,2011-12-02,stable follow-up,Transferred out,husband,25-49
+P0304,M,Zengeza,2011-04-17,regimen switch,Transferred out,daughter,25-49
+P0305,M,St Mary's,2011-10-03,stable follow-up,Active,mother,25-49
+P0306,F,St Mary's,2021-07-06,stable follow-up,Active,aunt,50+
+P0307,F,Seke South,2015-04-13,treatment failure,Active,friend,25-49
+P0308,F,St Mary's,2013-05-02,treatment failure,Active,,25-49
+P0309,F,Zengeza,2019-05-29,regimen switch,Active,,25-49
+P0310,f,Zengeza,2021-05-13,regimen switch,Active,sister,25-49
+P0311,M,Seke South,2007-08-03,stable follow-up,Active,aunt,25-49
+P0312,M,Seke South,2022-08-20,stable follow-up,Active,friend,15-24
+P0313,F,St Mary's,2014-01-15,regimen switch,Active,,25-49
+P0314,F,Seke South,2021-04-27,treatment failure,Active,mother,0-4
+P0315,M,St Mary's,2006-06-30,stable follow-up,Active,brother,50+
+P0316,F,Zengeza,2020-02-21,regimen switch,Active,sister,50+
+P0317,F,Seke South,2015-12-18,regimen switch,Active,aunt,25-49
+P0318,F,Zengeza,2013-09-22,stable follow-up,Active,son,25-49
+P0319,F,Seke South,2022-06-05,regimen switch,Active,,25-49
+P0320,F,Seke South,2020-08-08,treatment failure,Active,son,25-49
+P0321,F,Zengeza,2012-03-09,stable follow-up,Active,,50+
+P0322,M,Seke North,2009-03-05,stable follow-up,Lost to follow-up,daughter,25-49
+P0323,F,St Mary's,2020-02-27,stable follow-up,Active,husband,25-49
+P0324,F,St Mary's,2009-10-16,stable follow-up,Active,friend,50+
+P0325,M,St Mary's,2014-05-09,treatment failure,Active,aunt,5-14
+P0326,F,Zengeza,2006-07-23,regimen switch,Active,sister,25-49
+P0327,F,St Mary's,2018-12-04,regimen switch,Active,sister,50+
+P0328,F,Zengeza,2019-05-19,treatment failure,Active,,25-49
+P0329,M,Seke North,2005-11-27,regimen switch,Active,brother,25-49
+P0330,F,St Mary's,2024-09-18,initiation,Active,son,25-49
+P0331,F,Zengeza,2024-12-30,initiation,Active,mother,25-49
+P0332,F,Seke North,2008-11-26,regimen switch,Active,daughter,15-24
+P0333,F,St Mary's,2006-09-02,regimen switch,Active,,50+
+P0334,M,St Mary's,2009-09-15,treatment failure,Active,friend,25-49
+P0335,F,St Mary's,2007-09-25,regimen switch,Active,sister,25-49
+P0336,F,Seke South,2017-08-01,regimen switch,Active,,5-14
+P0337,F,Seke South,2020-12-17,regimen switch,Active,mother,5-14
+P0338,F,Zengeza,2018-02-11,stable follow-up,Active,mother,50+
+P0339,M,Seke North,2008-09-16,stable follow-up,Active,mother,25-49
+P0340,M,St Mary's,2025-05-17,initiation,Active,son,50+
+P0341,M,Zengeza,2012-12-08,treatment failure,Active,wife,15-24
+P0342,M,Zengeza,2023-09-07,regimen switch,Active,,0-4
+P0343,M,St Mary's,2019-05-05,regimen switch,Active,,25-49
+P0344,M,Seke North,2014-05-17,stable follow-up,Active,friend,25-49
+P0345,M,St Mary's,2022-08-06,regimen switch,Active,wife,25-49
+P0346,F,Zengeza,2009-05-09,stable follow-up,Active,brother,25-49
+P0347,F,Seke South,2019-01-08,stable follow-up,Transferred out,,25-49
+P0348,M,Seke North,2019-12-12,stable follow-up,Active,sister,50+
+P0349,F,Zengeza,2013-09-27,stable follow-up,Active,,50+
+P0350,F,Seke North,2024-01-03,initiation,Active,,25-49
+P0351,M,St Mary's,2012-10-29,stable follow-up,Active,brother,25-49
+P0352,M,St Mary's,2010-08-10,treatment failure,Lost to follow-up,mother,15-24
+P0353,F,St Mary's,2007-09-02,treatment failure,Active,sister,50+
+P0354,M,Zengeza,2008-06-14,regimen switch,Active,sister,25-49
+P0355,F,Zengeza,2018-11-08,regimen switch,Active,son,50+
+P0356,F,St Mary's,2020-11-19,stable follow-up,Active,friend,25-49
+P0357,F,Zengeza,2021-05-17,treatment failure,Active,husband,25-49
+P0358,F,Zengeza,2013-08-16,regimen switch,Active,son,25-49
+P0359,M,Zengeza,2007-03-25,stable follow-up,Active,mother,50+
+P0360,M,St Mary's,2008-01-19,regimen switch,Active,son,50+
+P0361,F,Seke South,2014-09-19,stable follow-up,Active,,25-49
+P0362,F,Seke South,2016-08-28,treatment failure,Active,mother,5-14
+P0363,M,Zengeza,2018-10-21,treatment failure,Active,sister,25-49
+P0364,F,Seke South,2018-01-15,regimen switch,Active,brother,50+
+P0365,F,St Mary's,2012-12-30,stable follow-up,Active,sister,25-49
+P0366,M,Seke South,2019-07-07,treatment failure,Died,aunt,15-24
+P0367,F,St Mary's,2009-06-28,treatment failure,Active,,25-49
+P0368,M,Zengeza,2024-08-26,initiation,Active,friend,15-24
+P0369,F,Zengeza,2011-07-12,regimen switch,Active,son,50+
+P0370,F,Seke South,2018-04-15,stable follow-up,Lost to follow-up,daughter,25-49
+P0371,F,Zengeza,2021-01-01,stable follow-up,Active,,50+
+P0372,F,St Mary's,2011-10-27,stable follow-up,Active,mother,15-24
+P0373,F,Seke North,2022-01-29,stable follow-up,Active,aunt,25-49
+P0374,F,Seke South,2008-08-05,treatment failure,Active,son,25-49
+P0375,M,St Mary's,2013-01-16,stable follow-up,Active,friend,25-49
+P0376,F,St Mary's,2019-07-31,stable follow-up,Active,aunt,5-14
+P0377,F,Seke North,2016-06-04,stable follow-up,Active,brother,25-49
+P0378,F,Seke South,2018-05-21,stable follow-up,Died,,50+
+P0379,F,St Mary's,2015-09-27,treatment failure,Active,son,25-49
+P0380,M,Seke North,2012-01-26,regimen switch,Active,aunt,25-49
+P0381,M,Seke South,2019-11-11,regimen switch,Active,brother,50+
+P0382,F,St Mary's,2014-08-16,regimen switch,Lost to follow-up,husband,25-49
+P0383,F,Seke South,2022-03-12,regimen switch,Active,brother,50+
+P0384,M,Seke South,2024-01-29,initiation,Transferred out,son,15-24
+P0385,M,Seke North,2017-08-09,stable follow-up,Active,daughter,25-49
+P0386,F,Zengeza,2010-02-22,regimen switch,Active,daughter,50+
+P0387,M,Seke North,2011-12-29,treatment failure,Lost to follow-up,friend,25-49
+P0388,F,St Mary's,2024-09-18,initiation,Transferred out,son,15-24
+P0389,M,St Mary's,2017-03-17,regimen switch,Active,,25-49
+P0390,F,Zengeza,2009-12-22,stable follow-up,Active,,50+
+P0391,F,Zengeza,2017-11-02,stable follow-up,Active,,50+
+P0392,F,St Mary's,2009-06-24,stable follow-up,Active,sister,25-49
+P0393,F,Seke South,2021-12-25,stable follow-up,Active,son,25-49
+P0394,F,St Mary's,2021-04-20,treatment failure,Active,mother,50+
+P0395,M,Seke North,2008-09-25,treatment failure,Active,aunt,50+
+P0396,F,Zengeza,2015-06-19,stable follow-up,Lost to follow-up,mother,5-14
+P0397,M,Zengeza,2005-05-31,stable follow-up,Active,sister,25-49
+P0398,F,Seke South,2021-05-25,stable follow-up,Active,,5-14
+P0399,M,Seke North,2017-12-31,stable follow-up,Active,son,25-49
+P0400,M,Seke South,2024-02-26,initiation,Active,friend,25-49
+P0401,F,Seke North,2026-04-17,initiation,Active,gogo,5-14
+P0402,M,Seke South,2017-06-22,treatment failure,Active,aunt,50+
+P0403,M,Seke South,2010-03-04,treatment failure,Active,daughter,50+
+P0404,M,Seke South,2021-04-06,stable follow-up,Active,,50+
+P0405,F,St Mary's,2020-04-20,stable follow-up,Active,sister,50+
+P0406,F,St Mary's,2021-02-25,treatment failure,Transferred out,friend,25-49
+P0407,F,Zengeza,2019-04-22,regimen switch,Active,gogo,5-14
+P0408,M,St Mary's,2018-05-12,stable follow-up,Active,brother,25-49
+P0409,F,Seke North,2016-04-13,stable follow-up,Active,,50+
+P0410,F,Seke North,2010-05-28,stable follow-up,Active,,50+
+P0411,F,Zengeza,2019-03-13,treatment failure,Active,husband,25-49
+P0412,F,Seke South,2017-12-22,stable follow-up,Active,aunt,25-49
+P0413,M,Seke North,2011-12-14,stable follow-up,Active,friend,25-49
+P0414,M,Seke South,2010-11-27,stable follow-up,Active,,25-49
+P0415,F,St Mary's,2023-02-06,initiation,Active,brother,25-49
+P0416,F,St Mary's,2014-04-20,stable follow-up,Active,aunt,50+
+P0417,M,Zengeza,2025-10-11,initiation,Transferred out,friend,25-49
+P0418,F,St Mary's,2019-10-23,regimen switch,Active,friend,25-49
+P0419,M,Seke North,2008-03-15,treatment failure,Active,daughter,50+
+P0420,M,Zengeza,2015-01-29,regimen switch,Active,father,5-14
+P0421,F,St Mary's,2005-11-13,regimen switch,Active,,15-24
+P0422,M,Zengeza,2012-07-28,treatment failure,Active,,25-49
+P0423,F,Zengeza,2013-12-20,regimen switch,Active,brother,25-49
+P0424,M,Zengeza,2017-01-07,treatment failure,Active,son,25-49
+P0425,F,Seke North,2019-07-29,treatment failure,Active,husband,25-49
+P0426,F,Seke North,2013-07-12,treatment failure,Active,,25-49
+P0427,M,Zengeza,2021-04-05,regimen switch,Active,brother,25-49
+P0428,F,Zengeza,2018-06-25,stable follow-up,Active,brother,25-49
+P0429,F,Zengeza,2017-03-25,stable follow-up,Active,,25-49
+P0430,F,Zengeza,2025-07-02,initiation,Active,brother,25-49
+P0431,M,St Mary's,2023-03-24,initiation,Active,mother,15-24
+P0432,F,St Mary's,2011-01-14,stable follow-up,Transferred out,,25-49
+P0433,F,St Mary's,2016-09-01,treatment failure,Active,mother,25-49
+P0434,M,St Mary's,2007-01-10,treatment failure,Active,brother,25-49
+P0435,M,St Mary's,2024-05-11,initiation,Active,,25-49
+P0436,F,Seke South,2024-07-15,initiation,Active,gogo,0-4
+P0437,M,St Mary's,2011-08-01,stable follow-up,Active,brother,25-49
+P0438,F,Seke South,2018-09-20,regimen switch,Lost to follow-up,mother,25-49
+P0439,F,Zengeza,2019-05-18,regimen switch,Active,father,5-14
+P0440,F,Seke North,2008-01-02,treatment failure,Active,,50+
+P0441,F,St Mary's,2025-01-13,initiation,Active,,25-49
+P0442,F,Seke North,2025-04-24,initiation,Active,sister,25-49
+P0443,M,St Mary's,2016-08-22,regimen switch,Active,wife,25-49
+P0444,F,Seke South,2021-07-19,treatment failure,Active,friend,25-49
+P0445,F,Zengeza,2022-01-04,stable follow-up,Active,brother,25-49
+P0446,M,Seke South,2025-01-10,initiation,Active,sister,25-49
+P0447,F,Seke South,2024-02-05,initiation,Active,,25-49
+P0448,F,St Mary's,2007-01-26,regimen switch,Active,aunt,50+
+P0449,M,St Mary's,2012-04-01,treatment failure,Active,brother,25-49
+P0450,F,St Mary's,2011-02-23,regimen switch,Active,daughter,25-49
+P0451,F,Seke North,2015-10-13,treatment failure,Active,sister,15-24
+P0452,M,St Mary's,2013-03-09,regimen switch,Active,sister,25-49
+P0453,F,St Mary's,2015-01-18,regimen switch,Active,daughter,25-49
+P0454,F,Zengeza,2019-08-31,treatment failure,Active,mother,25-49
+P0455,F,St Mary's,2024-06-30,initiation,Active,aunt,15-24
+P0456,F,Seke North,2024-12-14,initiation,Active,brother,25-49
+P0457,F,St Mary's,2007-03-17,regimen switch,Active,mother,25-49
+P0458,F,Seke South,2015-11-02,stable follow-up,Active,aunt,50+
+P0459,M,Zengeza,2013-07-28,stable follow-up,Active,mother,25-49
+P0460,M,St Mary's,2017-11-16,treatment failure,Active,mother,25-49
+P0461,F,Zengeza,2014-03-19,stable follow-up,Active,sister,25-49
+P0462,F,Zengeza,2020-08-22,regimen switch,Active,mother,25-49
+P0463,F,Zengeza,2007-11-01,treatment failure,Active,daughter,25-49
+P0464,M,Seke North,2014-08-07,regimen switch,Active,wife,15-24
+P0465,F,St Mary's,2023-02-20,treatment failure,Active,gogo,0-4
+P0466,F,Seke North,2020-03-28,regimen switch,Active,,25-49
+P0467,M,Seke South,2016-03-03,stable follow-up,Active,daughter,25-49
+P0468,F,St Mary's,2019-01-08,regimen switch,Active,friend,25-49
+P0469,F,St Mary's,2018-07-10,treatment failure,Active,father,5-14
+P0470,F,Seke North,2003-08-14,regimen switch,Active,sister,15-24
+P0471,M,Zengeza,2016-06-13,stable follow-up,Active,aunt,25-49
+P0472,M,St Mary's,2014-01-04,stable follow-up,Active,sister,50+
+P0473,F,Seke North,2010-02-06,treatment failure,Active,brother,25-49
+P0474,M,Seke South,2017-12-04,treatment failure,Active,mother,25-49
+P0475,F,Seke South,2010-04-29,regimen switch,Active,sister,25-49
+P0476,F,Seke North,2019-04-16,treatment failure,Lost to follow-up,,15-24
+P0477,F,St Mary's,2023-02-26,treatment failure,Active,,15-24
+P0478,F,St Mary's,2006-05-02,stable follow-up,Active,aunt,25-49
+P0479,M,St Mary's,2017-08-02,stable follow-up,Active,,50+
+P0480,M,Seke North,2014-04-10,treatment failure,Active,brother,25-49
+P0481,F,Seke South,2019-07-17,stable follow-up,Active,aunt,25-49
+P0482,M,Seke North,2024-11-17,initiation,Transferred out,wife,25-49
+P0483,F,Zengeza,2024-03-21,initiation,Active,mother,15-24
+P0484,F,Seke South,2024-11-13,initiation,Lost to follow-up,gogo,5-14
+P0485,F,Zengeza,2011-10-27,treatment failure,Active,,50+
+P0486,M,Zengeza,2014-03-28,treatment failure,Active,,50+
+P0487,M,Seke South,2014-10-09,regimen switch,Active,,50+
+P0488,M,Seke South,2007-05-08,regimen switch,Active,,15-24
+P0489,M,St Mary's,2009-08-30,regimen switch,Active,,25-49
+P0490,F,Seke South,2010-07-02,stable follow-up,Active,mother,25-49
+P0491,F,Zengeza,2020-12-19,treatment failure,Active,daughter,25-49
+P0492,F,Seke North,2009-06-11,regimen switch,Active,friend,25-49
+P0493,M,Seke North,2011-01-19,regimen switch,Active,mother,25-49
+P0494,M,Zengeza,2024-06-08,initiation,Active,,0-4
+P0495,M,St Mary's,2009-02-07,treatment failure,Active,,15-24
+P0496,F,Seke South,2007-11-25,treatment failure,Lost to follow-up,son,15-24
+P0497,F,Seke North,2023-11-08,initiation,Active,,25-49
+P0498,F,Seke North,2008-10-08,stable follow-up,Active,,25-49
+P0499,M,St Mary's,2024-04-17,stable follow-up,Active,gogo,0-4
+P0500,F,Seke South,2009-04-06,stable follow-up,Active,brother,25-49

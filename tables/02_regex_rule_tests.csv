@@ -1,0 +1,22 @@
+Example,Expected,Found,Pass
+New phone number 091780234.,PHONE,PHONE,True
+Contact no. 023 989 718.,PHONE,PHONE,True
+Cell +263 91780234.,PHONE,"PHONE, PHONE",True
+ID 23-7777777-T30 captured.,NATIONAL_ID,NATIONAL_ID,True
+ID 110000000Y90 captured.,NATIONAL_ID,NATIONAL_ID,True
+ART no SMY-14-00240.,ART_NUMBER,ART_NUMBER,True
+"Lives at No. 1234 Unit L, Seke.",ADDRESS,ADDRESS,True
+"Moved to House 56, Zengeza 3, Chitungwiza.",ADDRESS,ADDRESS,True
+In school at Seke 2 Primary.,SCHOOL,SCHOOL,True
+Refill 3/12. - Sr R. Moyo,CLINICIAN_NAME,CLINICIAN_NAME,True
+Tested HIV+ on 16/01/25 via VCT.,DATE,DATE,True
+"Delivered SVD on 5/3, baby girl.",DATE,DATE,True
+On ART since 2014.,DATE,DATE,True
+Refill 3/12.,none,-,True
+C/o headache x 3/7.,none,-,True
+Cough 3/52.,none,-,True
+"Now 32/40, ANC attended.",none,-,True
+"VL 1,240 cp/ml.",none,-,True
+VL 131107 cp/ml.,none,-,True
+TDF/3TC/DTG from 2019.,none,-,True
+CD4 312.,none,-,True

@@ -60,14 +60,14 @@ Notes,note_id,identifier,N000001,0.0,100.0,0.0,3418,0 repeated values
 Notes,visit_id,identifier,V000001,0.0,100.0,0.0,2908,510 repeated values
 Notes,patient_id,identifier,P0001,0.0,100.0,0.0,500,2918 repeated values
 Notes,author_role,category,clinician,0.0,100.0,0.0,3,"clinician, counsellor, doctor"
-Notes,note_text,free text,'mapiritsi ndiri kunwa zvakanaka' per pt,0.0,100.0,0.0,3121,average length 156 characters
+Notes,note_text,free text,'mapiritsi ndiri kunwa zvakanaka' per pt,0.0,100.0,0.0,3121,average length 155 characters
 Summaries,summary_id,identifier,S0001,0.0,100.0,0.0,500,0 repeated values
 Summaries,patient_id,identifier,P0001,0.0,100.0,0.0,500,0 repeated values
 Summaries,index_visit_id,identifier,V000006,0.0,100.0,0.0,500,0 repeated values
 Summaries,index_visit_date,date,2025-05-15,0.0,97.6,2.4,252,12 in dd/mm/yyyy format; 0 other/unreadable
 Summaries,care_stage,category,treatment failure,0.0,100.0,0.0,4,"stable follow-up, treatment failure, regimen switch, initiation"
 Summaries,split,category,train,0.0,100.0,0.0,3,"train, validation, test"
-Summaries,summary_text,free text,"Woman aged 25-49, on ART for 11 years (W",0.0,100.0,0.0,500,average length 362 characters
+Summaries,summary_text,free text,"Woman aged 25-49, on ART for 11 years (W",0.0,100.0,0.0,500,average length 360 characters
 Summaries,writer_style,category,C,0.0,100.0,0.0,3,"C, B, A"
 Summaries,word_count,number,65,0.0,100.0,0.0,67,range 25 to 102
 Summaries,key_facts,free text,regimen: TDF/3TC/DTG | viral_load: unsup,0.0,100.0,0.0,379,average length 130 characters
