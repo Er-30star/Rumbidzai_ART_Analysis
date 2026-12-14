@@ -1,5 +1,5 @@
 Package,Version,Status
-python,3.11.18,OK
+python,3.11.14,OK
 pandas,2.3.3,OK
 numpy,2.0.1,OK
 scipy,1.16.0,OK
@@ -10,7 +10,7 @@ tqdm,4.67.1,OK
 psutil,7.0.0,OK
 matplotlib,3.10.7,OK
 seaborn,0.13.2,OK
-torch,2.15.0,OK
+torch,2.14.1+cu126,OK
 transformers,5.27.1,OK
 datasets,5.2.0,OK
 accelerate,1.16.0,OK

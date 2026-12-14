@@ -14,6 +14,11 @@ Step,Table,Column,Rule,Values changed
 49,regimens,line,Blank line filled from regimen (national guideline classification),97
 50,labs,result (viral load),"Below-detection codes (<50, LDL, TND...) -> 0",421
 50,labs,result (viral load),Commas/units removed -> numeric copies/mL,383
+51,labs,result (CD4),Text -> number (cells/uL),76
+51,labs,result (Creatinine),Text -> number (umol/L),96
+51,labs,result (Haemoglobin),Text -> number (g/dL),68
+51,labs,result (CrAg),Text -> standard category,23
+51,labs,result (GeneXpert MTB/RIF),Text -> standard category,95
 52,visits,(all columns),Exact duplicate rows removed (double entry),14
 53,clinical,weight_kg,"Decimal-point errors corrected (÷10, checked against patient's usual weight)",10
 53,clinical,weight_kg,Impossible weights not explained by decimal error -> blank,0
@@ -25,7 +30,7 @@ Step,Table,Column,Rule,Values changed
 56,clinical,allergies,Split into allergy_status / allergen / reaction; blank = 'Not recorded',777
 56,patients,allergy,One allergy status per patient across all visits,381
 57,notes,note_text_expanded,Abbreviations and time notation expanded (original kept),2932
-58,notes,note_text,Spacing and punctuation normalised (case unchanged),684
-58,notes,note_text_expanded,Spacing and punctuation normalised (case unchanged),683
+58,notes,note_text,Spacing and punctuation normalised (case unchanged),698
+58,notes,note_text_expanded,Spacing and punctuation normalised (case unchanged),697
 59,clinical,who_stage,Carried forward within patient (last recorded stage),1591
 59,visits,days_late,Recalculated from cleaned visit and scheduled dates,2646

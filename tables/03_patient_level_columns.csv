@@ -27,7 +27,7 @@ follow_up_months,float64,100.0,Model input – structured / analysis
 months_on_art_at_index,float64,100.0,Model input – structured / analysis
 pct_visits_on_time,float64,100.0,Model input – structured / analysis
 latest_vl_copies,float64,87.6,Model input – structured / analysis
-latest_vl_category,object,87.6,Model input – structured / analysis
+latest_vl_category,object,100.0,Model input – structured / analysis
 previous_vl_copies,float64,42.8,Model input – structured / analysis
 months_since_latest_vl,float64,87.6,Model input – structured / analysis
 vl_pending_at_index,bool,100.0,Model input – structured / analysis
@@ -36,7 +36,7 @@ current_regimen,object,100.0,Model input – structured / analysis
 current_line,object,100.0,Model input – structured / analysis
 months_on_current_regimen,float64,100.0,Model input – structured / analysis
 who_stage,object,100.0,Model input – structured / analysis
-suppressed_at_index,float64,87.6,Model input – structured / analysis
+suppressed_at_index,boolean,87.6,Model input – structured / analysis
 vl_trend,object,100.0,Model input – structured / analysis
 n_regimens,int64,100.0,Model input – structured / analysis
 regimen_history,object,100.0,Model input – structured / analysis

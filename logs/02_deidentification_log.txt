@@ -1,5 +1,5 @@
 NOTEBOOK 1 – DE-IDENTIFICATION LOG 
-Completed: 2026-12-13 13:12
+Completed: 2026-12-14 21:14
 
 STRUCTURED FIELDS
   Direct identifiers removed from patients: first_name, surname, national_id, phone, address, treatment_supporter, supporter_phone
@@ -15,11 +15,12 @@ FREE-TEXT NOTES
   dates in notes shifted by the same per-patient offset (unreadable dates -> [DATE])
 
 EVALUATION AGAINST THE IDENTIFIER KEY
-  Precision 1.000 | Recall (strict) 0.988 (95% CI 0.984–0.992) | F1 0.994
+  Precision 0.990 | Recall (strict) 0.747 (95% CI 0.731–0.762) | F1 0.852
 
 ROUNDS OF RULE REFINEMENT
   Round 1: recall 0.9883, precision 1.0000, missed 35 – Initial rules (steps 27–40)
   Round 2: recall 0.9883, precision 1.0000, missed 35 – Round 2: added rule 7 – names after a 'supporter' label, tolerant of misspelled relationship words
+  Round 3: recall 0.7471, precision 0.9899, missed 60 – Round 2: added rule 7 – names after a 'supporter' label, tolerant of misspelled relationship words
 
 FINAL INDEPENDENT SWEEP (all tables): PASSED – no remaining identifiers found
 

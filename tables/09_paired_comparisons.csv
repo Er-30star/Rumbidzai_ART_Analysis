@@ -1,0 +1,5 @@
+Comparison,Metric,Mean difference,95% CI,CI above zero,Wilcoxon p
+BART − Template baseline,ROUGE-L,0.508,0.486 to 0.530,True,5.2803729173201584e-14
+BART − Template baseline,BERTScore F1,0.4490000009536743,0.415 to 0.478,True,5.2803729173201584e-14
+BART − TextRank baseline,ROUGE-L,0.669,0.644 to 0.694,True,5.2803729173201584e-14
+BART − TextRank baseline,BERTScore F1,0.7979999780654907,0.760 to 0.834,True,5.2803729173201584e-14

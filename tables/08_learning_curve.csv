@@ -1,0 +1,4 @@
+Training patients,Share,Best epoch,Validation loss,Validation ROUGE-L,Minutes
+88,25%,15.0,0.3084,0.7265,20.6
+176,50%,9.0,0.2432,0.7132,15.2
+350,100%,13.0,0.1809,0.777,12.1

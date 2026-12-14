@@ -7,6 +7,8 @@ Clinical,cotrimoxazole,625,19.9,Leave blank,Prophylaxis can start/stop; not carr
 Clinical,tb_screen,327,10.4,Leave blank,Screening result varies by visit; not carried forward
 Clinical,tpt_status,467,14.8,Leave blank,Status changes over time (started/on/completed); not carried forward
 Clinical,weight_kg,423,13.4,Leave blank,"Not measured at every visit; weight changes, so not carried forward"
+Labs,result_category,296,23.4,Leave blank,Not recorded
+Labs,result_value,223,17.6,Leave blank,Not recorded
 Labs,turnaround_days,98,7.7,Leave blank,Not recorded
 Labs,vl_below_detection,463,36.5,Leave blank,Not recorded
 Labs,vl_category,463,36.5,Leave blank,Not recorded

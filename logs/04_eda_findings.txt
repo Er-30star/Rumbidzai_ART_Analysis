@@ -9,7 +9,7 @@ EDA FINDINGS – ART cohort (n = 500 patients, 3,146 visits, 3,418 notes)
 7. Regimens: TDF/3TC/DTG most common; 17% on 2nd/3rd line.
 8. Co-morbidity/safety: 30 patients with TB during follow-up; 44 with a drug allergy.
 9. Notes: median 372 tokens per patient; 24 patients (4.8%) exceed 1024 tokens (original), 29 after abbreviation expansion – concentrated in treatment failure.
-10. Summaries: median 97 tokens; median compression 3.8×.
+10. Summaries: median 99 tokens; median compression 3.7×.
 
 Implication for Objective 2: inputs must be prioritised (feature-guided selection) because the most complex
 patients – those most in need of a summary – are the ones whose records exceed the model's input limit.

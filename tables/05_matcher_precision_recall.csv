@@ -8,4 +8,4 @@ mental health and substance use,8,7,7,1,0.5,0.875,"(np.float64(0.53), np.float64
 social circumstances and stigma,29,24,4,5,0.857,0.828,"(np.float64(0.65), np.float64(0.92))",0.842,0.633
 pregnancy and PMTCT,8,8,0,0,1.0,1.0,"(np.float64(0.68), np.float64(1.0))",1.0,1.0
 pending actions,11,11,29,0,0.275,1.0,"(np.float64(0.74), np.float64(1.0))",0.431,0.132
-ALL GROUPS,208,198,91,10,0.685,0.952,,0.797,0.561
+ALL GROUPS,208,198,91,10,0.685,0.952,"(np.float64(0.91), np.float64(0.97))",0.797,0.561
