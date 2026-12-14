@@ -1,0 +1,15 @@
+{
+  "source": "clinician panel (I-CVI)",
+  "threshold": 0.78,
+  "panellists": 8,
+  "s_cvi_ave": 0.889,
+  "retained_in_priority_order": [
+    "treatment history",
+    "virological status",
+    "pregnancy and PMTCT",
+    "co-infection and comorbidity",
+    "immunological and clinical status",
+    "social circumstances and stigma"
+  ],
+  "created": "2026-12-14T10:50:17"
+}

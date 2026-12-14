@@ -1,0 +1,11 @@
+Feature group,Present (human),TP,FP,FN,Precision,Recall,Recall 95% CI,F1,Kappa
+treatment history,47,47,1,0,0.979,1.0,"(np.float64(0.92), np.float64(1.0))",0.989,0.79
+virological status,44,44,4,0,0.917,1.0,"(np.float64(0.92), np.float64(1.0))",0.957,0.468
+immunological and clinical status,13,13,22,0,0.371,1.0,"(np.float64(0.77), np.float64(1.0))",0.542,0.262
+co-infection and comorbidity,11,7,14,4,0.333,0.636,"(np.float64(0.35), np.float64(0.85))",0.437,0.209
+adherence and retention,37,37,10,0,0.787,1.0,"(np.float64(0.91), np.float64(1.0))",0.881,0.307
+mental health and substance use,8,7,7,1,0.5,0.875,"(np.float64(0.53), np.float64(0.98))",0.636,0.543
+social circumstances and stigma,29,24,4,5,0.857,0.828,"(np.float64(0.65), np.float64(0.92))",0.842,0.633
+pregnancy and PMTCT,8,8,0,0,1.0,1.0,"(np.float64(0.68), np.float64(1.0))",1.0,1.0
+pending actions,11,11,29,0,0.275,1.0,"(np.float64(0.74), np.float64(1.0))",0.431,0.132
+ALL GROUPS,208,198,91,10,0.685,0.952,,0.797,0.561

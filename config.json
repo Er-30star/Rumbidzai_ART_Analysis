@@ -97,10 +97,10 @@
   "model_name": "facebook/bart-base",
   "alt_model_name": "GanjinZero/biobart-base",
   "max_input_tokens": 1024,
-  "max_target_tokens": 128,
+  "max_target_tokens": 256,
   "generation": {
     "num_beams": 4,
-    "max_new_tokens": 128,
+    "max_new_tokens": 256,
     "no_repeat_ngram_size": 3,
     "length_penalty": 1.0
   },

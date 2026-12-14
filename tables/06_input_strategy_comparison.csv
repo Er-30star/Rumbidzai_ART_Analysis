@@ -1,0 +1,4 @@
+,Feature retention – all patients (%),Feature retention – patients over 1024 tokens (%),Max input tokens
+"A0: raw notes, truncated",65.5,82.0,1022
+"A: snapshot, truncated",99.8,98.1,1022
+B: feature-guided selector,99.8,98.1,1020
