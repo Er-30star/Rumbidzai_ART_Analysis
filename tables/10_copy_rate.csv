@@ -1,0 +1,6 @@
+,BART (gold-trained),Reference summaries (comparison)
+Identical to template (%),0.0,0.0
+Median 8-gram overlap with template (%),0.0,0.0
+Identical to a TRAINING summary (%),0.0,0.0
+Median 12-gram overlap with training summaries (%),51.9,45.2
+Median 8-gram overlap with its own input notes (%),0.0,0.0

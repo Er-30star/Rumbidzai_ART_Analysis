@@ -1,0 +1,15 @@
+,Reference summary (tool check),BART (gold-trained),Template baseline
+Regimen stated (%),100.0,100.0,100.0
+Regimen accuracy (%),100.0,100.0,100.0
+Line accuracy (%),100.0,100.0,100.0
+VL stated (%),100.0,100.0,100.0
+VL value accuracy (%),100.0,85.3,100.0
+VL category accuracy (%),100.0,100.0,100.0
+VL timing accuracy (±1 month) (%),100.0,100.0,100.0
+Switch timing accuracy (±1 month) (%),100.0,100.0,100.0
+Pregnancy/breastfeeding mentioned when present,7/7,4/7,7/7
+Pregnancy mentioned when NOT present (invented),1,1,0
+TB treatment mentioned when present,2/2,1/2,2/2
+TB treatment mentioned when NOT present (invented),0,1,0
+Pending VL mentioned when present,14/14,5/14,0/14
+Summaries with a potentially serious error,1,5,0

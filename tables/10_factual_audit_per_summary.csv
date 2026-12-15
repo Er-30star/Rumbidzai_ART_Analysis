@@ -1,0 +1,226 @@
+System,patient_id,regimen_stated,regimen_correct,line_correct,vl_stated,vl_value_correct,vl_category_correct,vl_timing_correct,switch_timing_correct,pregnancy_true,pregnancy_mentioned,tb_true,tb_mentioned,pending_true,pending_mentioned,vl_stated_value,vl_true_value,regimen_stated_value,serious_error
+Reference summary (tool check),P0007,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0024,True,True,True,True,True,True,True,,False,False,False,False,False,False,198,198,TDF/3TC/DTG,False
+Reference summary (tool check),P0029,True,True,True,True,True,True,True,,False,False,False,False,False,False,284543,284543,AZT/3TC/ATV/r,False
+Reference summary (tool check),P0037,True,True,True,True,True,True,True,,False,False,False,False,False,False,535,535,TDF/3TC/DTG,False
+Reference summary (tool check),P0038,True,True,True,True,True,True,True,,False,False,False,False,False,False,140958,140958,ABC/3TC/DTG,False
+Reference summary (tool check),P0040,True,True,True,True,True,True,,,False,False,False,False,False,False,none,none,TDF/3TC/DTG,False
+Reference summary (tool check),P0041,True,True,True,True,True,True,True,True,False,False,False,False,True,True,0,0,TDF/3TC/DTG + DTG 50mg,False
+Reference summary (tool check),P0070,True,True,True,True,True,True,True,,False,False,False,False,False,False,1159,1159,TDF/3TC/DTG,False
+Reference summary (tool check),P0073,True,True,True,True,True,True,True,True,False,False,False,False,True,True,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0082,True,True,True,True,True,True,True,,False,False,False,False,False,False,380096,380096,TDF/3TC/DTG,False
+Reference summary (tool check),P0093,True,True,True,True,True,True,,,False,False,False,False,False,False,none,none,TDF/3TC/DTG,False
+Reference summary (tool check),P0099,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,AZT/3TC/ATV/r,False
+Reference summary (tool check),P0103,True,True,True,True,True,True,True,True,False,False,True,True,True,True,0,0,TDF/3TC/DTG + DTG 50mg,False
+Reference summary (tool check),P0104,True,True,True,True,True,True,,,False,False,False,False,True,True,none,none,TDF/3TC/DTG,False
+Reference summary (tool check),P0107,True,True,True,True,True,True,,,False,False,False,False,True,True,none,none,TDF/3TC/DTG,False
+Reference summary (tool check),P0112,True,True,True,True,True,True,True,,False,False,False,False,False,False,217145,217145,AZT/3TC/ATV/r,False
+Reference summary (tool check),P0120,True,True,True,True,True,True,True,True,False,False,False,False,False,False,900,900,TDF/3TC/DTG,False
+Reference summary (tool check),P0125,True,True,True,True,True,True,True,,False,False,False,False,False,False,75,75,TDF/3TC/DTG,False
+Reference summary (tool check),P0127,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0130,True,True,True,True,True,True,True,,False,False,False,False,False,False,284455,284455,TDF/3TC/DTG,False
+Reference summary (tool check),P0134,True,True,True,True,True,True,,True,False,False,False,False,True,True,none,none,AZT/3TC/ATV/r,False
+Reference summary (tool check),P0140,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0142,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0144,True,True,True,True,True,True,,,False,False,False,False,True,True,none,none,TDF/3TC/DTG,False
+Reference summary (tool check),P0157,True,True,True,True,True,True,True,,True,True,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0164,True,True,True,True,True,True,True,,False,False,False,False,False,False,520,520,TDF/3TC/DTG,False
+Reference summary (tool check),P0174,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,AZT/3TC/ATV/r,False
+Reference summary (tool check),P0177,True,True,True,True,True,True,,,False,False,False,False,True,True,none,none,TDF/3TC/DTG,False
+Reference summary (tool check),P0182,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0185,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0188,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0190,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0196,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0197,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0200,True,True,True,True,True,True,True,,True,True,False,False,False,False,1389,1389,TDF/3TC/DTG,False
+Reference summary (tool check),P0222,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0225,True,True,True,True,True,True,True,,False,False,False,False,False,False,206,206,TDF/3TC/DTG,False
+Reference summary (tool check),P0229,True,True,True,True,True,True,True,,False,False,False,False,False,False,2769,2769,TDF/3TC/DTG,False
+Reference summary (tool check),P0246,True,True,True,True,True,True,True,,False,False,False,False,False,False,9273,9273,TDF/3TC/DTG,False
+Reference summary (tool check),P0247,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0248,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0268,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,ABC/3TC/DTG,False
+Reference summary (tool check),P0271,True,True,True,True,True,True,True,True,True,True,False,False,True,True,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0279,True,True,True,True,True,True,True,,True,True,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0285,True,True,True,True,True,True,True,True,False,False,False,False,False,False,16980,16980,AZT/3TC/ATV/r,False
+Reference summary (tool check),P0291,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0298,True,True,True,True,True,True,True,,False,False,False,False,False,False,24326,24326,TDF/3TC/DTG,False
+Reference summary (tool check),P0301,True,True,True,True,True,True,True,,False,False,False,False,False,False,158,158,TDF/3TC/DTG,False
+Reference summary (tool check),P0315,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0320,True,True,True,True,True,True,True,,False,False,False,False,False,False,5167,5167,TDF/3TC/DTG,False
+Reference summary (tool check),P0335,True,True,True,True,True,True,True,True,False,False,False,False,False,False,877,877,AZT/3TC/ATV/r,False
+Reference summary (tool check),P0341,True,True,True,True,True,True,True,,False,False,False,False,False,False,369,369,ABC/3TC/DTG,False
+Reference summary (tool check),P0344,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0346,True,True,True,True,True,True,True,,True,True,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0352,True,True,True,True,True,True,True,,False,False,False,False,False,False,435,435,ABC/3TC/DTG,False
+Reference summary (tool check),P0363,True,True,True,True,True,True,True,,False,False,False,False,False,False,258729,258729,AZT/3TC/ATV/r,False
+Reference summary (tool check),P0369,True,True,True,True,True,True,True,True,False,False,True,True,False,False,568,568,TDF/3TC/DTG + DTG 50mg,False
+Reference summary (tool check),P0383,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,AZT/3TC/ATV/r,False
+Reference summary (tool check),P0389,True,True,True,True,True,True,True,True,False,False,False,False,True,True,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0390,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0402,True,True,True,True,True,True,True,,False,False,False,False,False,False,6666,6666,TDF/3TC/DTG,False
+Reference summary (tool check),P0410,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0415,True,True,True,True,True,True,True,,True,True,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0420,True,True,True,True,True,True,True,True,False,False,False,False,True,True,0,0,ABC/3TC/DTG,False
+Reference summary (tool check),P0441,True,True,True,True,True,True,True,,False,True,False,False,False,False,78083,78083,TDF/3TC/DTG,True
+Reference summary (tool check),P0451,True,True,True,True,True,True,True,,False,False,False,False,False,False,660,660,ABC/3TC/DTG,False
+Reference summary (tool check),P0452,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0460,True,True,True,True,True,True,True,,False,False,False,False,False,False,7151,7151,AZT/3TC/ATV/r,False
+Reference summary (tool check),P0462,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,AZT/3TC/ATV/r,False
+Reference summary (tool check),P0467,True,True,True,True,True,True,,,False,False,False,False,True,True,none,none,TDF/3TC/DTG,False
+Reference summary (tool check),P0472,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0477,True,True,True,True,True,True,True,,True,True,False,False,True,True,3321,3321,TDF/3TC/DTG,False
+Reference summary (tool check),P0485,True,True,True,True,True,True,True,,False,False,False,False,False,False,4773,4773,TDF/3TC/DTG,False
+Reference summary (tool check),P0489,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Reference summary (tool check),P0493,True,True,True,True,True,True,True,True,False,False,False,False,True,True,311780,311780,AZT/3TC/ATV/r,False
+BART (gold-trained),P0007,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0024,True,True,True,True,True,True,True,,False,False,False,False,False,False,198,198,TDF/3TC/DTG,False
+BART (gold-trained),P0029,True,True,True,True,False,True,True,,False,False,False,False,False,False,28423,284543,AZT/3TC/ATV/r,False
+BART (gold-trained),P0037,True,True,True,True,True,True,True,,False,False,False,False,False,False,535,535,TDF/3TC/DTG,False
+BART (gold-trained),P0038,True,True,True,True,False,True,True,,False,False,False,False,False,False,1318,140958,ABC/3TC/DTG,False
+BART (gold-trained),P0040,True,True,True,True,True,True,,,False,False,False,False,False,False,none,none,TDF/3TC/DTG,False
+BART (gold-trained),P0041,True,True,True,True,True,True,True,True,False,False,False,False,True,True,0,0,TDF/3TC/DTG + DTG 50mg,False
+BART (gold-trained),P0070,True,True,True,True,False,True,True,,False,False,False,False,False,False,11599,1159,TDF/3TC/DTG,False
+BART (gold-trained),P0073,True,True,True,True,True,True,True,True,False,False,False,False,True,True,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0082,True,True,True,True,False,True,True,,False,False,False,False,False,False,38096,380096,TDF/3TC/DTG,False
+BART (gold-trained),P0093,True,True,True,True,True,True,,,False,False,False,False,False,False,none,none,TDF/3TC/DTG,False
+BART (gold-trained),P0099,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,AZT/3TC/ATV/r,False
+BART (gold-trained),P0103,True,True,True,True,True,True,True,True,False,False,True,False,True,False,0,0,TDF/3TC/DTG + DTG 50mg,True
+BART (gold-trained),P0104,True,True,True,True,True,True,,,False,False,False,False,True,False,none,none,TDF/3TC/DTG,False
+BART (gold-trained),P0107,True,True,True,True,True,True,,,False,False,False,False,True,False,none,none,TDF/3TC/DTG,False
+BART (gold-trained),P0112,True,True,True,True,True,True,True,,False,False,False,False,False,False,217145,217145,AZT/3TC/ATV/r,False
+BART (gold-trained),P0120,True,True,True,True,True,True,True,True,False,False,False,False,False,True,900,900,TDF/3TC/DTG,False
+BART (gold-trained),P0125,True,True,True,True,True,True,True,,False,False,False,False,False,False,75,75,TDF/3TC/DTG,False
+BART (gold-trained),P0127,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0130,True,True,True,True,True,True,True,,False,False,False,False,False,False,284455,284455,TDF/3TC/DTG,False
+BART (gold-trained),P0134,True,True,True,True,True,True,,True,False,False,False,False,True,False,none,none,AZT/3TC/ATV/r,False
+BART (gold-trained),P0140,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0142,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0144,True,True,True,True,True,True,,,False,False,False,False,True,False,none,none,TDF/3TC/DTG,False
+BART (gold-trained),P0157,True,True,True,True,True,True,True,,True,False,False,False,False,False,0,0,TDF/3TC/DTG,True
+BART (gold-trained),P0164,True,True,True,True,True,True,True,,False,False,False,False,False,False,520,520,TDF/3TC/DTG,False
+BART (gold-trained),P0174,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,AZT/3TC/ATV/r,False
+BART (gold-trained),P0177,True,True,True,True,True,True,,,False,False,False,False,True,False,none,none,TDF/3TC/DTG,False
+BART (gold-trained),P0182,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0185,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0188,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0190,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0196,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0197,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0200,True,True,True,True,False,True,True,,True,True,False,False,False,False,1707,1389,TDF/3TC/DTG,False
+BART (gold-trained),P0222,True,True,True,True,True,True,True,True,False,False,False,False,False,True,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0225,True,True,True,True,True,True,True,,False,False,False,False,False,False,206,206,TDF/3TC/DTG,False
+BART (gold-trained),P0229,True,True,True,True,True,True,True,,False,False,False,False,False,False,2769,2769,TDF/3TC/DTG,False
+BART (gold-trained),P0246,True,True,True,True,True,True,True,,False,False,False,False,False,False,9273,9273,TDF/3TC/DTG,False
+BART (gold-trained),P0247,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0248,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0268,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,ABC/3TC/DTG,False
+BART (gold-trained),P0271,True,True,True,True,True,True,True,True,True,False,False,False,True,True,0,0,TDF/3TC/DTG,True
+BART (gold-trained),P0279,True,True,True,True,True,True,True,,True,True,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0285,True,True,True,True,False,True,True,True,False,False,False,False,False,False,169780,16980,AZT/3TC/ATV/r,False
+BART (gold-trained),P0291,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0298,True,True,True,True,False,True,True,,False,False,False,False,False,False,243318,24326,TDF/3TC/DTG,False
+BART (gold-trained),P0301,True,True,True,True,True,True,True,,False,False,False,False,False,False,158,158,TDF/3TC/DTG,False
+BART (gold-trained),P0315,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0320,True,True,True,True,True,True,True,,False,False,False,False,False,False,5167,5167,TDF/3TC/DTG,False
+BART (gold-trained),P0335,True,True,True,True,True,True,True,True,False,False,False,False,False,True,877,877,AZT/3TC/ATV/r,False
+BART (gold-trained),P0341,True,True,True,True,True,True,True,,False,False,False,True,False,False,369,369,ABC/3TC/DTG,False
+BART (gold-trained),P0344,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0346,True,True,True,True,True,True,True,,True,False,False,False,False,False,0,0,TDF/3TC/DTG,True
+BART (gold-trained),P0352,True,True,True,True,True,True,True,,False,False,False,False,False,False,435,435,ABC/3TC/DTG,False
+BART (gold-trained),P0363,True,True,True,True,False,True,True,,False,False,False,False,False,False,25729,258729,AZT/3TC/ATV/r,False
+BART (gold-trained),P0369,True,True,True,True,True,True,True,True,False,False,True,True,False,False,568,568,TDF/3TC/DTG + DTG 50mg,False
+BART (gold-trained),P0383,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,AZT/3TC/ATV/r,False
+BART (gold-trained),P0389,True,True,True,True,True,True,True,True,False,False,False,False,True,True,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0390,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0402,True,True,True,True,True,True,True,,False,False,False,False,False,False,6666,6666,TDF/3TC/DTG,False
+BART (gold-trained),P0410,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0415,True,True,True,True,True,True,True,,True,True,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0420,True,True,True,True,True,True,True,True,False,False,False,False,True,False,0,0,ABC/3TC/DTG,False
+BART (gold-trained),P0441,True,True,True,True,False,True,True,,False,True,False,False,False,False,780883,78083,TDF/3TC/DTG,True
+BART (gold-trained),P0451,True,True,True,True,True,True,True,,False,False,False,False,False,False,660,660,ABC/3TC/DTG,False
+BART (gold-trained),P0452,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0460,True,True,True,True,True,True,True,,False,False,False,False,False,False,7151,7151,AZT/3TC/ATV/r,False
+BART (gold-trained),P0462,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,AZT/3TC/ATV/r,False
+BART (gold-trained),P0467,True,True,True,True,True,True,,,False,False,False,False,True,False,none,none,TDF/3TC/DTG,False
+BART (gold-trained),P0472,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0477,True,True,True,True,False,True,True,,True,True,False,False,True,True,3721,3321,TDF/3TC/DTG,False
+BART (gold-trained),P0485,True,True,True,True,True,True,True,,False,False,False,False,False,False,4773,4773,TDF/3TC/DTG,False
+BART (gold-trained),P0489,True,True,True,True,True,True,True,True,False,False,False,False,False,True,0,0,TDF/3TC/DTG,False
+BART (gold-trained),P0493,True,True,True,True,False,True,True,True,False,False,False,False,True,False,3117780,311780,AZT/3TC/ATV/r,False
+Template baseline,P0007,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0024,True,True,True,True,True,True,True,True,False,False,False,False,False,False,198,198,TDF/3TC/DTG,False
+Template baseline,P0029,True,True,True,True,True,True,True,True,False,False,False,False,False,False,284543,284543,AZT/3TC/ATV/r,False
+Template baseline,P0037,True,True,True,True,True,True,True,True,False,False,False,False,False,False,535,535,TDF/3TC/DTG,False
+Template baseline,P0038,True,True,True,True,True,True,True,True,False,False,False,False,False,False,140958,140958,ABC/3TC/DTG,False
+Template baseline,P0040,True,True,True,True,True,True,,,False,False,False,False,False,False,none,none,TDF/3TC/DTG,False
+Template baseline,P0041,True,True,True,True,True,True,True,True,False,False,False,False,True,False,0,0,TDF/3TC/DTG + DTG 50mg,False
+Template baseline,P0070,True,True,True,True,True,True,True,True,False,False,False,False,False,False,1159,1159,TDF/3TC/DTG,False
+Template baseline,P0073,True,True,True,True,True,True,True,True,False,False,False,False,True,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0082,True,True,True,True,True,True,True,True,False,False,False,False,False,False,380096,380096,TDF/3TC/DTG,False
+Template baseline,P0093,True,True,True,True,True,True,,,False,False,False,False,False,False,none,none,TDF/3TC/DTG,False
+Template baseline,P0099,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,AZT/3TC/ATV/r,False
+Template baseline,P0103,True,True,True,True,True,True,True,True,False,False,True,True,True,False,0,0,TDF/3TC/DTG + DTG 50mg,False
+Template baseline,P0104,True,True,True,True,True,True,,,False,False,False,False,True,False,none,none,TDF/3TC/DTG,False
+Template baseline,P0107,True,True,True,True,True,True,,True,False,False,False,False,True,False,none,none,TDF/3TC/DTG,False
+Template baseline,P0112,True,True,True,True,True,True,True,True,False,False,False,False,False,False,217145,217145,AZT/3TC/ATV/r,False
+Template baseline,P0120,True,True,True,True,True,True,True,True,False,False,False,False,False,False,900,900,TDF/3TC/DTG,False
+Template baseline,P0125,True,True,True,True,True,True,True,True,False,False,False,False,False,False,75,75,TDF/3TC/DTG,False
+Template baseline,P0127,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0130,True,True,True,True,True,True,True,True,False,False,False,False,False,False,284455,284455,TDF/3TC/DTG,False
+Template baseline,P0134,True,True,True,True,True,True,,True,False,False,False,False,True,False,none,none,AZT/3TC/ATV/r,False
+Template baseline,P0140,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0142,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0144,True,True,True,True,True,True,,,False,False,False,False,True,False,none,none,TDF/3TC/DTG,False
+Template baseline,P0157,True,True,True,True,True,True,True,,True,True,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0164,True,True,True,True,True,True,True,,False,False,False,False,False,False,520,520,TDF/3TC/DTG,False
+Template baseline,P0174,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,AZT/3TC/ATV/r,False
+Template baseline,P0177,True,True,True,True,True,True,,,False,False,False,False,True,False,none,none,TDF/3TC/DTG,False
+Template baseline,P0182,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0185,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0188,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0190,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0196,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0197,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0200,True,True,True,True,True,True,True,,True,True,False,False,False,False,1389,1389,TDF/3TC/DTG,False
+Template baseline,P0222,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0225,True,True,True,True,True,True,True,True,False,False,False,False,False,False,206,206,TDF/3TC/DTG,False
+Template baseline,P0229,True,True,True,True,True,True,True,,False,False,False,False,False,False,2769,2769,TDF/3TC/DTG,False
+Template baseline,P0246,True,True,True,True,True,True,True,True,False,False,False,False,False,False,9273,9273,TDF/3TC/DTG,False
+Template baseline,P0247,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0248,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0268,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,ABC/3TC/DTG,False
+Template baseline,P0271,True,True,True,True,True,True,True,True,True,True,False,False,True,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0279,True,True,True,True,True,True,True,,True,True,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0285,True,True,True,True,True,True,True,True,False,False,False,False,False,False,16980,16980,AZT/3TC/ATV/r,False
+Template baseline,P0291,True,True,True,True,True,True,True,,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0298,True,True,True,True,True,True,True,,False,False,False,False,False,False,24326,24326,TDF/3TC/DTG,False
+Template baseline,P0301,True,True,True,True,True,True,True,True,False,False,False,False,False,False,158,158,TDF/3TC/DTG,False
+Template baseline,P0315,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0320,True,True,True,True,True,True,True,,False,False,False,False,False,False,5167,5167,TDF/3TC/DTG,False
+Template baseline,P0335,True,True,True,True,True,True,True,True,False,False,False,False,False,False,877,877,AZT/3TC/ATV/r,False
+Template baseline,P0341,True,True,True,True,True,True,True,True,False,False,False,False,False,False,369,369,ABC/3TC/DTG,False
+Template baseline,P0344,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0346,True,True,True,True,True,True,True,True,True,True,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0352,True,True,True,True,True,True,True,True,False,False,False,False,False,False,435,435,ABC/3TC/DTG,False
+Template baseline,P0363,True,True,True,True,True,True,True,True,False,False,False,False,False,False,258729,258729,AZT/3TC/ATV/r,False
+Template baseline,P0369,True,True,True,True,True,True,True,True,False,False,True,True,False,False,568,568,TDF/3TC/DTG + DTG 50mg,False
+Template baseline,P0383,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,AZT/3TC/ATV/r,False
+Template baseline,P0389,True,True,True,True,True,True,True,True,False,False,False,False,True,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0390,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0402,True,True,True,True,True,True,True,True,False,False,False,False,False,False,6666,6666,TDF/3TC/DTG,False
+Template baseline,P0410,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0415,True,True,True,True,True,True,True,,True,True,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0420,True,True,True,True,True,True,True,True,False,False,False,False,True,False,0,0,ABC/3TC/DTG,False
+Template baseline,P0441,True,True,True,True,True,True,True,,False,False,False,False,False,False,78083,78083,TDF/3TC/DTG,False
+Template baseline,P0451,True,True,True,True,True,True,True,True,False,False,False,False,False,False,660,660,ABC/3TC/DTG,False
+Template baseline,P0452,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0460,True,True,True,True,True,True,True,True,False,False,False,False,False,False,7151,7151,AZT/3TC/ATV/r,False
+Template baseline,P0462,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,AZT/3TC/ATV/r,False
+Template baseline,P0467,True,True,True,True,True,True,,True,False,False,False,False,True,False,none,none,TDF/3TC/DTG,False
+Template baseline,P0472,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0477,True,True,True,True,True,True,True,,True,True,False,False,True,False,3321,3321,TDF/3TC/DTG,False
+Template baseline,P0485,True,True,True,True,True,True,True,True,False,False,False,False,False,False,4773,4773,TDF/3TC/DTG,False
+Template baseline,P0489,True,True,True,True,True,True,True,True,False,False,False,False,False,False,0,0,TDF/3TC/DTG,False
+Template baseline,P0493,True,True,True,True,True,True,True,True,False,False,False,False,True,False,311780,311780,AZT/3TC/ATV/r,False
