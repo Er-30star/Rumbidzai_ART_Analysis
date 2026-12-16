@@ -1,0 +1,5 @@
+criterion,result,decision
+A,"ROUGE-L diff 0.508 (0.486 to 0.530), BERTScore diff 0.449",Met
+B,"Regimen 100%, VL value 85.3%, 5 of 75 serious errors",Not met
+C,"Correctness 4.60, completeness 4.68, above template",Met
+D,Review-time experiment not run,Not assessed

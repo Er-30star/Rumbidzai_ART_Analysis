@@ -1,0 +1,5 @@
+source,Correctness (1-5),Completeness (1-5),Conciseness (1-5)
+BART,4.6,4.68,4.6
+Template,4.18,4.03,4.03
+TextRank,3.2,3.5,3.25
+Reference,4.75,4.78,4.68

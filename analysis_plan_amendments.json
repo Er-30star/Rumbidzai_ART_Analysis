@@ -1,0 +1,9 @@
+[
+  {
+    "id": "D_deferred",
+    "date": "2026-12-16",
+    "change": "Review-time crossover (H01, H02, criterion D) not run",
+    "reason": "Deferred to future work",
+    "effect": "Criterion D reported as not assessed. No timing data used."
+  }
+]

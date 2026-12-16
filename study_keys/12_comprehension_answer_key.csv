@@ -1,0 +1,9 @@
+case,patient_id,Q1 Current ART regimen,Q2 Line of therapy,Q3 Latest viral load status,Q4 How long ago was the latest viral load taken?,Q5 Regimen changed in the last 2 years?,Q6 Currently pregnant or breastfeeding?,Q7 Currently on TB treatment?,Q8 Anything pending?
+C01,P0040,TDF/3TC/DTG,1st line,No result yet,No result yet,No,Not applicable,No,Nothing pending
+C02,P0390,TDF/3TC/DTG,1st line,Suppressed (<50),0-6 months,No,No,No,Nothing pending
+C03,P0041,TDF/3TC/DTG + DTG 50mg,1st line,Suppressed (<50),More than 12 months,Yes,Not applicable,No,Viral load result
+C04,P0320,TDF/3TC/DTG,1st line,Unsuppressed (>=1000),0-6 months,No,No,No,Nothing pending
+C05,P0144,TDF/3TC/DTG,1st line,No result yet,No result yet,No,Not applicable,No,Viral load result
+C06,P0225,TDF/3TC/DTG,1st line,Low-level viraemia (50-999),0-6 months,No,Not applicable,No,Nothing pending
+C07,P0335,AZT/3TC/ATV/r,2nd line,Low-level viraemia (50-999),0-6 months,Yes,No,No,Nothing pending
+C08,P0363,AZT/3TC/ATV/r,2nd line,Unsuppressed (>=1000),0-6 months,No,Not applicable,No,Nothing pending

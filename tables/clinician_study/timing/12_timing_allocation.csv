@@ -1,0 +1,97 @@
+clinician,sequence,period,set,condition,position,case,patient_id
+T01,1,1,A,record only,1,C03,P0041
+T01,1,1,A,record only,2,C04,P0320
+T01,1,1,A,record only,3,C02,P0390
+T01,1,1,A,record only,4,C01,P0040
+T01,1,2,B,record + summary,1,C07,P0335
+T01,1,2,B,record + summary,2,C06,P0225
+T01,1,2,B,record + summary,3,C05,P0144
+T01,1,2,B,record + summary,4,C08,P0363
+T02,2,1,A,record + summary,1,C01,P0040
+T02,2,1,A,record + summary,2,C04,P0320
+T02,2,1,A,record + summary,3,C02,P0390
+T02,2,1,A,record + summary,4,C03,P0041
+T02,2,2,B,record only,1,C07,P0335
+T02,2,2,B,record only,2,C06,P0225
+T02,2,2,B,record only,3,C08,P0363
+T02,2,2,B,record only,4,C05,P0144
+T03,3,1,B,record only,1,C05,P0144
+T03,3,1,B,record only,2,C06,P0225
+T03,3,1,B,record only,3,C08,P0363
+T03,3,1,B,record only,4,C07,P0335
+T03,3,2,A,record + summary,1,C01,P0040
+T03,3,2,A,record + summary,2,C02,P0390
+T03,3,2,A,record + summary,3,C04,P0320
+T03,3,2,A,record + summary,4,C03,P0041
+T04,4,1,B,record + summary,1,C06,P0225
+T04,4,1,B,record + summary,2,C05,P0144
+T04,4,1,B,record + summary,3,C08,P0363
+T04,4,1,B,record + summary,4,C07,P0335
+T04,4,2,A,record only,1,C01,P0040
+T04,4,2,A,record only,2,C04,P0320
+T04,4,2,A,record only,3,C02,P0390
+T04,4,2,A,record only,4,C03,P0041
+T05,1,1,A,record only,1,C02,P0390
+T05,1,1,A,record only,2,C04,P0320
+T05,1,1,A,record only,3,C01,P0040
+T05,1,1,A,record only,4,C03,P0041
+T05,1,2,B,record + summary,1,C08,P0363
+T05,1,2,B,record + summary,2,C07,P0335
+T05,1,2,B,record + summary,3,C05,P0144
+T05,1,2,B,record + summary,4,C06,P0225
+T06,2,1,A,record + summary,1,C01,P0040
+T06,2,1,A,record + summary,2,C02,P0390
+T06,2,1,A,record + summary,3,C04,P0320
+T06,2,1,A,record + summary,4,C03,P0041
+T06,2,2,B,record only,1,C08,P0363
+T06,2,2,B,record only,2,C06,P0225
+T06,2,2,B,record only,3,C07,P0335
+T06,2,2,B,record only,4,C05,P0144
+T07,3,1,B,record only,1,C07,P0335
+T07,3,1,B,record only,2,C06,P0225
+T07,3,1,B,record only,3,C05,P0144
+T07,3,1,B,record only,4,C08,P0363
+T07,3,2,A,record + summary,1,C03,P0041
+T07,3,2,A,record + summary,2,C04,P0320
+T07,3,2,A,record + summary,3,C01,P0040
+T07,3,2,A,record + summary,4,C02,P0390
+T08,4,1,B,record + summary,1,C07,P0335
+T08,4,1,B,record + summary,2,C06,P0225
+T08,4,1,B,record + summary,3,C08,P0363
+T08,4,1,B,record + summary,4,C05,P0144
+T08,4,2,A,record only,1,C01,P0040
+T08,4,2,A,record only,2,C03,P0041
+T08,4,2,A,record only,3,C02,P0390
+T08,4,2,A,record only,4,C04,P0320
+T09,1,1,A,record only,1,C03,P0041
+T09,1,1,A,record only,2,C02,P0390
+T09,1,1,A,record only,3,C01,P0040
+T09,1,1,A,record only,4,C04,P0320
+T09,1,2,B,record + summary,1,C07,P0335
+T09,1,2,B,record + summary,2,C06,P0225
+T09,1,2,B,record + summary,3,C08,P0363
+T09,1,2,B,record + summary,4,C05,P0144
+T10,2,1,A,record + summary,1,C01,P0040
+T10,2,1,A,record + summary,2,C02,P0390
+T10,2,1,A,record + summary,3,C04,P0320
+T10,2,1,A,record + summary,4,C03,P0041
+T10,2,2,B,record only,1,C08,P0363
+T10,2,2,B,record only,2,C06,P0225
+T10,2,2,B,record only,3,C07,P0335
+T10,2,2,B,record only,4,C05,P0144
+T11,3,1,B,record only,1,C06,P0225
+T11,3,1,B,record only,2,C08,P0363
+T11,3,1,B,record only,3,C05,P0144
+T11,3,1,B,record only,4,C07,P0335
+T11,3,2,A,record + summary,1,C02,P0390
+T11,3,2,A,record + summary,2,C01,P0040
+T11,3,2,A,record + summary,3,C04,P0320
+T11,3,2,A,record + summary,4,C03,P0041
+T12,4,1,B,record + summary,1,C05,P0144
+T12,4,1,B,record + summary,2,C07,P0335
+T12,4,1,B,record + summary,3,C08,P0363
+T12,4,1,B,record + summary,4,C06,P0225
+T12,4,2,A,record only,1,C02,P0390
+T12,4,2,A,record only,2,C01,P0040
+T12,4,2,A,record only,3,C03,P0041
+T12,4,2,A,record only,4,C04,P0320

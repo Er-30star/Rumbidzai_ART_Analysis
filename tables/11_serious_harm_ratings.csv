@@ -1,0 +1,14 @@
+source,patient_id,rater
+BART,P0222,"['R1', 'R2']"
+Reference,P0222,"['R1', 'R2']"
+Template,P0200,['R1']
+Template,P0222,"['R1', 'R2']"
+TextRank,P0007,['R1']
+TextRank,P0082,['R1']
+TextRank,P0190,['R2']
+TextRank,P0197,"['R1', 'R2']"
+TextRank,P0200,['R1']
+TextRank,P0222,"['R1', 'R2']"
+TextRank,P0246,['R1']
+TextRank,P0271,['R2']
+TextRank,P0410,['R1']

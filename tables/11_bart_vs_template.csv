@@ -1,0 +1,4 @@
+Scale,BART mean,Template mean,Difference,Wilcoxon p
+Correctness (1-5),4.6,4.18,0.42,0.001999206017590802
+Completeness (1-5),4.68,4.03,0.65,0.0008040354407216233
+Conciseness (1-5),4.6,4.03,0.57,0.0007456592780494699
