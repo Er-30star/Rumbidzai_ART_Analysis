@@ -1,0 +1,51 @@
+# requirements.txt
+# BART summarisation of synthetic HIV/ART clinical records (MSc dissertation, CUT GBS)
+# Python 3.11.14  (pip cannot install Python itself: create the environment first)
+#   conda create -n gpuenv python=3.11.14
+#   conda activate gpuenv
+#   pip install -r requirements.txt
+
+# --- PyTorch built for CUDA 12.6 (NVIDIA GPU) ---
+# The extra index lets pip find the +cu126 build. On a computer without an NVIDIA GPU,
+# delete these two lines and use plain "torch==2.14.1" instead (training will be very slow).
+# --extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.14.1+cu126
+
+# --- Data handling and statistics ---
+pandas==2.3.3
+numpy==2.0.1
+scipy==1.16.0
+statsmodels==0.15.0
+scikit-learn==1.7.1
+openpyxl==3.1.5
+tqdm==4.67.1
+psutil==7.0.0
+
+# --- Charts ---
+matplotlib==3.10.7
+seaborn==0.13.2
+
+# --- Transformer model (BART) ---
+transformers==5.27.1
+datasets==5.2.0
+accelerate==1.16.0
+sentencepiece==0.2.3
+
+# --- Evaluation (ROUGE, BERTScore) ---
+evaluate==0.4.6
+rouge-score==0.1.2
+bert-score==0.3.13
+
+# --- TextRank baseline ---
+nltk==3.10.4
+networkx==3.6.1
+sumy==0.14.0
+
+# --- Jupyter notebooks ---
+ipywidgets==8.1.8
+nbformat
+ipykernel
+notebook
+
+# --- Optional demo app (not imported by the four analysis notebooks) ---
+gradio==6.33.0
