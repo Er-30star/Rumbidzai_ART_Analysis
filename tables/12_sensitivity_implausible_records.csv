@@ -1,8 +1,8 @@
 ,All test patients,Without implausible records
 Patients,75.0,73.0
-ROUGE-L,0.796,0.793
-BERTScore F1,0.706,0.702
-VL value accuracy (%),85.3,84.9
+ROUGE-L,0.781,0.779
+BERTScore F1,0.68,0.676
+VL value accuracy (%),86.7,86.3
 Clinician correctness,4.6,4.79
 Clinician completeness,4.68,4.76
 BART 'Serious' harm ratings,2.0,0.0

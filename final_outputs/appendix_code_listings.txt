@@ -104,7 +104,7 @@ for folder in [RAW, PROCESSED, RESTRICTED, TABLES, FIGURES, MODELS, LOGS, ENV_DI
 config_file = PROJECT_DIR / "config.json"
 CONFIG = json.loads(config_file.read_text(encoding="utf-8")) if config_file.exists() else {}
 
-# ---- Confirm key package versions ----
+# ---- Confirming key package versions ----
 key_packages = [
     ("pandas", "pandas"), ("numpy", "numpy"), ("scipy", "scipy"), ("statsmodels", "statsmodels"),
     ("scikit-learn", "sklearn"), ("openpyxl", "openpyxl"), ("tqdm", "tqdm"), ("psutil", "psutil"),
@@ -126,7 +126,7 @@ for pip_name, import_name in key_packages:
 versions = pd.DataFrame(rows)
 missing = versions.loc[versions.Status == "MISSING", "Package"].tolist()
 
-# ---- Save version files for reproducibility ----
+# ---- Saving version files for reproducibility ----
 freeze = subprocess.run([sys.executable, "-m", "pip", "freeze"], capture_output=True, text=True).stdout
 (ENV_DIR / "requirements.txt").write_text(freeze, encoding="utf-8")
 conda_env = subprocess.run("conda env export --no-builds", shell=True, capture_output=True, text=True).stdout
@@ -150,8 +150,7 @@ print(f"Version files saved to {ENV_DIR}"
 # ---- Cell 7 ----
 import shutil
 
-# ---- Project root = the main project folder ----
-# If this notebook is inside a "notebooks" folder, the root is one level up.
+#  Project Directory
 PROJECT_DIR = Path.cwd().parent if Path.cwd().name == "notebooks" else Path.cwd()
 
 FOLDERS = {
@@ -168,7 +167,7 @@ FOLDERS = {
 for folder in FOLDERS.values():
     folder.mkdir(parents=True, exist_ok=True)
 
-# ---- Copy the CSVs from the unzipped folder ----
+# Copying dataset
 
 SOURCE_DIR = Path(r"C:\Users\Chitungwiza City\Desktop\Projects\chitungwiza_art_data")
 
@@ -386,7 +385,7 @@ for k, v in PLAN["acceptance_criteria"].items():
     print(f"  {k}: {v}")
 
 # ---- Cell 14 ----
-# load all datasets and show the shape of each
+# loading all datasets and show the shape of each
 
 RAW = PROJECT_DIR / "data" / "raw"
 RESTRICTED = PROJECT_DIR / "data" / "restricted"
@@ -435,6 +434,7 @@ def intended_type(col):
     if col in NUMBER_COLS:
         return "number"
     if col == "result":
+        
         return "lab result (mixed)"
     if col in TEXT_COLS:
         return "free text"
@@ -505,14 +505,14 @@ to_fix = inventory[(inventory["Needs fixing %"] > 0) | inventory.Notes.str.conta
 print(f"\n{len(to_fix)} columns need fixing during cleaning:")
 display(to_fix[["Table", "Column", "Intended type", "Missing %", "Needs fixing %", "Notes"]].reset_index(drop=True))
 
-# Save for Chapter 4 and as the to-do list for Notebook 03
+# Saved as the to-do list for Notebook 03
 TABLES = PROJECT_DIR / "tables"
 TABLES.mkdir(exist_ok=True)
 inventory.to_csv(TABLES / "01_column_inventory.csv", index=False)
 print(f"\nSaved: {TABLES / '01_column_inventory.csv'}")
 
 # ---- Cell 17 ----
-# Step 21: check that each table's primary key is unique (counts only, no content shown)
+# Checking that each table's primary key is unique (counts only, no content shown)
 
 primary_keys = {
     "Patients":       ["patient_id"],
@@ -602,7 +602,7 @@ consistency.to_csv(TABLES / "01_link_consistency.csv", index=False)
 print(f"Saved: {TABLES / '01_link_check.csv'} and {TABLES / '01_link_consistency.csv'}")
 
 # ---- Cell 21 ----
-# Step 23: count orphan rows – parents with no linked records (counts only)
+# counting orphan rows – parents with no linked records (counts only)
 
 unique_visits = visits.drop_duplicates("visit_id")
 
@@ -691,7 +691,7 @@ missing.to_csv(TABLES / "01_missing_values.csv", index=False)
 print(f"Saved: {TABLES / '01_missing_values.csv'}")
 
 # ---- Cell 25 ----
-# Step 24: count duplicate rows of different kinds (counts only)
+# Counting duplicate rows of different kinds (counts only)
 
 id_columns = {
     "Patients": ["patient_id"], "Visits": ["visit_id"], "Regimens": ["regimen_id"],
@@ -712,7 +712,7 @@ dup_summary = pd.DataFrame(rows)
 display(dup_summary)
 
 # Logical duplicates: same real-world event recorded more than once
-uv = visits.drop_duplicates()   # ignore exact duplicates already counted
+uv = visits.drop_duplicates()   
 logical = pd.DataFrame([
     {"Check": "Same patient, two visits on the same date",
      "Rows": uv.duplicated(subset=["patient_id", "visit_date"]).sum()},
@@ -732,7 +732,7 @@ logical.to_csv(TABLES / "01_logical_duplicates.csv", index=False)
 print(f"Saved: {TABLES / '01_duplicate_summary.csv'} and {TABLES / '01_logical_duplicates.csv'}")
 
 # ---- Cell 27 ----
-# Step 26: save the inspection report (Excel workbook + short text summary)
+# saving the inspection report (Excel workbook + short text summary)
 
 # ---- Table sizes ----
 shapes = pd.DataFrame([{"Table": n, "Rows": df.shape[0], "Columns": df.shape[1]} for n, df in datasets.items()])
@@ -794,7 +794,7 @@ print(summary_text)
 print(f"\nSaved:\n  {report_file}\n  {LOGS / '01_inspection_summary.txt'}")
 
 # ---- Cell 30 ----
-# build the name dictionary from the structured fields (counts only, no names shown)
+# building the name dictionary from the structured fields (counts only, no names shown)
 
 def clean_name(x):
     return re.sub(r"\s+", " ", str(x)).strip()
@@ -855,17 +855,17 @@ MONTHS = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)"
 # Each rule: identifier type -> list of (pattern, group to replace; 0 = whole match)
 REGEX_RULES = {
     "PHONE": [
-        (r"(?<!\d)\+263\s?[279]\d{7,8}(?!\d)", 0),              # +263 91780234 / +263 771234567
-        (r"(?<!\d)0[29]\d\s\d{3}\s\d{3}(?!\d)", 0),              # 091 780 234
-        (r"(?<!\d)0[29]\d{7}(?!\d)", 0),                         # 091780234 / 023989718
-        (r"(?<!\d)07\d{8}(?!\d)", 0),                            # 0771234567 (10-digit mobile)
-        (r"(?<![\d,.])[29]\d{7}(?![\d,])", 0),                   # 91780234 (leading zero dropped)
+        (r"(?<!\d)\+263\s?[279]\d{7,8}(?!\d)", 0),              
+        (r"(?<!\d)0[29]\d\s\d{3}\s\d{3}(?!\d)", 0),              
+        (r"(?<!\d)0[29]\d{7}(?!\d)", 0),                         
+        (r"(?<!\d)07\d{8}(?!\d)", 0),                            
+        (r"(?<![\d,.])[29]\d{7}(?![\d,])", 0),                   
     ],
     "NATIONAL_ID": [
-        (r"(?<![\w])\d{2}[-\s]?\d{6,7}[-\s]?[A-Za-z][-\s]?\d{2}(?![\w])", 0),   # 23-7777777-T30, variants
+        (r"(?<![\w])\d{2}[-\s]?\d{6,7}[-\s]?[A-Za-z][-\s]?\d{2}(?![\w])", 0),  
     ],
     "ART_NUMBER": [
-        (r"\b[A-Z]{3}-\d{2}-\d{5}\b", 0),                        # SMY-14-00240
+        (r"\b[A-Z]{3}-\d{2}-\d{5}\b", 0),                        
     ],
     "ADDRESS": [
         (r"(?:Lodger at )?(?:No\.\s?|House\s|Stand\s)?\d{1,4},?\s"
@@ -876,13 +876,13 @@ REGEX_RULES = {
         (r"\b(?:Seke|Zengeza|Chitungwiza|St Mary's) \d (?:Primary|High)\b", 0),
     ],
     "CLINICIAN_NAME": [
-        (r"\b(?:Sr|Dr|Mr|Mrs|Ms)\.? [A-Z]\. [A-Z][a-z]+", 0),     # Sr R. Mhlanga, Dr T. Gwaze
+        (r"\b(?:Sr|Dr|Mr|Mrs|Ms)\.? [A-Z]\. [A-Z][a-z]+", 0),     
     ],
     "DATE": [
-        (r"\b\d{1,2}/\d{1,2}/(?:\d{4}|\d{2})\b", 0),             # 12/08/2025, 12/08/25
-        (r"\b\d{1,2} " + MONTHS + r" \d{2}\b", 0),               # 05 Mar 24
-        (r"(?:\bon |\bRV |\()(\d{1,2}/\d{1,2})(?![/\d])", 1),     # 'on 5/3', 'RV 5/3', '(5/3)' – date without year
-        (r"\bsince ((?:19|20)\d{2})\b", 1),                      # 'on ART since 2014'
+        (r"\b\d{1,2}/\d{1,2}/(?:\d{4}|\d{2})\b", 0),             
+        (r"\b\d{1,2} " + MONTHS + r" \d{2}\b", 0),               
+        (r"(?:\bon |\bRV |\()(\d{1,2}/\d{1,2})(?![/\d])", 1),     
+        (r"\bsince ((?:19|20)\d{2})\b", 1),                      
     ],
 }
 # NOT dates: clinical shorthand x/7 (days), x/52 (weeks), x/12 (months), x/40 (gestation).
@@ -927,7 +927,7 @@ rule_tests["Pass"] = [(r.Expected in r.Found) if r.Expected != "none" else (r.Fo
 display(rule_tests)
 print(f"Rule tests passed: {rule_tests.Pass.sum()} of {len(rule_tests)}")
 
-# ---- 2. Count matches per rule in the real notes (counts only) ----
+# Counting matches per rule in the real notes (counts only) 
 match_counts = Counter()
 for text in notes.note_text.fillna(""):
     for kind, *_ in find_matches(text):
@@ -935,7 +935,7 @@ for text in notes.note_text.fillna(""):
 rule_counts = pd.DataFrame(sorted(match_counts.items()), columns=["Identifier type", "Matches in notes"])
 display(rule_counts)
 
-# Save the rules (patterns only, no identifiers) for the appendix
+# Saving the rules for the appendix
 rules_table = pd.DataFrame([{"Identifier type": k, "Pattern": p, "Group": g}
                             for k, pats in REGEX_RULES.items() for p, g in pats])
 rules_table.to_csv(TABLES / "02_regex_rules.csv", index=False)
@@ -943,16 +943,16 @@ rule_tests.to_csv(TABLES / "02_regex_rule_tests.csv", index=False)
 print(f"Saved: {TABLES / '02_regex_rules.csv'} and {TABLES / '02_regex_rule_tests.csv'}")
 
 # ---- Cell 34 ----
-#  remove direct identifiers from the patients table (work on a copy)
+#  removing direct identifiers from the patients table (work on a copy)
 
 patients_deid = patients.copy()
 
-# 1. Keep only the supporter's relationship: "Name Surname (mother)" -> "mother"
+# 1. Keeping only the supporter's relationship: "Name Surname (mother)" -> "mother"
 patients_deid["supporter_relationship"] = (
     patients_deid["treatment_supporter"].str.extract(r"\(([^)]+)\)\s*$")[0].str.strip().str.lower()
 )
 
-# 2. Drop the direct identifiers
+# 2. Dropping the direct identifiers
 DIRECT_IDENTIFIERS = ["first_name", "surname", "national_id", "phone", "address",
                       "treatment_supporter", "supporter_phone"]
 patients_deid = patients_deid.drop(columns=DIRECT_IDENTIFIERS)
@@ -977,7 +977,7 @@ print("Check passed: no direct identifier columns remain.")
 removed.to_csv(TABLES / "02_patients_identifiers_removed.csv", index=False)
 
 # ---- Cell 36 ----
-#  replace ART numbers with study IDs; keep the mapping in restricted storage
+#  replacing ART numbers with study IDs; keep the mapping in restricted storage
 
 # 1. Check the ART numbers before replacing (counts only)
 print("ART numbers present :", patients.art_number.notna().sum(), "of", len(patients))
@@ -988,17 +988,17 @@ print("Study IDs unique    :", patients.patient_id.is_unique)
 id_mapping = patients[["patient_id", "art_number", "facility"]].rename(columns={"patient_id": "study_id"})
 id_mapping.to_csv(RESTRICTED / "id_mapping_study_to_art.csv", index=False)
 
-# 3. Remove the ART number from the de-identified table
+# 3. Removing the ART number from the de-identified table
 patients_deid = patients_deid.drop(columns=["art_number"])
 
-# 4. Check
+# 4. Checking
 assert "art_number" not in patients_deid.columns
 print("\nART number removed. The study ID (patient_id) is now the only patient identifier.")
 print("Remaining columns:", list(patients_deid.columns))
 print(f"Mapping saved to restricted storage: {RESTRICTED / 'id_mapping_study_to_art.csv'}")
 
 # ---- Cell 38 ----
-# convert date of birth to an age band (at the index visit)
+# converting date of birth to an age band (at the index visit)
 
 def parse_date(s):
     """Read a date in either YYYY-MM-DD or DD/MM/YYYY format; return NaT if unreadable."""
@@ -1026,7 +1026,7 @@ def to_band(age):
 
 age_band = age_years.map(to_band)
 
-# 4. Add the band, remove the date of birth
+# 4. Adding the band, remove the date of birth
 patients_deid["age_band"] = patients_deid["patient_id"].map(age_band)
 patients_deid = patients_deid.drop(columns=["date_of_birth"])
 
@@ -1046,7 +1046,7 @@ print("Date of birth removed; every patient has an age band.")
 band_counts.to_csv(TABLES / "02_age_bands.csv")
 
 # ---- Cell 40 ----
-#  generate a random per-patient date offset
+#  generating a random per-patient date offset
 
 rng = np.random.default_rng(CONFIG["seed"])
 lo, hi = CONFIG["date_shift_days"]                  # e.g. [-365, 365]
@@ -1054,11 +1054,11 @@ lo, hi = CONFIG["date_shift_days"]                  # e.g. [-365, 365]
 offsets = pd.DataFrame({"patient_id": patients["patient_id"]})
 offsets["shift_days"] = rng.integers(lo, hi + 1, size=len(offsets))
 
-# Avoid an offset of 0 (it would leave real dates unchanged)
+# Avoiding an offset of 0 (it would leave real dates unchanged)
 zero = offsets.shift_days == 0
 offsets.loc[zero, "shift_days"] = rng.choice([-1, 1], size=zero.sum()) * rng.integers(1, hi + 1, size=zero.sum())
 
-# Save to restricted storage (the offsets could be used to undo the shift)
+# Saving to restricted storage (the offsets could be used to undo the shift)
 offsets.to_csv(RESTRICTED / "date_offsets.csv", index=False)
 SHIFT = offsets.set_index("patient_id")["shift_days"]      # lookup used in the next step
 
@@ -1077,7 +1077,7 @@ ax.set_title("Random per-patient date offsets")
 plt.show()
 
 # ---- Cell 42 ----
-# shift every date column in every table by the patient's offset
+# shifting every date column in every table by the patient's offset
 
 DATE_COLUMNS = {
     "patients":  ["art_start_date"],
@@ -1149,7 +1149,7 @@ print(f"Visit dates that changed               : {100 * changed:.1f}%")
 shift_log.to_csv(TABLES / "02_date_shift_log.csv", index=False)
 
 # ---- Cell 44 ----
-# replace clinician names in entered_by with the staff role only
+# replacing clinician names in entered_by with the staff role only
 
 TITLE_TO_ROLE = {"Sr": "nurse", "Dr": "doctor", "Mr": "other staff", "Mrs": "other staff", "Ms": "other staff"}
 
@@ -1167,7 +1167,7 @@ assert "entered_by" not in v.columns
 print("Check passed: no staff names remain in the visits table.")
 
 # ---- Cell 46 ----
-# detect phone numbers in the notes and replace them with [PHONE]
+# detecting phone numbers in the notes and replace them with [PHONE]
 
 TAGS = CONFIG.get("identifier_tags", {})
 notes_text = notes.set_index("note_id")["note_text"].fillna("")
@@ -1223,7 +1223,7 @@ leftover = sum(len(re.findall(p, t)) for t in notes_deid.note_text for p, _ in R
 print(f"Phone patterns remaining after replacement: {leftover}")
 
 # ---- Cell 48 ----
-# detect national ID and ART numbers in the notes and replace them with [ID]
+# detecting national ID and ART numbers in the notes and replace them with [ID]
 
 n_nid = detect("NATIONAL_ID", REGEX_RULES["NATIONAL_ID"])
 n_art = detect("ART_NUMBER", REGEX_RULES["ART_NUMBER"])
@@ -1243,7 +1243,7 @@ print(f"ID patterns remaining after replacement: {leftover}")
 display(pd.Series(Counter(d["type"] for d in detections), name="Detections so far").to_frame())
 
 # ---- Cell 50 ----
-#  detect names in the notes and replace them with [PATIENT], [RELATIVE] or [CLINICIAN]
+#  detecting names in the notes and replacing them with [PATIENT], [RELATIVE] or [CLINICIAN]
 # Round 2: added rule 7 (names after a 'supporter' label, tolerant of misspelled relationship words)
 
 # Remove any name detections from a previous run, so nothing is counted twice
@@ -1325,7 +1325,7 @@ remaining_full = notes_deid.note_text.str.count(re_full.pattern).sum()
 print(f"\nFull names (first + surname) remaining: {remaining_full}")
 
 # ---- Cell 52 ----
-# detect addresses in the notes and replace them with [ADDRESS]
+# detecting addresses in the notes and replacing them with [ADDRESS]
 
 # Remove address detections from any previous run (avoids double counting)
 detections[:] = [d for d in detections if d["type"] != "ADDRESS"]
@@ -1351,7 +1351,7 @@ print(f"Address patterns remaining after replacement: {leftover}")
 display(pd.Series(Counter(d["type"] for d in detections), name="Detections so far").to_frame())
 
 # ---- Cell 54 ----
-# detect school names in the notes and replace them with [SCHOOL]
+# detecting school names in the notes and replacing them with [SCHOOL]
 
 # Remove school detections from any previous run (avoids double counting)
 detections[:] = [d for d in detections if d["type"] != "SCHOOL"]
@@ -1375,7 +1375,7 @@ print(f"Other '... Primary/High' still present: {other_schools}  (should be 0; i
 display(pd.Series(Counter(d["type"] for d in detections), name="Detections so far").to_frame())
 
 # ---- Cell 56 ----
-#  shift dates written inside the notes 
+#  shifting dates written inside the notes 
 
 # Remove date detections from any previous run (avoids double counting)
 detections[:] = [d for d in detections if d["type"] != "DATE"]
@@ -1456,7 +1456,7 @@ print(f"\nClinical shorthand (x/7, x/12, x/52, x/40): before {before}, after {af
 display(pd.Series(Counter(d["type"] for d in detections), name="Total detections").to_frame())
 
 # ---- Cell 58 ----
-# compare detections with the identifier key (TP, partial, FN, FP)
+# comparing detections with the identifier key (TP, partial, FN, FP)
 
 key = identifier_key.copy()
 key["char_start"] = key["char_start"].astype(int)
@@ -1572,7 +1572,7 @@ deid_metrics.to_csv(TABLES / "02_deid_precision_recall.csv")
 print(f"Saved: {TABLES / '02_deid_precision_recall.csv'}")
 
 # ---- Cell 62 ----
-#plot de-identification performance per identifier type
+#plotting de-identification performance per identifier type
 
 plot_df = deid_metrics.drop(index="TOTAL", errors="ignore")
 plot_df = plot_df[plot_df.Planted > 0].sort_values("Recall (strict)")
@@ -1631,7 +1631,7 @@ plt.show()
 print(f"Saved: {fig_file}")
 
 # ---- Cell 64 ----
-# diagnose missed identifiers and false positives, and log this round
+# diagnosing missed identifiers and false positives, and log this round
 
 
 ROUND_CHANGE = "Round 2: added rule 7 – names after a 'supporter' label, tolerant of misspelled relationship words"
@@ -1760,7 +1760,7 @@ print("\nFINAL CHECK:", "PASSED – no identifiers found." if total_left == 0 an
 exact_results.to_csv(TABLES / "02_final_identifier_sweep.csv", index=False)
 
 # ---- Cell 68 ----
-# save the de-identified tables and the de-identification log
+# saving the de-identified tables and the de-identification log
 
 # ---- Safety gate: only save if the final sweep (step 45) passed ----
 assert total_left == 0 and not any(col_hits.values()), \
@@ -1817,6 +1817,9 @@ log_text = "\n".join(log_lines)
 (LOGS / "02_deidentification_log.txt").write_text(log_text, encoding="utf-8")
 print(log_text)
 print(f"\nSaved log: {LOGS / '02_deidentification_log.txt'}")
+
+# ---- Cell 69 ----
+pip freeze
 
 ######################################################################
 # Rumbidzai_ART_Analysis_notebook2.ipynb
@@ -1883,7 +1886,7 @@ for f in sorted(PROCESSED.glob("deid_*.csv")):
     print("  ", f.name)
 
 # ---- Cell 6 ----
-# load the de-identified tables and show the shape of each
+# loading the de-identified tables and show the shape of each
 
 patients  = pd.read_csv(PROCESSED / "deid_patients.csv", dtype=str)
 visits    = pd.read_csv(PROCESSED / "deid_visits.csv", dtype=str)
@@ -1909,16 +1912,14 @@ for name, df in datasets.items():
     print(f"{name:<12}{df.shape[0]:>8,}{df.shape[1]:>10}")
 
 # ---- Cell 8 ----
-# preview the first rows of each de-identified table 
+# previewing the first rows of each de-identified table 
 
 for name, df in datasets.items():
     print(f"\n{name} – first 5 of {len(df):,} rows")
     display(df.head())
 
 # ---- Cell 10 ----
-
-
-# -Start the cleaning log 
+# -Starting the cleaning log 
 cleaning_log = []
 def log_change(step, table, column, rule, n_changed):
     cleaning_log.append({"Step": step, "Table": table, "Column": column,
@@ -1944,7 +1945,7 @@ assert unmapped.sum() == 0, "Some sex values were not recognised – check them 
 log_change(47, "patients", "sex", "Female/female/f -> F; Male/male/m -> M", changed.sum())
 
 # ---- Cell 12 ----
-# convert date columns from text to real dates, and check they are plausible
+# converting date columns from text to real dates, and checking they are plausible
 
 DATE_COLUMNS = {
     "Patients":  ["art_start_date"],
@@ -1986,13 +1987,13 @@ print(f"Unreadable dates: {date_check.Unreadable.sum()} | Out-of-range dates: {d
 print("Data types now:", {f"{t}.{c}": str(datasets[t][c].dtype) for t, cols in DATE_COLUMNS.items() for c in cols[:1]})
 
 # ---- Cell 13 ----
-# Confirm out-of-range dates are explained by date shifting
+# Confirming out-of-range dates are explained by date shifting
 late = visits[visits.visit_date > pd.Timestamp(CONFIG["extract_window"]["end"])]
 print(f"Visits after the real window end: {len(late)} rows from {late.patient_id.nunique()} patients")
 print("All of these patients had a positive date shift – dates in 2027 are dates shifting artefact, not errors.")
 
 # ---- Cell 15 ----
-#  standardise regimen names and fill in the regimen line
+#  standardising regimen names and fill in the regimen line
 
 REGIMEN_MAP = {
     # first-line, adult
@@ -2047,7 +2048,7 @@ log_change(49, "regimens", "regimen", "Spelling variants -> standard regimen nam
 log_change(49, "regimens", "line", "Blank line filled from regimen (national guideline classification)", blank_line.sum())
 
 # ---- Cell 17 ----
-# convert viral load results to numbers and add suppression categories
+# converting viral load results to numbers and add suppression categories
 
 SUPPRESSED = CONFIG["vl_suppressed"]      # 50 copies/mL
 FAILURE = CONFIG["vl_failure"]            # 1000 copies/mL
@@ -2091,7 +2092,7 @@ log_change(50, "labs", "result (viral load)", "Below-detection codes (<50, LDL, 
 log_change(50, "labs", "result (viral load)", "Commas/units removed -> numeric copies/mL", numeric.notna().sum())
 
 # ---- Cell 20 ----
-# Sstandardise other lab results – numeric values, categories, units, plausible ranges
+# Standardising other lab results – numeric values, categories, units, plausible ranges
 
 NUMERIC_TESTS = {          # test: (expected unit, plausible min, plausible max)
     "CD4":         ("cells/uL", 0, 2500),
@@ -2153,7 +2154,7 @@ print("All tests:", labs.test.value_counts().to_dict())
 print(f"Results outside plausible range: {lab_check['Outside plausible range'].sum()} (flagged, not changed)")
 
 # ---- Cell 22 ----
-# Remove exact duplicate visit rows
+# Removing exact duplicate visit rows
 
 before = len(visits)
 exact_dups = visits.duplicated()
@@ -2182,7 +2183,7 @@ assert visits.visit_id.is_unique, "visit_id is still duplicated – some duplica
 log_change(52, "visits", "(all columns)", "Exact duplicate rows removed (double entry)", exact_dups.sum())
 
 # ---- Cell 24 ----
-#  convert weight and height to numbers and fix impossible values
+#  converting weight and height to numbers and fix impossible values
 
 clinical["weight_kg"] = pd.to_numeric(clinical["weight_kg"], errors="coerce")
 clinical["height_cm"] = pd.to_numeric(clinical["height_cm"], errors="coerce")
@@ -2224,7 +2225,7 @@ log_change(53, "clinical", "weight_kg", "Impossible weights not explained by dec
 log_change(53, "clinical", "height_cm", "Impossible heights -> blank", bad_height.sum())
 
 # ---- Cell 26 ----
-# flag and blank next-appointment dates that are before (or on) the visit date
+# flaging and blank next-appointment dates that are before (or on) the visit date
 
 bad_next = visits.next_appointment_date.notna() & (visits.next_appointment_date <= visits.visit_date)
 
@@ -2247,7 +2248,7 @@ print(f"Next appointments more than 7 months ahead: {(gap > 210).sum()} (check i
 log_change(54, "visits", "next_appointment_date", "Date on/before visit date -> flagged (next_appt_error) and blanked", bad_next.sum())
 
 # ---- Cell 28 ----
-#  give every lab test a result status and turnaround time
+#  giving every lab test a result status and turnaround time
 
 def lab_status(row):
     comment = str(row["comment"]).lower() if pd.notna(row["comment"]) else ""
@@ -2281,7 +2282,7 @@ for s in ["Rejected", "Lost / not returned", "Pending"]:
     log_change(55, "labs", "result_status", f"Missing result classified as '{s}'", (labs.result_status == s).sum())
 
 # ---- Cell 30 ----
-# Standardise allergies per visit, then one allergy status per patient
+# Standardising allergies per visit, then one allergy status per patient
 
 ALLERGY_MAP = {
     "sulfa (cotrimoxazole) - rash": ("Sulfa (cotrimoxazole)", "rash"),
@@ -2328,7 +2329,7 @@ log_change(56, "clinical", "allergies", "Split into allergy_status / allergen / 
 log_change(56, "patients", "allergy", "One allergy status per patient across all visits", (patients.allergy != "Not recorded").sum())
 
 # ---- Cell 32 ----
-# expand abbreviations in the notes (original text kept in note_text)
+# expanding abbreviations in the notes (original text kept in note_text)
 
 ABBREVIATIONS = {
     # adherence, retention and service delivery
@@ -2409,7 +2410,7 @@ pd.DataFrame(ABBREVIATIONS.items(), columns=["Abbreviation", "Expansion"]).to_cs
 log_change(57, "notes", "note_text_expanded", "Abbreviations and time notation expanded (original kept)", changed)
 
 # ---- Cell 34 ----
-# normalise spacing and punctuation in the notes.
+# normalising spacing and punctuation in the notes.
 
 import unicodedata
 
@@ -2511,7 +2512,7 @@ log_change(59, "clinical", "who_stage", "Carried forward within patient (last re
 log_change(59, "visits", "days_late", "Recalculated from cleaned visit and scheduled dates", visits.days_late.notna().sum())
 
 # ---- Cell 38 ----
-# compile and save the cleaning log
+# compiling and saving the cleaning log
 
 clean_log = pd.DataFrame(cleaning_log)
 clean_log["Values changed"] = clean_log["Values changed"].astype(int)
@@ -2586,7 +2587,7 @@ print("\nFields whose missingness changed during cleaning:")
 display(changed.round(1))
 
 # ---- Cell 42 ----
-# save the cleaned tables 
+# saving the cleaned tables 
 
 clean_tables = {
     "patients": patients,
@@ -2631,7 +2632,7 @@ if test is not None:
 print(f"\nCleaned tables saved to {PROCESSED}")
 
 # ---- Cell 44 ----
-# join visits and clinical records on visit_id 
+# joining visits and clinical records on visit_id 
 
 print(f"Visits          : {len(visits):,} rows")
 print(f"Clinical records: {len(clinical):,} rows")
@@ -2659,7 +2660,7 @@ visit_level = visit_level.drop(columns="_merge")
 display(visit_level.head(3))
 
 # ---- Cell 46 ----
-#  combine all notes for each visit, then join them to the visit-level table
+#  combining all notes for each visit, then joining them to the visit-level table
 
 ROLE_ORDER = {"clinician": 0, "doctor": 1, "counsellor": 2}
 
@@ -2696,7 +2697,7 @@ print("\nExample of a combined visit note:")
 print(visit_level.loc[visit_level.n_notes > 1, "notes_text"].iloc[0][:400])
 
 # ---- Cell 48 ----
-# join patient details to every visit 
+# joining patient details to every visit 
 
 patient_cols = ["patient_id", "sex", "age_band", "care_stage", "art_start_date",
                 "supporter_relationship", "allergy", "allergy_conflict", "outcome", "facility"]
@@ -3207,7 +3208,7 @@ print("\nExample (first 600 characters of one patient's notes):")
 print(patient_level.loc[patient_level.care_stage == "treatment failure", "all_notes"].iloc[0][:600])
 
 # ---- Cell 69 ----
-#join the reference summaries, key facts and writing style; check the split
+#joining the reference summaries, key facts and writing style; check the split
 
 summ = summaries[["patient_id", "summary_id", "summary_text", "key_facts", "writer_style", "care_stage"]].rename(
     columns={"care_stage": "summary_care_stage"})
@@ -3238,7 +3239,7 @@ display(patient_level.writer_style.value_counts().rename("Summaries").rename_axi
 print("\nREMINDER: summary_text and key_facts are TARGETS / ANSWER KEY – never model input.")
 
 # ---- Cell 71 ----
-# join the reference summaries, key facts and writing style; check the split
+# joining the reference summaries, key facts and writing style; check the split
 
 summ = summaries[["patient_id", "summary_id", "summary_text", "key_facts", "writer_style", "care_stage"]].rename(
     columns={"care_stage": "summary_care_stage"})
@@ -3269,7 +3270,7 @@ display(patient_level.writer_style.value_counts().rename("Summaries").rename_axi
 print("\nREMINDER: summary_text and key_facts are TARGETS / ANSWER KEY – never model input.")
 
 # ---- Cell 72 ----
-#  validate the patient-level table (structure, completeness and internal consistency)
+#  validating the patient-level table (structure, completeness and internal consistency)
 
 pl = patient_level
 vl_counts = visit_level.groupby("patient_id").size()
@@ -3319,7 +3320,7 @@ display(pd.DataFrame([{"Group": g, "Columns": len([c for c in cols if c in pl]),
 validation.to_csv(TABLES / "03_patient_level_validation.csv", index=False)
 
 # ---- Cell 74 ----
-# save the patient-level table (only if step 76 passed)
+# saving the patient-level table (only if step 76 passed)
 
 assert validation.Passed.all(), "Step 76 validation failed – fix before saving."
 
@@ -4026,7 +4027,7 @@ print("Sample by care stage:", sheet.care_stage.value_counts().to_dict())
 # ---- Cell 11 ----
 # Feature identification, cell 4a: create the clinician panel rating form (one sheet per panellist)
 
-N_PANELLISTS = 8                                   # CHANGE if your panel is a different size
+N_PANELLISTS = 8                                   
 
 DEFINITIONS = {
     "treatment history": "Current ART regimen, line of therapy, previous regimens and reasons for changes",
@@ -4187,8 +4188,8 @@ for name, df in panel_sheets.items():
     block.columns = ["group", "score"]
     scores[name] = pd.to_numeric(block.set_index("group")["score"], errors="coerce").reindex(GROUPS)
 
-S = pd.DataFrame(scores)                                   # rows = groups, columns = panellists
-S = S.loc[:, S.notna().any()]                              # ignore empty sheets
+S = pd.DataFrame(scores)                                   
+S = S.loc[:, S.notna().any()]                        
 assert S.notna().all().all(), "Some scores are missing – complete the ratings first"
 assert S.isin([1, 2, 3, 4]).all().all(), "Scores must be 1, 2, 3 or 4"
 N = S.shape[1]
@@ -4226,7 +4227,7 @@ cvi.to_csv(TABLES / "05_panel_cvi.csv")
 print(f"\nSaved: retained_features.json (used by the snapshot template and selector)")
 
 # ---- Cell 18 ----
-#  build each patient's snapshot from the RETAINED feature groups (golden thread)
+#  building each patient's snapshot from the RETAINED feature groups (golden thread)
 
 # ---- 1. Retained features from the clinician panel 
 rf_file = PROJECT_DIR / "retained_features.json"
@@ -4326,7 +4327,7 @@ print(snapshots.loc[patient_level.care_stage.eq("treatment failure").values, "sn
 # ---- Cell 20 ----
 # Snapshot,token lengths, and truncation vs feature-guided selection
 
-BUDGET = LIMIT - 2                                     # 2 tokens reserved for BART
+BUDGET = LIMIT - 2                                     
 ntok = lambda t: len(tokenizer(t, add_special_tokens=False)["input_ids"])
 cut = lambda t: tokenizer.decode(tokenizer(t, add_special_tokens=False)["input_ids"][:BUDGET])
 groups_in = lambda t: {g for g, rx in COMPILED.items() if rx.search(t or "")}
@@ -4336,20 +4337,20 @@ over = snapshots.tokens_full > BUDGET
 print(f"Snapshots over {LIMIT} tokens: {over.sum()} of {len(snapshots)} ({100 * over.mean():.1f}%)")
 print(f"Median {snapshots.tokens_full.median():.0f} tokens, max {snapshots.tokens_full.max()}")
 
-# ---- Strategy A0: raw notes, oldest first, cut at the limit ----
+# raw notes, oldest first
 raw_notes = patient_level.set_index("patient_id").all_notes
 snapshots["input_A0"] = snapshots.patient_id.map(raw_notes).fillna("").map(cut)
 
-# ---- Strategy A: the S1 snapshot, cut at the limit ----
+# the S1 snapshot, cut at the limit 
 snapshots["input_A"] = snapshots.snapshot_full.map(cut)
 
-# ---- Strategy B: feature-guided selection of whole visits ----
+# feature-guided selection of whole visits 
 RET_SET = set(RETAINED)
 def select(row):
     fixed = row.header + "\n" + row.structured + "\nNOTES (selected, newest first):\n"
     budget = BUDGET - ntok(fixed)
     blocks = row.note_blocks
-    # score: number of retained groups a visit mentions, plus a small bonus for recency
+    # number of retained groups a visit mentions
     scored = sorted(range(len(blocks)),
                     key=lambda i: (len(groups_in(blocks[i]) & RET_SET) + 0.5 * (len(blocks) - i) / max(1, len(blocks))),
                     reverse=True)
@@ -4392,14 +4393,14 @@ snapshots["model_input"] = snapshots["input_B"]
 compare.to_csv(TABLES / "06_input_strategy_comparison.csv")
 
 # ---- Cell 22 ----
-# Raise the target length so no reference summary is truncated (longest = 193 tokens)
+# Raising the target length so no reference summary is truncated (longest = 193 tokens)
 CONFIG["max_target_tokens"] = 256
 CONFIG["generation"]["max_new_tokens"] = 256
 (PROJECT_DIR / "config.json").write_text(json.dumps(CONFIG, indent=2), encoding="utf-8")
 print("Updated config.json: max_target_tokens = 256, generation max_new_tokens = 256")
 
 # ---- Cell 24 ----
-# pair inputs with summaries, leakage checks, save train / validation / test
+# pairing inputs with summaries, leakage checks, save train / validation / test
 
 MAX_TARGET = CONFIG["max_target_tokens"]          # 128
 
@@ -4643,7 +4644,7 @@ print(f"\nSaved: {DATA_DIR / 'baselines.parquet'} ({len(baselines)} rows: valida
 ######################################################################
 
 # ---- Cell 2 ----
-# Install the packages needed for Notebook 4 (run once, then restart the kernel)
+# Installing the packages needed for Notebook 4 
 %pip install -q datasets accelerate sentencepiece rouge-score bert-score statsmodels openpyxl tqdm
 
 # ---- Cell 4 ----
@@ -4720,7 +4721,7 @@ print(f"torch {torch.__version__} | device: {DEVICE}"
          if DEVICE == "cuda" else " – WARNING: no GPU, training will be very slow"))
 
 # Switch off the optional "hub kernels" feature for EVERY model loaded in this notebook
-# (BART, BERTScore's RoBERTa, ...). It needs a separate package and internet, and is not needed here.
+# (BART, BERTScore's RoBERTa, ...). 
 from transformers import PreTrainedModel
 if not getattr(PreTrainedModel, "_kernels_patch_applied", False):
     _original_set_use_kernels = PreTrainedModel.set_use_kernels
@@ -4820,7 +4821,7 @@ print(f"\nDevice {DEVICE} | batch size {BATCH} × accumulation {ACCUM} = effecti
 print(f"Steps per epoch: {math.ceil(len(train) / (BATCH * ACCUM))}")
 
 # ---- Cell 9 ----
-# Cell 4: hyperparameter search (learning rate; epochs by early stopping) – chosen on VALIDATION only
+# hyperparameter search (learning rate; epochs by early stopping) – chosen on VALIDATION only
 
 import dataclasses, inspect
 
@@ -4952,8 +4953,8 @@ search.to_csv(TABLES / "08_hyperparameter_search.csv", index=False)
 # ---- 2. Final model: best rate, up to 20 epochs, early stopping on validation loss ----
 print(f"\n=== Final model: learning rate {BEST_LR}, up to 20 epochs ===")
 final_model, final_hist, final_best_epoch, final_minutes = train_model(
-    tokenized["train"], tokenized["validation"], BEST_LR, "final_bart_gold", max_epochs=20, keep=True)
-FINAL_DIR = MODELS / "final_bart_gold" / "best"
+    tokenized["train"], tokenized["validation"], BEST_LR, "final_bart_fine", max_epochs=20, keep=True)
+FINAL_DIR = MODELS / "final_bart_fine" / "best"
 print(f"Best epoch {final_best_epoch:.0f} | best validation loss {final_hist.eval_loss.min():.4f} | {final_minutes:.1f} min")
 print(f"Saved to {FINAL_DIR}")
 final_hist.to_csv(LOGS / "08_final_training_log.csv", index=False)
@@ -4981,13 +4982,13 @@ print("\nGenerating validation and test summaries (beam search)...")
 predictions = []
 for split_name, df in [("validation", val), ("test", test)]:
     preds = generate(final_model, df.input.tolist(), num_beams=GEN["num_beams"])
-    predictions.append(pd.DataFrame({"patient_id": df.patient_id, "split": split_name, "bart_gold": preds}))
+    predictions.append(pd.DataFrame({"patient_id": df.patient_id, "split": split_name, "bart_fine": preds}))
 predictions = pd.concat(predictions, ignore_index=True)
-predictions.to_parquet(DATA_DIR / "predictions_bart_gold.parquet", index=False)
+predictions.to_parquet(DATA_DIR / "predictions_bart_fine.parquet", index=False)
 
-print(f"Validation ROUGE-L (beam search): {rouge_l(predictions[predictions.split == 'validation'].bart_gold.tolist(), val.target.tolist()):.4f}")
+print(f"Validation ROUGE-L (beam search): {rouge_l(predictions[predictions.split == 'validation'].bart_fine.tolist(), val.target.tolist()):.4f}")
 print("Test summaries generated and saved – they are scored only in the evaluation cell.")
-print("\nExample (validation):\nREFERENCE:", val.target.iloc[0], "\nBART     :", predictions.bart_gold.iloc[0])
+print("\nExample (validation):\nREFERENCE:", val.target.iloc[0], "\nBART     :", predictions.bart_fine.iloc[0])
 
 # ---- Cell 12 ----
 # learning curve – train on 25% and 50% of the training patients (100% = final model)
@@ -5005,7 +5006,7 @@ for frac in [0.25, 0.50]:
                   "Validation ROUGE-L": round(rouge_l(preds, val.target.tolist()), 4), "Minutes": round(mins, 1)})
     del model; free_gpu()
 
-full_val = predictions[predictions.split == "validation"].bart_gold.tolist()
+full_val = predictions[predictions.split == "validation"].bart_fine.tolist()
 curve.append({"Training patients": len(train), "Share": "100%", "Best epoch": final_best_epoch,
               "Validation loss": round(final_hist.eval_loss.min(), 4),
               "Validation ROUGE-L": round(rouge_l(full_val, val.target.tolist()), 4), "Minutes": round(final_minutes, 1)})
@@ -5033,12 +5034,12 @@ rng = np.random.default_rng(SEED)
 B = CONFIG["bootstrap_samples"]                       # 1000
 
 # ---- 1. Align references and the three systems on the same 75 test patients ----
-preds = pd.read_parquet(DATA_DIR / "predictions_bart_gold.parquet")
+preds = pd.read_parquet(DATA_DIR / "predictions_bart_fine.parquet")
 base = pd.read_parquet(DATA_DIR / "baselines.parquet")
 ev = (test[["patient_id", "care_stage", "target"]]
-      .merge(preds[preds.split == "test"][["patient_id", "bart_gold"]], on="patient_id")
+      .merge(preds[preds.split == "test"][["patient_id", "bart_fine"]], on="patient_id")
       .merge(base[base.split == "test"][["patient_id", "template", "textrank"]], on="patient_id"))
-SYSTEMS = {"BART (gold-trained)": "bart_gold", "Template baseline": "template", "TextRank baseline": "textrank"}
+SYSTEMS = {"BART (fine-trained)": "bart_fine", "Template baseline": "template", "TextRank baseline": "textrank"}
 assert len(ev) == len(test) == 75, f"Expected 75 test patients, found {len(ev)}"
 
 # ---- 2. Per-summary scores ----
@@ -5072,9 +5073,9 @@ display(auto.pivot(index="System", columns="Metric", values="95% CI").loc[list(S
 pairs = []
 for base_name in ["Template baseline", "TextRank baseline"]:
     for m in ["ROUGE-L", "BERTScore F1"]:
-        d = scores["BART (gold-trained)"][m] - scores[base_name][m]
+        d = scores["BART (fine-trained)"][m] - scores[base_name][m]
         lo, hi = boot_ci(d)
-        p = wilcoxon(scores["BART (gold-trained)"][m], scores[base_name][m]).pvalue
+        p = wilcoxon(scores["BART (fine-trained)"][m], scores[base_name][m]).pvalue
         pairs.append({"Comparison": f"BART − {base_name}", "Metric": m, "Mean difference": round(d.mean(), 3),
                       "95% CI": f"{lo:.3f} to {hi:.3f}", "CI above zero": lo > 0, "Wilcoxon p": p})
 pairs = pd.DataFrame(pairs)
@@ -5138,7 +5139,7 @@ def copy_stats(texts):
             [overlap(b, inputs[p]) for b, p in zip(texts, ev.patient_id)]),
     }
 
-copy = pd.DataFrame({"BART (gold-trained)": copy_stats(ev.bart_gold),
+copy = pd.DataFrame({"BART (fine-trained)": copy_stats(ev.bart_fine),
                      "Reference summaries (comparison)": copy_stats(ev.target)}).round(1)
 display(copy)
 print("If BART's 12-gram overlap with training summaries is similar to the references', "
@@ -5215,7 +5216,7 @@ def audit(text, p):
         or (f["pregnancy"] and not preg) or (preg and not f["pregnancy"]) or (r["tb_true"] and not f["tb_rx"]))
     return r
 
-AUDITED = {"Reference summary (tool check)": "target", "BART (gold-trained)": "bart_gold", "Template baseline": "template"}
+AUDITED = {"Reference summary (tool check)": "target", "BART (fine-trained)": "bart_fine", "Template baseline": "template"}
 audit_rows = []
 for name, col in AUDITED.items():
     for pid, text in zip(ev.patient_id, ev[col]):
@@ -5249,8 +5250,8 @@ summary = pd.DataFrame({name: {
 display(summary)
 
 # ---- Criterion B (automatic part) ----
-b = summary["BART (gold-trained)"]
-serious_reg_vl = int(aud[(aud.System == "BART (gold-trained)") &
+b = summary["BART (fine-trained)"]
+serious_reg_vl = int(aud[(aud.System == "BART (fine-trained)") &
                          ((aud.regimen_correct == False) | (aud.vl_category_correct == False))].shape[0])
 B_auto = (b["Regimen accuracy (%)"] >= 95) and (b["VL value accuracy (%)"] >= 95) and serious_reg_vl == 0
 print(f"\nBART: regimen accuracy {b['Regimen accuracy (%)']}%, VL value accuracy {b['VL value accuracy (%)']}%, "
@@ -5270,7 +5271,7 @@ for pid in bad.index:
     print("  summary:", ev.set_index("patient_id").loc[pid, "target"])
 
 # ---- 4. BART's pregnancy and TB errors, patient by patient ----
-bart = aud[aud.System == "BART (gold-trained)"].set_index("patient_id")
+bart = aud[aud.System == "BART (fine-trained)"].set_index("patient_id")
 cases = bart[(bart.pregnancy_mentioned != bart.pregnancy_true) | (bart.tb_mentioned != bart.tb_true)]
 print(f"\n\nBART pregnancy/TB disagreements with the record: {len(cases)}")
 for pid, r in cases.iterrows():
@@ -5281,7 +5282,7 @@ for pid, r in cases.iterrows():
     if r.tb_mentioned and not r.tb_true: kind.append("TB treatment stated but not in record")
     print(f"\n{pid}: {', '.join(kind)}" + ("   (same case as the reference definition difference)" if pid in bad.index else ""))
     print("  REFERENCE:", ev.set_index("patient_id").loc[pid, "target"])
-    print("  BART     :", ev.set_index("patient_id").loc[pid, "bart_gold"])
+    print("  BART     :", ev.set_index("patient_id").loc[pid, "bart_fine"])
 
 # ---- Save ----
 copy.to_csv(TABLES / "10_copy_rate.csv")
@@ -5295,8 +5296,8 @@ json.dump({"criterion_B_automatic": bool(B_auto), "serious_regimen_or_vl_errors"
 
 # ---- Per-summary scores from E1 ----
 per = pd.read_csv(TABLES / "09_per_summary_scores.csv", index_col=[0, 1])
-bart_s = per.loc["BART (gold-trained)"].set_index("patient_id")
-bart_a = aud[aud.System == "BART (gold-trained)"].set_index("patient_id")
+bart_s = per.loc["BART (fine-trained)"].set_index("patient_id")
+bart_a = aud[aud.System == "BART (fine-trained)"].set_index("patient_id")
 
 # ---- Final serious-error list after manual review of the audit cases (see notes) ----
 SERIOUS = {
@@ -5345,14 +5346,14 @@ plt.tight_layout(); plt.savefig(FIGURES / "fig4_16_subgroups.png"); plt.show()
 evx = ev.set_index("patient_id")
 best = bart_s["ROUGE-L"].idxmax()
 typical = (bart_s["ROUGE-L"] - bart_s["ROUGE-L"].median()).abs().idxmin()
-lines = ["ERROR ANALYSIS – BART (gold-trained), test set (ART cohort, de-identified data)", ""]
+lines = ["ERROR ANALYSIS – BART (fine-trained), test set (ART cohort, de-identified data)", ""]
 def block(pid, title):
     p = pl.loc[pid]
     return [f"=== {title} – {pid} ({p.care_stage}, {p.age_band} {p.sex}) | ROUGE-L {bart_s.loc[pid, 'ROUGE-L']:.3f} ===",
             f"Record: regimen {p.current_regimen} ({p.current_line}); latest VL "
             f"{'none' if pd.isna(p.latest_vl_copies) else int(p.latest_vl_copies)}; pregnant {p.pregnant_at_index}; "
             f"breastfeeding {p.breastfeeding_at_index}; on TB Rx {p.on_tb_treatment_at_index}; VL pending {p.vl_pending_at_index}",
-            "REFERENCE: " + evx.loc[pid, "target"], "BART     : " + evx.loc[pid, "bart_gold"], ""]
+            "REFERENCE: " + evx.loc[pid, "target"], "BART     : " + evx.loc[pid, "bart_fine"], ""]
 lines += block(best, "BEST SUMMARY") + block(typical, "TYPICAL SUMMARY")
 for pid, why in SERIOUS.items():
     lines += block(pid, f"SERIOUS ERROR: {why}")
@@ -5383,7 +5384,7 @@ for stage in STAGE_ORDER:
     picked += list(rng.choice(ids, size=N_PATIENTS // 4, replace=False))
 
 # ---- 2. Four summaries per patient, each with a blind code ----
-SOURCES = {"BART": "bart_gold", "Template": "template", "TextRank": "textrank", "Reference": "target"}
+SOURCES = {"BART": "bart_fine", "Template": "template", "TextRank": "textrank", "Reference": "target"}
 items = []
 for pid in picked:
     row = ev.set_index("patient_id").loc[pid]
@@ -5576,8 +5577,8 @@ for pid in sorted(bart_serious.patient_id.unique()):
           f"{'none' if pd.isna(p.latest_vl_copies) else int(p.latest_vl_copies)}, pregnant {p.pregnant_at_index}, "
           f"breastfeeding {p.breastfeeding_at_index}, on TB Rx {p.on_tb_treatment_at_index}, VL pending {p.vl_pending_at_index}")
     print("REFERENCE:", ev.set_index("patient_id").loc[pid, "target"])
-    print("BART     :", ev.set_index("patient_id").loc[pid, "bart_gold"])
-    print("Audit flags for BART:", aud[(aud.System == "BART (gold-trained)") & (aud.patient_id == pid)]
+    print("BART     :", ev.set_index("patient_id").loc[pid, "bart_fine"])
+    print("Audit flags for BART:", aud[(aud.System == "BART (fine-trained)") & (aud.patient_id == pid)]
           [["regimen_correct", "vl_value_correct", "vl_category_correct", "pregnancy_true", "pregnancy_mentioned",
             "tb_true", "tb_mentioned", "pending_true", "pending_mentioned"]].to_dict("records"))
 
@@ -5630,11 +5631,11 @@ rat_s = pd.read_csv(TABLES / "11_ratings_unblinded.csv", keep_default_na=False, 
 SCALES = ["Correctness (1-5)", "Completeness (1-5)", "Conciseness (1-5)"]
 HARM = "Harm (None/Minor/Moderate/Serious)"
 
-bart = per.loc["BART (gold-trained)"].set_index("patient_id")
+bart = per.loc["BART (fine-trained)"].set_index("patient_id")
 excluded_test = sorted(set(bart.index) & IMPLAUSIBLE)
 keep_ids = bart.index.difference(list(IMPLAUSIBLE))
 
-b_all = aud_s[aud_s.System == "BART (gold-trained)"]
+b_all = aud_s[aud_s.System == "BART (fine-trained)"]
 b_keep = b_all[b_all.patient_id.isin(keep_ids)]
 vl_acc = lambda d: 100 * d.vl_value_correct.dropna().astype(str).str.lower().eq("true").mean()
 
@@ -5740,7 +5741,7 @@ pd.DataFrame(key_rows).to_csv(PROJECT_DIR / "study_keys" / "12_comprehension_ans
 
 # ---- 4. One workbook per clinician: a sheet per case (summary if assisted, record, 8 questions) ----
 records = test.set_index("patient_id").input
-summ = ev.set_index("patient_id").bart_gold
+summ = ev.set_index("patient_id").bart_fine
 SECT = ("PATIENT:", "TREATMENT:", "VIROLOGICAL:", "CLINICAL:", "CO-INFECTION", "ADHERENCE:", "MENTAL HEALTH:",
         "SOCIAL:", "PREGNANCY:", "PENDING:", "NOTES")
 for clin, a in alloc.groupby("clinician"):
@@ -5853,3 +5854,8 @@ for nb_path in sorted(ROOT.rglob("*.ipynb")):
             lines.append(f"\n# ---- Cell {i} ----\n{cell.source}")
 (OUT / "appendix_code_listings.txt").write_text("\n".join(lines), encoding="utf-8")
 print("Saved appendix_code_listings.txt")
+
+# ---- Cell 35 ----
+timing = [p for p in ROOT.rglob("*timing*") if p.is_file()]
+for p in timing:
+    print(p)
