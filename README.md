@@ -90,16 +90,29 @@ Tested on 75 synthetic patients:
 
 **Bottom line:** the model is promising but **not safe for use in a clinic yet**. It must first be trained and tested on real, de-identified records, with proper approvals.
 
-## What is not in this repository
+## What is in this repository, and what is not
 
-These are kept out on purpose:
+Because every record is synthetic, the files needed to check the study are included:
 
-- the identifier key used to score de-identification (`data/restricted/`)
+- the identifier key used to score de-identification (`art_data/art_identifier_key.csv`)
 - the blinding keys for the rating task (`study_keys/`)
-- the nurses' completed rating sheets
-- the trained model files, which are too large for GitHub
+- the nurses' completed rating sheets (`tables/clinician_study/`)
+
+These files were kept private during the study and were released afterwards. The roles and years of experience of the panellists, the raters and the reviewer have been removed. With real patient records none of these files would be published.
+
+The trained model files are not included because they are too large for GitHub. Notebook 4 rebuilds them (about 12 minutes for the final model on a 4 GB GPU) and saves them to `models/final_bart_gold/best`.
+
+## Which run these results come from
+
+All results are from the run first tagged `v1.0` (commit a840f28, 20 December 2026). This is the run reported in the dissertation and the one whose summaries the two nurses rated. Notebook 4 was later re-run with the same seed and gave a test ROUGE-L of 0.781 instead of 0.796, because training on a GPU is not bit-for-bit deterministic. That re-run is not part of this release.
 
 ## How to cite
+
+Code and data (this release):
+
+> Magaya, E. R. (2026). *Rumbidzai_ART_Analysis: Code and synthetic data for BART-based summarisation of HIV clinical reports* (Version 1.2.0) [Computer software and dataset]. Zenodo. https://doi.org/10.5281/zenodo.[new record number]
+
+Dissertation:
 
 > Magaya, E. R. (2026). *Developing a BART-based transformer model for automated summarisation of HIV clinical reports at Chitungwiza City Health facilities* [Master's dissertation, Chinhoyi University of Technology].
 
