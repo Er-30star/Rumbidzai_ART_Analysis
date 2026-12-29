@@ -4,8 +4,7 @@ This is the code for my MSc dissertation in Big Data Analytics at Chinhoyi Unive
 
 **Title:** Developing a BART-Based Transformer Model for Automated Summarisation of HIV Clinical Reports at Chitungwiza City Health Facilities
 
-**Author:** Esther Rumbidzai Magaya (C24161736R)
-**Supervisor:** Dr S. Chinofunga
+**Author:** Esther Rumbidzai Magaya 
 
 ---
 
