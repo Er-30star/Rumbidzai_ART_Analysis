@@ -1,45 +1,58 @@
-ERROR ANALYSIS – BART (fine-trained), test set (ART cohort, de-identified data)
+ERROR ANALYSIS – BART (gold-trained), test set (ART cohort, de-identified data)
 
-=== BEST SUMMARY – P0190 (initiation, 25-49 F) | ROUGE-L 1.000 ===
-Record: regimen TDF/3TC/DTG (1st); latest VL 0; pregnant False; breastfeeding False; on TB Rx False; VL pending False
-REFERENCE: Woman aged 25-49, on ART for 1 year (WHO stage 1), recently initiated. Current regimen TDF/3TC/DTG (first-line). Latest viral load suppressed (<50 copies/mL), 12 months earlier. Baseline CD4 351 cells/uL. TPT completed.
-BART     : Woman aged 25-49, on ART for 1 year (WHO stage 1), recently initiated. Current regimen TDF/3TC/DTG (first-line). Latest viral load suppressed (<50 copies/mL), 12 months earlier. Baseline CD4 351 cells/uL. TPT completed.
+=== BEST SUMMARY – P0389 (regimen switch, 25-49 M) | ROUGE-L 1.000 ===
+Record: regimen TDF/3TC/DTG (1st); latest VL 0; pregnant False; breastfeeding False; on TB Rx False; VL pending True
+REFERENCE: Man aged 25-49, on ART for 9 years (WHO stage 2), with a recent regimen change. Current regimen TDF/3TC/DTG (first-line), changed from TDF/3TC/EFV 4 months earlier (optimisation to DTG-based regimen). Latest viral load suppressed (<50 copies/mL), 16 months earlier. Food insecurity. Outstanding: viral load result pending.
+BART     : Man aged 25-49, on ART for 9 years (WHO stage 2), with a recent regimen change. Current regimen TDF/3TC/DTG (first-line), changed from TDF-3TC-EFV 4 months earlier (optimisation to DTG-based regimen). Latest viral load suppressed (<50 copies/mL), 16 months earlier. Food insecurity. Outstanding: viral load result pending.
 
-=== TYPICAL SUMMARY – P0477 (treatment failure, 15-24 F) | ROUGE-L 0.783 ===
-Record: regimen TDF/3TC/DTG (1st); latest VL 3321; pregnant False; breastfeeding True; on TB Rx False; VL pending True
-REFERENCE: Woman aged 15-24, on ART for 4 years (WHO stage 4), with treatment failure. Current regimen TDF/3TC/DTG (first-line). Latest viral load 3,321 copies/mL, 9 months earlier; previous suppressed (<50 copies/mL). Postnatal and breastfeeding (vaginal delivery), infant DNA PCR pending. 3 EAC sessions completed; barriers: not disclosed to partner so hides pills and skips evening dose; late for 2 appointments in the past year. Has not disclosed status to partner/family; reports stigma concerns. Next steps: viral load result pending.
-BART     : Woman aged 15-24, on ART for 4 years (WHO stage 4), with treatment failure. Current regimen TDF/3TC/DTG (first-line). Latest viral load 3,721 copies/mL, 9 months earlier; previous suppressed (<50 copies/kg). 3 EAC sessions completed; barriers: not disclosed to partner so hides pills and skips evening dose; late for 2 appointments in the past year. Postnatal and breastfeeding (caesarean delivery), infant DNA PCR pending. Outstanding: viral load result pending.
+=== TYPICAL SUMMARY – P0200 (initiation, 25-49 F) | ROUGE-L 0.800 ===
+Record: regimen TDF/3TC/DTG (1st); latest VL 1389; pregnant False; breastfeeding True; on TB Rx False; VL pending False
+REFERENCE: Patient: 25-49 female, on ART for 1 year, WHO stage 3.
+Regimen: TDF/3TC/DTG (first-line).
+VL: 1,389 copies/mL, 9 months earlier; previous suppressed (<50 copies/mL).
+Baseline CD4 257 cells/uL.
+TB/prophylaxis: TPT completed; on cotrimoxazole.
+Pregnancy: postnatal and breastfeeding (vaginal delivery), infant DNA PCR pending.
+Psychosocial: has not disclosed status to partner/family.
+Pending: enhanced adherence counselling and repeat viral load.
+BART     : Patient: 25-49 female, on ART for 1 year, WHO stage 3.
+Regimen: TDF/3TC/DTG (first-line).
+VL: 1,707 copies/mL, 9 months earlier; previous suppressed (<50 cells/uL).
 
-=== SERIOUS ERROR: Missed current pregnancy (35 weeks) – P0271 (regimen switch, 25-49 F) | ROUGE-L 0.906 ===
+TB/prophylaxis: TPT completed; on cotrimoxazole.
+
+Pregnancy: postnatal and breastfeeding (vaginal delivery), infant DNA PCR pending.
+
+=== SERIOUS ERROR: Missed current pregnancy (35 weeks) – P0271 (regimen switch, 25-49 F) | ROUGE-L 0.898 ===
 Record: regimen TDF/3TC/DTG (1st); latest VL 0; pregnant True; breastfeeding False; on TB Rx False; VL pending True
 REFERENCE: Woman aged 25-49, on ART for 11 years (WHO stage 1), with a recent regimen change. Current regimen TDF/3TC/DTG (first-line), changed from TDF/3TC/EFV 5 months earlier (optimisation to DTG-based regimen). Latest viral load suppressed (<50 copies/mL), 4 months earlier. Food insecurity. Currently pregnant (35 weeks). Next steps: viral load result pending.
-BART     : Woman aged 25-49, on ART for 11 years (WHO stage 1), with a recent regimen change. Current regimen TDF/3TC/DTG (first-line), changed from TDF-3TC-EFV 5 months earlier (optimisation to DTG-based regimen). Latest viral load suppressed (<50 copies/mL), 4 months earlier; previous 190 copies/ mL. Food insecurity. Outstanding: viral load result pending.
+BART     : Woman aged 25-49, on ART for 11 years (WHO stage 1), with a recent regimen change. Current regimen TDF/3TC/DTG (first-line), changed from TDF-3TC-EFV 5 months earlier (optimisation to DTG-based regimen). Latest viral load suppressed (<50 copies/mL), 4 months earlier; previous 190,049 copies/ mL. Food insecurity. Outstanding: viral load result pending.
 
-=== SERIOUS ERROR: Missed breastfeeding – P0157 (stable follow-up, 25-49 F) | ROUGE-L 0.602 ===
+=== SERIOUS ERROR: Missed breastfeeding – P0157 (stable follow-up, 25-49 F) | ROUGE-L 0.703 ===
 Record: regimen TDF/3TC/DTG (1st); latest VL 0; pregnant False; breastfeeding True; on TB Rx False; VL pending False
 REFERENCE: Patient: 25-49 female, on ART for 6 years, WHO stage 1.
 Regimen: TDF/3TC/DTG (first-line).
 VL: suppressed (<50 copies/mL), 8 months earlier.
 Pregnancy: breastfeeding.
 Adherence: attends on time.
-BART     : Woman aged 25-49, on ART for 6 years (WHO stage 1), in stable follow-up. Current regimen TDF/3TC/DTG (first-line). Latest viral load suppressed (<50 copies/mL), 8 months earlier. 1 treatment interruption (>28 days late) in the past year. Postnatal and breastfeeding (caesarean delivery), infant on prophylaxis.
+BART     : Woman aged 25-49, on ART for 6 years (WHO stage 1), in stable follow-up. Current regimen TDF/3TC/DTG (first-line). Latest viral load suppressed (<50 copies/mL), 8 months earlier. Attends on time; in CARG with 2-month refills.
 
-=== SERIOUS ERROR: Missed breastfeeding / infant follow-up – P0346 (stable follow-up, 25-49 F) | ROUGE-L 0.729 ===
+=== SERIOUS ERROR: Missed breastfeeding / infant follow-up – P0346 (stable follow-up, 25-49 F) | ROUGE-L 0.786 ===
 Record: regimen TDF/3TC/DTG (1st); latest VL 0; pregnant False; breastfeeding True; on TB Rx False; VL pending False
 REFERENCE: Woman aged 25-49, on ART for 16 years, in stable follow-up. Current regimen TDF/3TC/DTG (first-line). Latest viral load suppressed (<50 copies/mL), 10 months earlier. Postnatal and breastfeeding (vaginal delivery), infant DNA PCR pending. Attends on time.
-BART     : Woman aged 25-49, on ART for 15 years (WHO stage 1), in stable follow-up. Current regimen TDF/3TC/DTG (first-line); previously on AZT/3tc/NVP, TDF-3TC-EFV. Latest viral load suppressed (<50 copies/mL), 10 months earlier. DNA PCR pending. Attends on time; in Fast track with 3-month refills.
+BART     : Woman aged 25-49, on ART for 16 years (WHO stage 1), in stable follow-up. Current regimen TDF/3TC/DTG (first-line). Latest viral load suppressed (<50 copies/mL), 10 months earlier. Attends on time; in CARG with 3-month refills.
 
-=== SERIOUS ERROR: Missed current TB treatment (RHZE); garbled line phrase – P0103 (regimen switch, 25-49 F) | ROUGE-L 0.797 ===
+=== SERIOUS ERROR: Missed current TB treatment (RHZE); garbled line phrase – P0103 (regimen switch, 25-49 F) | ROUGE-L 0.761 ===
 Record: regimen TDF/3TC/DTG + DTG 50mg (1st); latest VL 0; pregnant False; breastfeeding False; on TB Rx True; VL pending True
 REFERENCE: Woman aged 25-49, on ART for 7 years (WHO stage 2), with a recent regimen change. Current regimen TDF/3TC/DTG + DTG 50mg (first-line), changed from TDF/3TC/DTG 5 months earlier (tB co-treatment (rifampicin): DTG twice daily), with DTG twice daily while on rifampicin. Latest viral load suppressed (<50 copies/mL), 21 months earlier. Currently on TB treatment (RHZE); on cotrimoxazole. 1 treatment interruption (>28 days late) in the past year. Next steps: viral load result pending.
-BART     : Woman aged 25-49, on ART for 7 years (WHO stage 2), with a recent regimen change. Current regimen TDF/3TC/DTG + DTG 50mg (first-line), changed from TDF 3TC/EFV 5 months earlier (tB co-treatment (rifampicin): DTG twice daily), with DTG second-line. Latest viral load suppressed (<50 copies/mL), 20 months earlier. 1 treatment interruption (>28 days late) in the past year. Currently on TB treatment (RHZE); on cotrimoxazole.
+BART     : Woman aged 25-49, on ART for 7 years (WHO stage 2), with a recent regimen change. Current regimen TDF/3TC/DTG + DTG 50mg (first-line), changed from TDF-3TC-DTG 5 months earlier (tB co-treatment (rifampicin): DTG twice daily), with DTG second-line. Latest viral load suppressed (<50 copies/mL), 20 months earlier. 1 treatment interruption (>28 days late) in the past year. Depression screened positive, referred to Friendship Bench; has not disclosed status to partner/family; reports stigma concerns.
 
-=== SERIOUS ERROR: Completed TB treatment stated as current – P0341 (treatment failure, 15-24 M) | ROUGE-L 0.589 ===
+=== SERIOUS ERROR: Completed TB treatment stated as current – P0341 (treatment failure, 15-24 M) | ROUGE-L 0.613 ===
 Record: regimen ABC/3TC/DTG (1st); latest VL 369; pregnant False; breastfeeding False; on TB Rx False; VL pending False
 REFERENCE: Man aged 15-24, on ART for 13 years (WHO stage 1), with treatment failure. Current regimen ABC/3TC/DTG (first-line); previously on AZT/3TC/NVP. Latest viral load 369 copies/mL (low-level viraemia), 11 months earlier; previous 153,364 copies/mL. Low mood noted; has not disclosed status to partner/family; reports stigma concerns; in adolescent support group. 3 EAC sessions completed; barriers: side effects (nausea) in first weeks; 1 treatment interruption (>28 days late) in the past year. Allergy: Sulfa (cotrimoxazole) - rash. Completed TB treatment during the period; no cotrimoxazole due to sulfa allergy. Next steps: switch delayed by ATV/r stock-out; viral load due; repeat viral load overdue.
-BART     : Man aged 15-24, on ART for 13 years (WHO stage 1), with treatment failure. Current regimen ABC/3TC/DTG (first-line). Latest viral load 369 copies/mL (low-level viraemia), 11 months earlier; previous 157,964 copies/ mL. Currently on TB treatment (RHZE); no cotrimoxazole due to sulfa allergy. 3 EAC sessions completed; barriers: no food at home some days; late for 2 appointments in the past year. Low mood noted; food insecurity. Next steps: switch delayed by ATV/r stock-out.
+BART     : Man aged 15-24, on ART for 13 years (WHO stage 1), with treatment failure. Current regimen ABC/3TC/DTG (first-line). Latest viral load 369 copies/mL (low-level viraemia), 11 months earlier; previous 156,964 copies/L. Currently on TB treatment (RHZE); no cotrimoxazole due to sulfa allergy. 3 EAC sessions completed; barriers: no food at home some days; 1 treatment interruption (>28 days late) in the past year. Low mood noted; food insecurity. Next steps: switch delayed by ATV/r stock-out.
 
-=== VL NUMBER ERROR: stated 28465 vs record 284543 – P0029 (treatment failure, 50+ F) | ROUGE-L 0.709 ===
+=== VL NUMBER ERROR: stated 28423 vs record 284543 – P0029 (treatment failure, 50+ F) | ROUGE-L 0.750 ===
 Record: regimen AZT/3TC/ATV/r (2nd); latest VL 284543; pregnant False; breastfeeding False; on TB Rx False; VL pending False
 REFERENCE: Patient: 50+ female, on ART for 19 years, WHO stage 2.
 Regimen: AZT/3TC/ATV/r (second-line); previously on d4T/3TC/NVP, TDF/3TC/EFV, TDF/3TC/DTG.
@@ -49,25 +62,31 @@ Psychosocial: reports stigma concerns; food insecurity.
 Pending: drug-resistance test and review for third-line ART.
 BART     : Patient: 50+ female, on ART for 19 years, WHO stage 2.
 Regimen: AZT/3TC/ATV/r (second-line).
-VL: 28,465 copies/mL, 4 months earlier; previous 22,780 copies/ mL. Treatment failure confirmed after enhanced adherence counselling.Adherence: 3 EAC sessions completed; barriers: works away from home; late for 2 appointments in the past year.�Psychosocial: food insecurity.¯¯¯¯Pending: drug-resistance test result outstanding; viral load due 3 months after regimen change.
+VL: 28,423 copies/mL, 4 months earlier; previous 22,00 copies/ mL. Treatment failure confirmed after enhanced adherence counselling.Adherence: 3 EAC sessions completed; barriers: works away from home; 1 treatment interruption (>28 days late) in the past year.Psychosocial: has now disclosed to partner; reports stigma concerns; food insecurity; caregiver reports medicine refusal; disclosure complete.
 
-=== VL NUMBER ERROR: stated 14958 vs record 140958 – P0038 (treatment failure, 5-14 F) | ROUGE-L 0.635 ===
+=== VL NUMBER ERROR: stated 1318 vs record 140958 – P0038 (treatment failure, 5-14 F) | ROUGE-L 0.549 ===
 Record: regimen ABC/3TC/DTG (1st); latest VL 140958; pregnant False; breastfeeding False; on TB Rx False; VL pending False
 REFERENCE: Girl aged 5-14 years, on ART for 8 years, with treatment failure. Current regimen ABC/3TC/DTG (first-line); previously on ABC/3TC/LPV/r. Latest viral load 140,958 copies/mL, 4 months earlier; previous 1,318 copies/mL. Food insecurity; disclosure complete. 3 EAC sessions completed; barriers: relies on church prayers, stopped pills for a month; 1 treatment interruption (>28 days late) in the past year. Next steps: switch delayed by ATV/r stock-out.
-BART     : Girl aged 5-14 years, cared for by grandmother, on ART for 8 years (WHO stage 2), with treatment failure. Current regimen ABC/3TC/DTG (first-line). Latest viral load 14,958 copies/mL, 4 months earlier; previous 131,413 copies /mL. Treatment failure confirmed after enhanced adherence counselling. TPT completed. 3 EAC sessions completed; barriers: no oral thrush, chest clear. Next steps: switch delayed by ATV/r stock-out.
+BART     : Patient: Girl aged 5-14 years, cared for by grandmother, on ART for 8 years, WHO stage 2.
+Regimen: ABC/3TC/DTG (first-line).
+VL: 1,318 copies/mL, 4 months earlier; previous 1,413 copies/ mL. Treatment failure confirmed after enhanced adherence counselling.
 
-=== VL NUMBER ERROR: stated 38096 vs record 380096 – P0082 (treatment failure, 25-49 F) | ROUGE-L 0.598 ===
-Record: regimen TDF/3TC/DTG (1st); latest VL 380096; pregnant False; breastfeeding False; on TB Rx False; VL pending False
-REFERENCE: Woman aged 25-49, on ART for 12 years (WHO stage 1), with treatment failure. Current regimen TDF/3TC/DTG (first-line). Latest viral load 380,096 copies/mL, 5 months earlier; previous 5,878 copies/mL. Treatment failure confirmed after enhanced adherence counselling. Depression screened positive, referred to Friendship Bench; alcohol use affecting adherence; reports stigma concerns. 3 EAC sessions completed; barriers: not disclosed to partner so hides pills and skips evening dose; late for 2 appointments in the past year. Hypertension. Next steps: switch to second-line ART; switch delayed by ATV/r stock-out.
-BART     : Patient: 25-49 female, on ART for 12 years, WHO stage 1.
+Adherence: 3 EAC sessions completed; barriers: works away from home; 2 treatment interruptions (>28 days late) in the past year.
+
+=== VL NUMBER ERROR: stated 11599 vs record 1159 – P0070 (treatment failure, 25-49 M) | ROUGE-L 0.727 ===
+Record: regimen TDF/3TC/DTG (1st); latest VL 1159; pregnant False; breastfeeding False; on TB Rx False; VL pending False
+REFERENCE: Patient: 25-49 male, on ART for 11 years, WHO stage 1.
 Regimen: TDF/3TC/DTG (first-line).
-VL: 38,096 copies/mL, 5 months earlier; previous suppressed (<50 copies /mL). Treatment failure confirmed after enhanced adherence counselling.Adherence: 3 EAC sessions completed; barriers: not disclosed to partner so hides pills and skips evening dose; 1 treatment interruption (>28 days late) in the past year.
+VL: 1,159 copies/mL, 5 months earlier; previous 27,305 copies/mL.
+Adherence: 3 EAC sessions completed; barriers: stays with relatives who do not know status; 1 treatment interruption (>28 days late) in the past year.
+Pending: drug-resistance test result outstanding.
+BART     : Patient: 25-49 male, on ART for 11 years, WHO stage 1.
+Regimen: TDF/3TC/DTG (first-line).
+VL: 115,99 copies/mL, 5 months earlier; previous 27,305 copy/mL. Treatment failure confirmed after enhanced adherence counselling.
 
-Psychosocial: depression screened positive, referred to Friendship Bench; alcohol use affecting adherence; has not disclosed status to partner/family; reports stigma concerns.
+Adherence: 3 EAC sessions completed; barriers: stays with relatives who do not know status; 2 treatment interruptions (>28 days late) in the past year.Psychosocial: depression screened positive, referred to Friendship Bench; has not disclosed status to partner/family; reports stigma concerns; food insecurity.
 
 === DEFINITION CASE (not counted): Pregnancy: delivery in notes but not breastfeeding in the structured record at index (not counted) – P0441 (initiation, 25-49 F) | ROUGE-L 0.584 ===
 Record: regimen TDF/3TC/DTG (1st); latest VL 78083; pregnant False; breastfeeding False; on TB Rx False; VL pending False
 REFERENCE: Woman aged 25-49, on ART for 1 year, recently initiated. Current regimen TDF/3TC/DTG (first-line). Latest viral load 78,083 copies/mL, 15 months earlier; previous suppressed (<50 copies/mL). Postnatal and breastfeeding (vaginal delivery), infant DNA PCR negative at 6 weeks. Baseline CD4 375 cells/uL. TPT completed. Next steps: viral load due; enhanced adherence counselling and repeat viral load.
-BART     : Patient: 25-49 female, on ART for 1 year, WHO stage 1.
-Regimen: TDF/3TC/DTG (first-line).
-VL: 780, copies/mL, 15 months earlier; previous suppressed (<50 cells/uL).TB/prophylaxis: TPT completed; on cotrimoxazole.Pregnancy: postnatal and breastfeeding (vaginal delivery), infant DNA PCR negative at 6 weeks.
+BART     : Woman aged 25-49, on ART for 1 year (WHO stage 1), recently initiated. Current regimen TDF/3TC/DTG (first-line). Latest viral load 780,883 copies/mL, 15 months earlier. Baseline CD4 375 cells/uL. TPT completed. 1 treatment interruption (>28 days late) in the past year. Breastfeeding.
