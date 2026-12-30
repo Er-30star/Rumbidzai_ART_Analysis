@@ -99,7 +99,7 @@ Because every record is synthetic, the files needed to check the study are inclu
 
 These files were kept private during the study and were released afterwards. The roles and years of experience of the panellists, the raters and the reviewer have been removed. With real patient records none of these files would be published.
 
-The trained model files are not included because they are too large for GitHub. Notebook 4 rebuilds them (about 12 minutes for the final model on a 4 GB GPU) and saves them to `models/final_bart_gold/best`.
+The trained model files are not included because they are too large for GitHub. Notebook 4 rebuilds them (about 12 minutes for the final model on a 4 GB GPU) and saves them to `models/final_bart_gold/best`.The folder name is left over from the original plan to train on clinician-written "gold" summaries; the model in it was trained on the generated reference summaries.
 
 ## Which run these results come from
 
