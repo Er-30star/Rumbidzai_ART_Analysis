@@ -4,8 +4,7 @@ This is the code for my MSc dissertation in Big Data Analytics at Chinhoyi Unive
 
 **Title:** Developing a BART-Based Transformer Model for Automated Summarisation of HIV Clinical Reports at Chitungwiza City Health Facilities
 
-**Author:** Esther Rumbidzai Magaya (C24161736R)
-**Supervisor:** Dr S. Chinofunga
+**Author:** Esther Rumbidzai Magaya 
 
 ---
 
@@ -110,7 +109,7 @@ All results are from the run first tagged `v1.0` (commit a840f28, 20 December 20
 
 Code and data (this release):
 
-> Magaya, E. R. (2026). *Rumbidzai_ART_Analysis: Code and synthetic data for BART-based summarisation of HIV clinical reports* (Version 1.2.0) [Computer software and dataset]. Zenodo. https://doi.org/10.5281/zenodo.[new record number]
+> Magaya, E. R. (2026). *Rumbidzai_ART_Analysis: Code and synthetic data for BART-based summarisation of HIV clinical reports* (Version 1.2.1) [Computer software and dataset]. Zenodo. https://doi.org/10.5281/zenodo.25799204
 
 Dissertation:
 
